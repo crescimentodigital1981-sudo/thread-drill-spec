@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "1-4-20-unc-tap-drill-size",
+    "threadSize": "1/4-20 UNC",
+    "system": "Inch Unified Coarse (UNC)",
+    "tapDrill": "#7 Drill Bit",
+    "tapDrillInches": "0.2010 in",
+    "tapDrillMm": "5.11 mm",
+    "clearanceDrillNormal": "17/64 in (0.2656 in)",
+    "clearanceDrillClose": "F Drill Bit (0.2570 in)",
+    "engagementTarget": "75% thread engagement (general shop/metal)",
+    "summary": "Standard coarse inch fastener used across automotive, woodworking jigs, and machinery mounts in the US. A #7 bit targets roughly 75% thread engagement without over-stressing the tap.",
+    "guideNotes": [
+      "Use cutting oil on steel and stainless steel to reduce heat and prevent tap breakage.",
+      "In soft aluminum or brass, a slightly larger drill near 65-70% engagement often cuts cleaner with less galling.",
+      "Start the tap square to the hole face and back off a quarter turn every half turn to break chips."
+    ],
+    "amazonSearchTerm": "1/4-20 tap and #7 drill bit set"
+  },
+  {
+    "slug": "3-8-16-unc-tap-drill-size",
+    "threadSize": "3/8-16 UNC",
+    "system": "Inch Unified Coarse (UNC)",
+    "tapDrill": "5/16 in Drill Bit",
+    "tapDrillInches": "0.3125 in",
+    "tapDrillMm": "7.94 mm",
+    "clearanceDrillNormal": "13/32 in (0.4062 in)",
+    "clearanceDrillClose": "25/64 in (0.3906 in)",
+    "engagementTarget": "75% thread engagement (general shop/metal)",
+    "summary": "Heavy-duty coarse inch thread common on brackets, fixtures, and equipment frames. A 5/16 in fractional drill bit is widely available and provides practical thread depth.",
+    "guideNotes": [
+      "Confirm the hole is drilled straight before threading; crooked pilot holes bind taps quickly at 3/8-16.",
+      "Clear metal chips frequently when tapping blind holes so chips do not pack at the bottom."
+    ],
+    "amazonSearchTerm": "3/8-16 tap and 5/16 drill bit"
+  },
+  {
+    "slug": "m6x1-0-metric-tap-drill-size",
+    "threadSize": "M6 x 1.0",
+    "system": "ISO Metric Coarse",
+    "tapDrill": "5.0 mm Drill Bit",
+    "tapDrillInches": "0.1969 in",
+    "tapDrillMm": "5.00 mm",
+    "clearanceDrillNormal": "6.6 mm (0.2598 in)",
+    "clearanceDrillClose": "6.4 mm (0.2520 in)",
+    "engagementTarget": "75% thread engagement (ISO metric standard)",
+    "summary": "One of the most common metric machine screw sizes worldwide and in modern US equipment. Subtracting the 1.0 mm pitch from the 6.0 mm major diameter gives the classic 5.0 mm tap drill.",
+    "guideNotes": [
+      "A 5.0 mm metric bit is ideal for clean M6x1.0 threads; if you only have imperial bits, #8 (0.1990 in) or 13/64 in (0.2031 in) are close shop substitutes.",
+      "Apply tapping fluid on mild steel and keep steady downward pressure without forcing."
+    ],
+    "amazonSearchTerm": "M6x1.0 metric tap and 5mm drill bit"
+  },
+  {
+    "slug": "1-8-27-npt-tap-drill-size",
+    "threadSize": "1/8-27 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "Q Drill Bit",
+    "tapDrillInches": "0.3320 in",
+    "tapDrillMm": "8.43 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "Tapered interference seal (requires thread sealant)",
+    "summary": "Common tapered pipe thread for air lines, fittings, and gauges. Unlike straight machine threads, NPT tapers and relies on thread sealant or PTFE tape plus proper tap depth to prevent leaks.",
+    "guideNotes": [
+      "NPT threads seal on the flanks and crests with sealant rather than the thread bottom alone.",
+      "Test-fit the fitting gradually and wrap PTFE tape or pipe dope in the direction of tightening."
+    ],
+    "amazonSearchTerm": "1/8-27 NPT pipe tap and Q drill bit"
+  }
+]
