@@ -25,7 +25,7 @@ export default async function ThreadDetailPage({ params }: ThreadPageProps) {
 
   const amazonUrl = `https://www.amazon.com/s?k=${encodeURIComponent(
     spec.amazonSearchTerm
-  )}`;
+  )}&tag=canibringthis-20`;
 
   return (
     <main className="mx-auto max-w-4xl px-4 py-10">
