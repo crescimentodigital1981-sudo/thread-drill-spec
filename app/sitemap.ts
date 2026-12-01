@@ -1,11 +1,13 @@
 import type { MetadataRoute } from "next";
-import specs from "../data/specs.json";
+import { getAllSpecs } from "@/lib/specs";
 
 export const dynamic = "force-static";
 
 const SITE_URL = "https://thread-drill-spec.pages.dev";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const specs = getAllSpecs();
+
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: SITE_URL,
