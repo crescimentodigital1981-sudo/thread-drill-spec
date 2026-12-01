@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "0-80-unf-tap-drill-size",
+    "threadSize": "#0-80 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "3/64 in Drill Bit",
+    "tapDrillInches": "0.0469 in",
+    "tapDrillMm": "1.19 mm",
+    "clearanceDrillNormal": "#51 Drill Bit (0.0670 in)",
+    "clearanceDrillClose": "#52 Drill Bit (0.0635 in)",
+    "engagementTarget": "75% thread engagement (precision miniature metal)",
+    "summary": "Smallest standard Unified Fine machine screw used in watchmaking, micro-optics, and miniature electronics. A 3/64 in drill bit provides clean engagement for the ultra-fine 80 TPI pitch.",
+    "guideNotes": [
+      "Use a finger-turned pin vise or sensitive micro-tapping guide because #0-80 taps break with minimal side pressure.",
+      "Lubricate with light cutting oil and back off frequently to clear fine dust-like chips.",
+      "In stainless steel, a #55 drill (0.0520 in) reduces tap breakage risk by lowering engagement to roughly 50-55%."
+    ],
+    "amazonSearchTerm": "0-80 UNF tap and 3/64 drill bit"
+  },
+  {
+    "slug": "1-72-unf-tap-drill-size",
+    "threadSize": "#1-72 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#53 Drill Bit",
+    "tapDrillInches": "0.0595 in",
+    "tapDrillMm": "1.51 mm",
+    "clearanceDrillNormal": "#47 Drill Bit (0.0785 in)",
+    "clearanceDrillClose": "#48 Drill Bit (0.0760 in)",
+    "engagementTarget": "75% thread engagement (precision miniature metal)",
+    "summary": "Fine-pitch #1 machine screw commonly found in scale models, instrument dials, and micro-switches. A #53 wire gauge drill is the standard 75% tap drill for #1-72 UNF.",
+    "guideNotes": [
+      "Verify thread pitch carefully so #1-72 UNF is not confused with coarse #1-64 UNC.",
+      "Drill at high RPM with a sharp cobalt or carbide bit to keep the small bore straight and burr-free.",
+      "Avoid blind holes deeper than 1.5x diameter when hand-tapping #1-72 in tough steel."
+    ],
+    "amazonSearchTerm": "1-72 UNF tap and #53 drill bit"
+  },
+  {
+    "slug": "2-64-unf-tap-drill-size",
+    "threadSize": "#2-64 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#50 Drill Bit",
+    "tapDrillInches": "0.0700 in",
+    "tapDrillMm": "1.78 mm",
+    "clearanceDrillNormal": "#42 Drill Bit (0.0935 in)",
+    "clearanceDrillClose": "#43 Drill Bit (0.0890 in)",
+    "engagementTarget": "75% thread engagement (small precision metal)",
+    "summary": "Fine-pitch #2 screw used in RC servos, precision camera brackets, and thin metal enclosures. A #50 wire gauge drill gives approximately 75% thread engagement for #2-64 UNF.",
+    "guideNotes": [
+      "Confirm pitch against standard #2-56 UNC before tapping replacement instrument frames.",
+      "Chamfer the hole opening lightly so the delicate 64 TPI lead threads start square.",
+      "In brass or soft aluminum, keep the tap flutes clean to prevent fine chips from seizing."
+    ],
+    "amazonSearchTerm": "2-64 UNF tap and #50 drill bit"
+  },
+  {
+    "slug": "3-56-unf-tap-drill-size",
+    "threadSize": "#3-56 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#45 Drill Bit",
+    "tapDrillInches": "0.0820 in",
+    "tapDrillMm": "2.08 mm",
+    "clearanceDrillNormal": "#36 Drill Bit (0.1065 in)",
+    "clearanceDrillClose": "#37 Drill Bit (0.1040 in)",
+    "engagementTarget": "75% thread engagement (precision instrument metal)",
+    "summary": "Intermediate fine machine screw found in aerospace avionics panels, older US optical gear, and precision linkages. A #45 drill bit is the standard cutting tap drill for #3-56 UNF.",
+    "guideNotes": [
+      "Use a #44 drill (0.0860 in) if tapping hardened alloy or stainless steel to prevent tap snapping.",
+      "Apply thin tapping oil and reverse a quarter turn every half turn to break chips cleanly.",
+      "Test-fit a known #3-56 screw before final assembly because #3 hardware is often mistaken for #4."
+    ],
+    "amazonSearchTerm": "3-56 UNF tap and #45 drill bit"
+  },
+  {
+    "slug": "4-48-unf-tap-drill-size",
+    "threadSize": "#4-48 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#42 Drill Bit",
+    "tapDrillInches": "0.0935 in",
+    "tapDrillMm": "2.37 mm",
+    "clearanceDrillNormal": "#31 Drill Bit (0.1200 in)",
+    "clearanceDrillClose": "#32 Drill Bit (0.1160 in)",
+    "engagementTarget": "75% thread engagement (general fine metal)",
+    "summary": "Fine-pitch #4 fastener used in gunsmithing sight mounts, thin sheet-metal chassis, and precision fixtures. A #42 wire gauge drill (3/32 in is 0.0938 in) matches #4-48 UNF cleanly.",
+    "guideNotes": [
+      "A standard 3/32 in bit (0.0938 in) is virtually identical to a #42 drill and works well in shop settings.",
+      "Double-check against standard #4-40 UNC before modifying optical or electronics housings.",
+      "Use a small T-handle tap wrench with balanced two-finger torque."
+    ],
+    "amazonSearchTerm": "4-48 UNF tap and #42 drill bit"
+  },
+  {
+    "slug": "5-44-unf-tap-drill-size",
+    "threadSize": "#5-44 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#37 Drill Bit",
+    "tapDrillInches": "0.1040 in",
+    "tapDrillMm": "2.64 mm",
+    "clearanceDrillNormal": "#29 Drill Bit (0.1360 in)",
+    "clearanceDrillClose": "#30 Drill Bit (0.1285 in)",
+    "engagementTarget": "75% thread engagement (specialty fine metal)",
+    "summary": "Specialty #5 fine machine screw seen in precision switches, vintage US machinery, and aerospace clamps. A #37 drill bit delivers roughly 71% engagement for #5-44 UNF.",
+    "guideNotes": [
+      "Measure both diameter and pitch carefully so #5-44 UNF is not confused with #6-40 UNF or M3.",
+      "Use cutting fluid on steel brackets and keep the tap strictly perpendicular on entry.",
+      "Clear blind holes with compressed air before checking full thread depth."
+    ],
+    "amazonSearchTerm": "5-44 UNF tap and #37 drill bit"
+  },
+  {
+    "slug": "6-40-unf-tap-drill-size",
+    "threadSize": "#6-40 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#33 Drill Bit",
+    "tapDrillInches": "0.1130 in",
+    "tapDrillMm": "2.87 mm",
+    "clearanceDrillNormal": "#27 Drill Bit (0.1440 in)",
+    "clearanceDrillClose": "#28 Drill Bit (0.1405 in)",
+    "engagementTarget": "75% thread engagement (fine metal / precision mounts)",
+    "summary": "Popular fine #6 thread widely used on precision optic bases, thin aluminum panels, and instrument covers. A #33 wire gauge drill is the standard tap drill for #6-40 UNF.",
+    "guideNotes": [
+      "Never confuse #6-40 UNF with the finer #6-48 sight thread or coarse #6-32 UNC.",
+      "In hardened steel parts, step up to a #32 drill (0.1160 in) to reduce torque and tap breakage.",
+      "Use sulfur-rich cutting oil and a bottoming tap when threading shallow blind mounting holes."
+    ],
+    "amazonSearchTerm": "6-40 UNF tap and #33 drill bit"
+  },
+  {
+    "slug": "8-36-unf-tap-drill-size",
+    "threadSize": "#8-36 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#29 Drill Bit",
+    "tapDrillInches": "0.1360 in",
+    "tapDrillMm": "3.45 mm",
+    "clearanceDrillNormal": "#18 Drill Bit (0.1695 in)",
+    "clearanceDrillClose": "#19 Drill Bit (0.1660 in)",
+    "engagementTarget": "75% thread engagement (general fine metal)",
+    "summary": "Fine-pitch #8 screw used in aerospace sheet-metal assemblies, custom knife hardware, and vibration-prone brackets. A #29 drill bit targets roughly 77% thread engagement for #8-36 UNF.",
+    "guideNotes": [
+      "Verify thread pitch against standard #8-32 UNC before drilling replacement parts.",
+      "In stainless or tough alloy steel, a #28 drill (0.1405 in) drops engagement to ~65% and cuts much easier.",
+      "Chamfer the entrance cleanly to prevent burr lift on mating surfaces."
+    ],
+    "amazonSearchTerm": "8-36 UNF tap and #29 drill bit"
+  },
+  {
+    "slug": "10-32-unf-tap-drill-size",
+    "threadSize": "#10-32 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#21 Drill Bit",
+    "tapDrillInches": "0.1590 in",
+    "tapDrillMm": "4.04 mm",
+    "clearanceDrillNormal": "#9 Drill Bit (0.1960 in)",
+    "clearanceDrillClose": "#10 Drill Bit (0.1935 in)",
+    "engagementTarget": "75% thread engagement (rack / pneumatic / shop fine)",
+    "summary": "One of the most widely used fine threads in the US, standard on server racks, miniature pneumatic fittings, and automotive trim. A #21 drill bit is the universal shop tap drill for #10-32 UNF.",
+    "guideNotes": [
+      "A 5/32 in drill (0.1563 in) is slightly undersize and increases tap breakage risk; use a true #21 bit whenever possible.",
+      "In 304/316 stainless steel, a #20 drill (0.1610 in) cuts cleaner with far less galling.",
+      "Double-check whether server rack rails use #10-32 UNF or #12-24 UNC before tapping."
+    ],
+    "amazonSearchTerm": "10-32 UNF tap and #21 drill bit"
+  },
+  {
+    "slug": "12-28-unf-tap-drill-size",
+    "threadSize": "#12-28 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#14 Drill Bit",
+    "tapDrillInches": "0.1820 in",
+    "tapDrillMm": "4.62 mm",
+    "clearanceDrillNormal": "#1 Drill Bit (0.2280 in)",
+    "clearanceDrillClose": "#2 Drill Bit (0.2210 in)",
+    "engagementTarget": "75% thread engagement (specialty fine metal)",
+    "summary": "Less common intermediate fine screw found in older US appliances, electrical switchgear, and specialty machine adjustments. A #14 drill bit gives standard ~73% engagement for #12-28 UNF.",
+    "guideNotes": [
+      "Confirm diameter carefully because #12 (0.216 in) sits right between #10 (0.190 in) and 1/4 in (0.250 in).",
+      "A #15 drill (0.1800 in) can be used in soft aluminum or brass for slightly fuller threads.",
+      "Use steady lubrication and back off frequently when tapping deep steel plates."
+    ],
+    "amazonSearchTerm": "12-28 UNF tap and #14 drill bit"
+  },
+  {
+    "slug": "1-4-28-unf-tap-drill-size",
+    "threadSize": "1/4-28 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "#3 Drill Bit",
+    "tapDrillInches": "0.2130 in",
+    "tapDrillMm": "5.41 mm",
+    "clearanceDrillNormal": "17/64 in (0.2656 in)",
+    "clearanceDrillClose": "F Drill Bit (0.2570 in)",
+    "engagementTarget": "75% thread engagement (general automotive / shop fine)",
+    "summary": "High-demand fine quarter-inch fastener used for grease zerks, automotive linkages, aerospace AN4 bolts, and vibration-resistant mounts. A #3 drill bit is the standard tap drill for 1/4-28 UNF.",
+    "guideNotes": [
+      "Do not substitute a 7/32 in bit (0.2188 in) unless lower ~67% engagement is acceptable in tough steel.",
+      "Check carefully against coarse 1/4-20 UNC before tapping replacement brackets or fittings.",
+      "Apply cutting oil and break chips every half turn for crisp fine threads."
+    ],
+    "amazonSearchTerm": "1/4-28 UNF tap and #3 drill bit"
+  },
+  {
+    "slug": "5-16-24-unf-tap-drill-size",
+    "threadSize": "5/16-24 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "I Drill Bit",
+    "tapDrillInches": "0.2720 in",
+    "tapDrillMm": "6.91 mm",
+    "clearanceDrillNormal": "21/64 in (0.3281 in)",
+    "clearanceDrillClose": "P Drill Bit (0.3230 in)",
+    "engagementTarget": "75% thread engagement (automotive / machinery fine)",
+    "summary": "Very popular fine thread used on US automotive carburetors, manifold studs, AN5 aerospace hardware, and bicycle axles. A Letter I drill is the standard 75% tap drill for 5/16-24 UNF.",
+    "guideNotes": [
+      "If you lack letter drills, a 6.9 mm metric bit (0.2717 in) is an almost exact match for a Letter I drill.",
+      "Use sulfur cutting oil in steel flanges and dedicated aluminum fluid in cast intakes.",
+      "Confirm 24 TPI pitch with a thread gauge so it is not mixed with 5/16-18 UNC."
+    ],
+    "amazonSearchTerm": "5/16-24 UNF tap and Letter I drill bit"
+  },
+  {
+    "slug": "3-8-24-unf-tap-drill-size",
+    "threadSize": "3/8-24 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "Q Drill Bit",
+    "tapDrillInches": "0.3320 in",
+    "tapDrillMm": "8.43 mm",
+    "clearanceDrillNormal": "25/64 in (0.3906 in)",
+    "clearanceDrillClose": "W Drill Bit (0.3860 in)",
+    "engagementTarget": "75% thread engagement (automotive / structural fine)",
+    "summary": "Classic high-strength US fine bolt used on brake flare nuts, driveline straps, suspension rod ends, and machinery fixtures. A Letter Q drill bit delivers standard ~79% engagement for 3/8-24 UNF.",
+    "guideNotes": [
+      "In stainless steel or alloy 4140, stepping up to a Letter R (0.3390 in) lowers engagement to ~66% and prevents tap seizing.",
+      "A 21/64 in drill (0.3281 in) is slightly tight for steel; prefer Letter Q or 8.5 mm for smoother tapping.",
+      "Keep the tap aligned squarely when threading deep hydraulic blocks or brake tees."
+    ],
+    "amazonSearchTerm": "3/8-24 UNF tap and Letter Q drill bit"
+  },
+  {
+    "slug": "7-16-20-unf-tap-drill-size",
+    "threadSize": "7/16-20 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "25/64 in Drill Bit",
+    "tapDrillInches": "0.3906 in",
+    "tapDrillMm": "9.92 mm",
+    "clearanceDrillNormal": "15/32 in (0.4688 in)",
+    "clearanceDrillClose": "29/64 in (0.4531 in)",
+    "engagementTarget": "75% thread engagement (automotive / seat belt / hydraulic)",
+    "summary": "Standard US automotive seat-belt anchor bolt, classic lug stud, and -4 AN / JIC SAE straight-thread hydraulic port size. A 25/64 in drill bit is the standard tap drill for 7/16-20 UNF.",
+    "guideNotes": [
+      "A Letter W drill (0.3860 in) gives tighter engagement in aluminum, while 25/64 in is ideal for steel.",
+      "Never substitute 7/16-14 UNC hardware into safety-critical seat-belt or wheel applications.",
+      "Use heavy tapping oil and clear chips often on deep frame-rail welds."
+    ],
+    "amazonSearchTerm": "7/16-20 UNF tap and 25/64 drill bit"
+  },
+  {
+    "slug": "1-2-20-unf-tap-drill-size",
+    "threadSize": "1/2-20 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "29/64 in Drill Bit",
+    "tapDrillInches": "0.4531 in",
+    "tapDrillMm": "11.51 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "75% thread engagement (automotive / trailer / structural fine)",
+    "summary": "Extremely common US trailer and domestic truck wheel lug thread, also used on heavy suspension links and -5 SAE ports. A 29/64 in drill bit matches 1/2-20 UNF at roughly 72% engagement.",
+    "guideNotes": [
+      "Pre-drill with a 1/4 in pilot bit before stepping up to 29/64 in for a rounder bore.",
+      "Use a sturdy T-handle or two-handed bar tap wrench and generous sulfur cutting oil.",
+      "Verify lug stud pitch carefully because trailers almost always use 1/2-20 UNF rather than 1/2-13 UNC."
+    ],
+    "amazonSearchTerm": "1/2-20 UNF tap and 29/64 drill bit"
+  },
+  {
+    "slug": "9-16-18-unf-tap-drill-size",
+    "threadSize": "9/16-18 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "33/64 in Drill Bit",
+    "tapDrillInches": "0.5156 in",
+    "tapDrillMm": "13.10 mm",
+    "clearanceDrillNormal": "19/32 in (0.5938 in)",
+    "clearanceDrillClose": "37/64 in (0.5781 in)",
+    "engagementTarget": "65-70% thread engagement (hydraulic / heavy automotive)",
+    "summary": "Standard -6 SAE ORB hydraulic port thread and common heavy-duty US suspension and steering linkage fastener. A 33/64 in drill bit is the standard fractional tap drill for 9/16-18 UNF.",
+    "guideNotes": [
+      "A 13.0 mm drill (0.5118 in) yields ~70% engagement if tighter thread depth is desired in aluminum manifolds.",
+      "For SAE O-ring boss ports, a dedicated spotface/port counterbore is required above the thread for proper O-ring sealing.",
+      "Apply extreme-pressure tapping lubricant and reverse frequently to break heavy chips."
+    ],
+    "amazonSearchTerm": "9/16-18 UNF tap and 33/64 drill bit"
+  },
+  {
+    "slug": "5-8-18-unf-tap-drill-size",
+    "threadSize": "5/8-18 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "37/64 in Drill Bit",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "21/32 in (0.6563 in)",
+    "clearanceDrillClose": "41/64 in (0.6406 in)",
+    "engagementTarget": "65-70% thread engagement (heavy chassis / machinery fine)",
+    "summary": "Heavy-duty fine thread widely used on off-road Heim joints, tractor linkages, heavy press arbors, and structural pins. A 37/64 in drill bit is the standard fractional tap drill for 5/8-18 UNF.",
+    "guideNotes": [
+      "Check right-hand vs left-hand tap direction when building adjustable steering or 4-link suspension bars.",
+      "Step-drill up to 37/64 in on a rigid drill press or mill to avoid bore chatter.",
+      "Keep cutting oil flowing steadily across all flutes because 5/8 in fine taps generate high torque."
+    ],
+    "amazonSearchTerm": "5/8-18 UNF tap and 37/64 drill bit"
+  },
+  {
+    "slug": "3-4-16-unf-tap-drill-size",
+    "threadSize": "3/4-16 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "11/16 in Drill Bit",
+    "tapDrillInches": "0.6875 in",
+    "tapDrillMm": "17.46 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (hydraulic / oil filter / heavy shop)",
+    "summary": "Workhorse US fine thread standard for -8 SAE ORB hydraulic ports, spin-on automotive oil filters, and heavy Heim joints. An 11/16 in drill bit matches 3/4-16 UNF at ~77% engagement.",
+    "guideNotes": [
+      "Pre-drill with a 3/8 in pilot hole before opening to 11/16 in to keep the hole centered and round.",
+      "Use a taper tap first when hand-tapping deep steel manifolds or thick welding bungs.",
+      "In tough stainless or alloy steel, a 17.5 mm bit slightly eases cutting resistance."
+    ],
+    "amazonSearchTerm": "3/4-16 UNF tap and 11/16 drill bit"
+  },
+  {
+    "slug": "7-8-14-unf-tap-drill-size",
+    "threadSize": "7/8-14 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "13/16 in Drill Bit",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "15/16 in (0.9375 in)",
+    "clearanceDrillClose": "29/32 in (0.9063 in)",
+    "engagementTarget": "67-70% thread engagement (hydraulic / heavy machinery)",
+    "summary": "Heavy structural and hydraulic fine thread used on -10 SAE ORB ports, agricultural cylinder rods, and heavy suspension links. A 13/16 in drill is the standard tap drill for 7/8-14 UNF.",
+    "guideNotes": [
+      "Drill in two or three progressive steps so a 13/16 in bit cuts smoothly without grabbing.",
+      "Verify right-hand vs left-hand thread specification on heavy-duty suspension link bungs.",
+      "Use a long-handle tap wrench and rigid vise clamping due to substantial tapping torque."
+    ],
+    "amazonSearchTerm": "7/8-14 UNF tap and 13/16 drill bit"
+  },
+  {
+    "slug": "1-12-unf-tap-drill-size",
+    "threadSize": "1-12 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "59/64 in Drill Bit",
+    "tapDrillInches": "0.9219 in",
+    "tapDrillMm": "23.42 mm",
+    "clearanceDrillNormal": "1-1/16 in (1.0625 in)",
+    "clearanceDrillClose": "1-1/32 in (1.0313 in)",
+    "engagementTarget": "72% thread engagement (heavy industrial / hydraulic)",
+    "summary": "Standard ASME 1-inch Unified Fine thread used in heavy machinery shafts, hydraulic presses, and structural tie-rods. A 59/64 in drill bit targets ~72% engagement for 1-12 UNF.",
+    "guideNotes": [
+      "Do not confuse standard 1-12 UNF with the automotive/tractor 1-14 UNS special fine pitch.",
+      "Bore the 59/64 in hole on a lathe or rigid drill press using multiple pilot steps.",
+      "Use heavy sulfur cutting oil and clear long steel chips every quarter turn."
+    ],
+    "amazonSearchTerm": "1-12 UNF tap and 59/64 drill bit"
+  },
+  {
+    "slug": "1-1-8-12-unf-tap-drill-size",
+    "threadSize": "1-1/8-12 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "1-3/64 in Drill Bit",
+    "tapDrillInches": "1.0469 in",
+    "tapDrillMm": "26.59 mm",
+    "clearanceDrillNormal": "1-3/16 in (1.1875 in)",
+    "clearanceDrillClose": "1-5/32 in (1.1563 in)",
+    "engagementTarget": "72% thread engagement (heavy industrial / axle)",
+    "summary": "Large 1-1/8 inch fine thread used on heavy truck axle spindles, hydraulic actuators, and industrial drawbars. A 1-3/64 in drill bit provides standard ~72% engagement for 1-1/8-12 UNF.",
+    "guideNotes": [
+      "Keep the tap guided straight with a lathe center or vertical tapping head to prevent crooked entry.",
+      "Apply extreme-pressure tapping compound generously throughout the cut.",
+      "Chamfer both faces cleanly before fitting heavy locknuts."
+    ],
+    "amazonSearchTerm": "1-1/8-12 UNF tap and 1-3/64 drill bit"
+  },
+  {
+    "slug": "1-1-4-12-unf-tap-drill-size",
+    "threadSize": "1-1/4-12 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "1-11/64 in Drill Bit",
+    "tapDrillInches": "1.1719 in",
+    "tapDrillMm": "29.77 mm",
+    "clearanceDrillNormal": "1-5/16 in (1.3125 in)",
+    "clearanceDrillClose": "1-9/32 in (1.2813 in)",
+    "engagementTarget": "72% thread engagement (heavy equipment / off-road)",
+    "summary": "Heavy equipment and off-road suspension link thread common in rock-crawler 1-1/4 in rod ends and heavy hydraulic rams. A 1-11/64 in drill bit matches 1-1/4-12 UNF cleanly.",
+    "guideNotes": [
+      "Most shops bore 1.172 in on a lathe rather than drilling solid bar stock in one pass.",
+      "Verify left-hand vs right-hand thread requirements before tapping heavy tube inserts.",
+      "Back off frequently to prevent chip packing inside deep blind steel bores."
+    ],
+    "amazonSearchTerm": "1-1/4-12 UNF tap and 1-11/64 drill bit"
+  },
+  {
+    "slug": "1-4-32-unef-tap-drill-size",
+    "threadSize": "1/4-32 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "7/32 in Drill Bit",
+    "tapDrillInches": "0.2188 in",
+    "tapDrillMm": "5.56 mm",
+    "clearanceDrillNormal": "17/64 in (0.2656 in)",
+    "clearanceDrillClose": "F Drill Bit (0.2570 in)",
+    "engagementTarget": "77% thread engagement (precision / model glow plug)",
+    "summary": "Extra-fine quarter-inch thread famous as the standard RC nitro engine glow-plug thread and used on thin-wall instrument fittings. A 7/32 in drill bit gives ~77% engagement for 1/4-32 UNEF.",
+    "guideNotes": [
+      "A #2 drill (0.2210 in) reduces torque slightly in tough steels while keeping strong ~71% engagement.",
+      "Avoid drilling oversize because 32 TPI threads have shallow crests.",
+      "Use clean cutting oil on cast aluminum cylinder heads to prevent tearing threads."
+    ],
+    "amazonSearchTerm": "1/4-32 UNEF tap and 7/32 drill bit"
+  },
+  {
+    "slug": "5-16-32-unef-tap-drill-size",
+    "threadSize": "5/16-32 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "9/32 in Drill Bit",
+    "tapDrillInches": "0.2813 in",
+    "tapDrillMm": "7.14 mm",
+    "clearanceDrillNormal": "21/64 in (0.3281 in)",
+    "clearanceDrillClose": "P Drill Bit (0.3230 in)",
+    "engagementTarget": "77% thread engagement (precision extra-fine)",
+    "summary": "Extra-fine 5/16 thread found on precision pneumatic regulators, aerospace sensor fittings, and miniature hydraulic bleeders. A 9/32 in drill bit matches 5/16-32 UNEF cleanly.",
+    "guideNotes": [
+      "Confirm 32 TPI pitch with a gauge so it is not confused with 5/16-24 UNF.",
+      "Start the tap with a rigid guide so the fine pitch engages squarely from turn one.",
+      "Blow out all fine metallic chips before seating precision brass valves."
+    ],
+    "amazonSearchTerm": "5/16-32 UNEF tap and 9/32 drill bit"
+  },
+  {
+    "slug": "3-8-32-unef-tap-drill-size",
+    "threadSize": "3/8-32 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "11/32 in Drill Bit",
+    "tapDrillInches": "0.3438 in",
+    "tapDrillMm": "8.73 mm",
+    "clearanceDrillNormal": "25/64 in (0.3906 in)",
+    "clearanceDrillClose": "W Drill Bit (0.3860 in)",
+    "engagementTarget": "77% thread engagement (electronics / audio / extra-fine)",
+    "summary": "Standard thread for guitar potentiometers, panel-mount audio jacks, toggle switches, and coaxial RF connectors. An 11/32 in drill bit provides clean ~77% engagement for 3/8-32 UNEF.",
+    "guideNotes": [
+      "A Letter S drill (0.3480 in) is a great option in stainless brackets for ~67% engagement with less drag.",
+      "Measure panel bushing pitch carefully because metric potentiometers often use M9 or M10 instead of 3/8-32.",
+      "Deburr thin aluminum control panels after tapping so panel nuts sit flat."
+    ],
+    "amazonSearchTerm": "3/8-32 UNEF tap and 11/32 drill bit"
+  },
+  {
+    "slug": "7-16-28-unef-tap-drill-size",
+    "threadSize": "7/16-28 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "Y Drill Bit",
+    "tapDrillInches": "0.4040 in",
+    "tapDrillMm": "10.26 mm",
+    "clearanceDrillNormal": "15/32 in (0.4688 in)",
+    "clearanceDrillClose": "29/64 in (0.4531 in)",
+    "engagementTarget": "72% thread engagement (extra-fine metal)",
+    "summary": "Extra-fine 7/16 thread used in thin-wall tubing couplings, aircraft panel switches, and precision micrometer locks. A Letter Y drill (13/32 in is 0.4063 in) is the standard tap drill for 7/16-28 UNEF.",
+    "guideNotes": [
+      "A standard 13/32 in bit (0.4063 in) is only 0.0023 in larger than Letter Y and works cleanly in most shop metals.",
+      "Use steady lubrication and avoid rushing the cut to keep shallow 28 TPI threads crisp.",
+      "Check wall thickness on tubing collars before threading to maintain part strength."
+    ],
+    "amazonSearchTerm": "7/16-28 UNEF tap and 13/32 drill bit"
+  },
+  {
+    "slug": "1-2-28-unef-tap-drill-size",
+    "threadSize": "1/2-28 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "15/32 in Drill Bit",
+    "tapDrillInches": "0.4688 in",
+    "tapDrillMm": "11.91 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "67% thread engagement (precision / aerospace / adapter)",
+    "summary": "High-demand extra-fine half-inch thread widely used in precision machining, optical tube adapters, and concentric aerospace couplings. A 15/32 in drill bit sits squarely inside Class 2B minor diameter limits.",
+    "guideNotes": [
+      "For concentricity-critical components, bore the 0.465-0.468 in minor diameter on a lathe rather than relying on a handheld drill.",
+      "Use high-grade sulfur cutting oil and slow hand turns in chromoly or stainless steel.",
+      "Always verify thread alignment with a precision plug gauge or mandrel after tapping."
+    ],
+    "amazonSearchTerm": "1/2-28 UNEF tap and 15/32 drill bit"
+  },
+  {
+    "slug": "9-16-24-unef-tap-drill-size",
+    "threadSize": "9/16-24 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "13.2 mm Drill Bit",
+    "tapDrillInches": "0.5197 in",
+    "tapDrillMm": "13.20 mm",
+    "clearanceDrillNormal": "19/32 in (0.5938 in)",
+    "clearanceDrillClose": "37/64 in (0.5781 in)",
+    "engagementTarget": "75-79% thread engagement (extra-fine machining)",
+    "summary": "Extra-fine 9/16 thread used in precision spindle collars, thin-wall couplings, and specialty adapters. A 13.2 mm drill (0.5197 in) hits Class 2B minor diameter cleanly, while 33/64 in (0.5156 in) is a tighter fractional fallback.",
+    "guideNotes": [
+      "Prefer a 13.2 mm bit or bored 0.522 in hole in tough steel because 33/64 in (0.5156 in) exceeds 85% engagement.",
+      "Pre-drill with a smaller pilot bit to maintain concentricity on thin-walled sleeves.",
+      "Back off frequently and keep cutting oil on every flute."
+    ],
+    "amazonSearchTerm": "9/16-24 UNEF tap and 13.2mm drill bit"
+  },
+  {
+    "slug": "5-8-24-unef-tap-drill-size",
+    "threadSize": "5/8-24 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "14.8 mm Drill Bit",
+    "tapDrillInches": "0.5827 in",
+    "tapDrillMm": "14.80 mm",
+    "clearanceDrillNormal": "21/32 in (0.6563 in)",
+    "clearanceDrillClose": "41/64 in (0.6406 in)",
+    "engagementTarget": "75-78% thread engagement (precision / heavy adapter)",
+    "summary": "High-demand extra-fine 5/8 thread used on coaxial RF connectors, precision optical couplings, and concentric industrial adapters. A 14.8 mm drill (0.5827 in) stays inside ASME Class 2B limits (37/64 in is a tighter fractional alternative).",
+    "guideNotes": [
+      "In tough chromoly or stainless steel, bore to 0.584-0.585 in (or drill 14.8-14.9 mm) because 37/64 in (0.5781 in) creates high tapping drag.",
+      "Mount concentricity-critical parts in a lathe or rigid mill fixture before starting the tap.",
+      "Use heavy extreme-pressure cutting oil and clear fine chips thoroughly."
+    ],
+    "amazonSearchTerm": "5/8-24 UNEF tap and 14.8mm drill bit"
+  },
+  {
+    "slug": "3-4-20-unef-tap-drill-size",
+    "threadSize": "3/4-20 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "45/64 in Drill Bit",
+    "tapDrillInches": "0.7031 in",
+    "tapDrillMm": "17.86 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "72% thread engagement (extra-fine machinery)",
+    "summary": "Extra-fine 3/4 thread used on precision lathe bearing locknuts, optical tube couplers, and specialty pressure fittings. A 45/64 in drill bit provides clean ~72% thread engagement for 3/4-20 UNEF.",
+    "guideNotes": [
+      "Step-drill up to 45/64 in (or bore to 0.703 in) so the large diameter stays perfectly round.",
+      "Confirm 20 TPI pitch against 3/4-16 UNF and 3/4-10 UNC before cutting.",
+      "Deburr both sides cleanly so fine-pitch locknuts thread smoothly without galling."
+    ],
+    "amazonSearchTerm": "3/4-20 UNEF tap and 45/64 drill bit"
+  }
+]
