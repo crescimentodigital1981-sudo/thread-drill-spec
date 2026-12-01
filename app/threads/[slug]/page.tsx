@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import specsData from "@/data/specs.json";
+import { getAllSpecs } from "@/lib/specs";
 import type { ThreadSpec } from "@/components/ThreadFinder";
 
-const specs = specsData as ThreadSpec[];
+const specs: ThreadSpec[] = getAllSpecs();
 
 export function generateStaticParams() {
   return specs.map((item) => ({
