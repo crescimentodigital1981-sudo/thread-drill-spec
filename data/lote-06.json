@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "1-1-8-7-unc-tap-drill-size",
+    "threadSize": "1-1/8-7 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "63/64 in Drill Bit",
+    "tapDrillInches": "0.9844 in",
+    "tapDrillMm": "25.00 mm",
+    "clearanceDrillNormal": "1-3/16 in (1.1875 in)",
+    "clearanceDrillClose": "1-5/32 in (1.1563 in)",
+    "engagementTarget": "76% thread engagement (heavy structural / industrial)",
+    "summary": "Heavy 1-1/8 inch coarse structural fastener used in steel erection, mining machinery, and heavy press tie-rods. A 63/64 in drill bit (exactly 25.00 mm) is the ASME standard tap drill for 1-1/8-7 UNC.",
+    "guideNotes": [
+      "A 25.0 mm metric drill bit is virtually identical to 63/64 in (0.9844 in).",
+      "Step-drill in multiple passes or bore on a rigid mill/lathe before tapping.",
+      "Use heavy sulfur cutting oil and a taper tap to start the coarse 7 TPI lead cleanly."
+    ],
+    "amazonSearchTerm": "1-1/8-7 UNC tap and 63/64 drill bit"
+  },
+  {
+    "slug": "1-1-4-7-unc-tap-drill-size",
+    "threadSize": "1-1/4-7 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "1-7/64 in Drill Bit",
+    "tapDrillInches": "1.1094 in",
+    "tapDrillMm": "28.18 mm",
+    "clearanceDrillNormal": "1-5/16 in (1.3125 in)",
+    "clearanceDrillClose": "1-9/32 in (1.2813 in)",
+    "engagementTarget": "76% thread engagement (heavy structural / foundation)",
+    "summary": "Standard 1-1/4 inch coarse bolt widely used for structural anchor rods, heavy rigging shackles, and industrial machine mounts. A 1-7/64 in drill bit (28.18 mm) is standard for 1-1/4-7 UNC.",
+    "guideNotes": [
+      "Bore to 1.109 in on a lathe or vertical mill rather than hand-drilling solid steel.",
+      "Use a rigid tap guide or lathe tailstock center to start the heavy tap dead square.",
+      "Reverse every quarter turn to break thick steel chips."
+    ],
+    "amazonSearchTerm": "1-1/4-7 UNC tap"
+  },
+  {
+    "slug": "1-3-8-6-unc-tap-drill-size",
+    "threadSize": "1-3/8-6 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "1-7/32 in Bore / Drill",
+    "tapDrillInches": "1.2188 in",
+    "tapDrillMm": "30.96 mm",
+    "clearanceDrillNormal": "1-7/16 in (1.4375 in)",
+    "clearanceDrillClose": "1-13/32 in (1.4063 in)",
+    "engagementTarget": "72% thread engagement (heavy equipment / structural)",
+    "summary": "Large 1-3/8 inch coarse structural bolt used on cranes, heavy tractor hitches, and industrial baseplates. A 1-7/32 in bore (30.96 mm) prepares the hole for 1-3/8-6 UNC.",
+    "guideNotes": [
+      "At 6 TPI, single-point lathe threading or CNC thread milling yields much cleaner flanks than hand tapping.",
+      "Chamfer the hole opening deeply to ease initial tap engagement.",
+      "Keep heavy extreme-pressure cutting oil flowing across all flutes."
+    ],
+    "amazonSearchTerm": "1-3/8-6 UNC tap"
+  },
+  {
+    "slug": "1-1-2-6-unc-tap-drill-size",
+    "threadSize": "1-1/2-6 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "1-11/32 in Bore / Drill",
+    "tapDrillInches": "1.3438 in",
+    "tapDrillMm": "34.13 mm",
+    "clearanceDrillNormal": "1-9/16 in (1.5625 in)",
+    "clearanceDrillClose": "1-17/32 in (1.5313 in)",
+    "engagementTarget": "72% thread engagement (heavy structural / industrial)",
+    "summary": "Workhorse 1-1/2 inch heavy structural fastener found on bridges, heavy hydraulic presses, and marine bollards. A 1-11/32 in bore (34.13 mm) is the standard pre-tap diameter for 1-1/2-6 UNC.",
+    "guideNotes": [
+      "Confirm 6 TPI UNC against 1-1/2-12 UNF and 1-1/2-8 UN flange studs before machining.",
+      "Bore on a lathe or rigid mill and prefer thread milling in tough alloy steels.",
+      "Deburr both faces so massive hex nuts start smoothly by hand."
+    ],
+    "amazonSearchTerm": "1-1/2-6 UNC tap"
+  },
+  {
+    "slug": "1-3-4-5-unc-tap-drill-size",
+    "threadSize": "1-3/4-5 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "1-9/16 in Bore / Drill",
+    "tapDrillInches": "1.5625 in",
+    "tapDrillMm": "39.69 mm",
+    "clearanceDrillNormal": "1-13/16 in (1.8125 in)",
+    "clearanceDrillClose": "1-25/32 in (1.7813 in)",
+    "engagementTarget": "72% thread engagement (heavy civil / mining)",
+    "summary": "Extra-heavy 1-3/4 inch coarse bolt used in structural steel foundations, heavy quarry crushers, and shipyards. Bore to 1-9/16 in (39.69 mm) prior to cutting 1-3/4-5 UNC.",
+    "guideNotes": [
+      "Machine with a lathe threading bar or CNC thread mill rather than manual tapping.",
+      "Verify thread fit with a 1-3/4-5 UNC Class 2B plug gauge.",
+      "Use heavy anti-seize on stainless structural bolts to prevent galling under torque."
+    ],
+    "amazonSearchTerm": "1-3/4-5 UNC tap"
+  },
+  {
+    "slug": "2-4-5-unc-tap-drill-size",
+    "threadSize": "2-4.5 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "1-25/32 in Bore / Drill",
+    "tapDrillInches": "1.7813 in",
+    "tapDrillMm": "45.24 mm",
+    "clearanceDrillNormal": "2-1/16 in (2.0625 in)",
+    "clearanceDrillClose": "2-1/32 in (2.0313 in)",
+    "engagementTarget": "76% thread engagement (heavy infrastructure / industrial)",
+    "summary": "Massive 2-inch coarse structural bolt used in tower anchors, dam gates, and heavy forging presses. Bore to 1-25/32 in (45.24 mm) prior to threading 2-4.5 UNC.",
+    "guideNotes": [
+      "Always confirm 4.5 TPI UNC versus 8 TPI (2-8 UN) on refinery and pressure-vessel bolting.",
+      "Single-point threading on a rigid lathe or CNC mill is standard shop practice at 2-inch diameter.",
+      "Apply generous sulfur cutting oil and take light spring passes on the final depth."
+    ],
+    "amazonSearchTerm": "2-4.5 UNC tap"
+  },
+  {
+    "slug": "1-1-8-8-un-tap-drill-size",
+    "threadSize": "1-1/8-8 UN",
+    "system": "Unified Constant Pitch (8-UN)",
+    "tapDrill": "1 in Drill Bit",
+    "tapDrillInches": "1.0000 in",
+    "tapDrillMm": "25.40 mm",
+    "clearanceDrillNormal": "1-3/16 in (1.1875 in)",
+    "clearanceDrillClose": "1-5/32 in (1.1563 in)",
+    "engagementTarget": "77% thread engagement (ASME B16.5 pressure flange)",
+    "summary": "Standard ASME 8-UN pressure-vessel and high-pressure pipeline flange stud thread. An exact 1-inch drill bit (1.0000 in / 25.40 mm) is the standard tap drill for 1-1/8-8 UN.",
+    "guideNotes": [
+      "Per ASME B16.5, oil-and-gas flange studs above 1 inch use constant 8 TPI instead of UNC coarse pitch.",
+      "In stainless or B7 chromoly steel, a 1-1/64 in bore (1.0156 in) reduces engagement to ~67% and extends tap life.",
+      "Confirm 8 TPI with a pitch gauge so it is never mixed with 1-1/8-7 UNC."
+    ],
+    "amazonSearchTerm": "1-1/8-8 UN tap"
+  },
+  {
+    "slug": "1-1-4-8-un-tap-drill-size",
+    "threadSize": "1-1/4-8 UN",
+    "system": "Unified Constant Pitch (8-UN)",
+    "tapDrill": "1-1/8 in Drill Bit",
+    "tapDrillInches": "1.1250 in",
+    "tapDrillMm": "28.58 mm",
+    "clearanceDrillNormal": "1-5/16 in (1.3125 in)",
+    "clearanceDrillClose": "1-9/32 in (1.2813 in)",
+    "engagementTarget": "77% thread engagement (ASME pressure flange / refinery)",
+    "summary": "High-strength 1-1/4 inch constant-pitch 8-UN thread standard on ASME B7 flange studs, steam turbines, and petrochemical valves. A 1-1/8 in bore (1.1250 in) matches 1-1/4-8 UN.",
+    "guideNotes": [
+      "Bore to 1.125-1.135 in on a mill or lathe when cutting alloy steel valve bodies.",
+      "Never confuse 1-1/4-8 UN with 1-1/4-7 UNC on high-pressure piping assemblies.",
+      "Use heavy extreme-pressure cutting oil and check with a calibrated Class 2B plug gauge."
+    ],
+    "amazonSearchTerm": "1-1/4-8 UN tap"
+  },
+  {
+    "slug": "1-3-8-8-un-tap-drill-size",
+    "threadSize": "1-3/8-8 UN",
+    "system": "Unified Constant Pitch (8-UN)",
+    "tapDrill": "1-1/4 in Bore / Drill",
+    "tapDrillInches": "1.2500 in",
+    "tapDrillMm": "31.75 mm",
+    "clearanceDrillNormal": "1-7/16 in (1.4375 in)",
+    "clearanceDrillClose": "1-13/32 in (1.4063 in)",
+    "engagementTarget": "77% thread engagement (ASME pressure flange / industrial)",
+    "summary": "Standard 1-3/8 inch 8-UN constant-pitch stud thread used in refinery flanges, boilers, and heavy compressor heads. Bore to 1-1/4 in (1.2500 in / 31.75 mm) for 1-3/8-8 UN.",
+    "guideNotes": [
+      "A 1.260 in bored minor diameter eases cutting in tough stainless steel while staying inside Class 2B limits.",
+      "Thread milling or single-point lathe cutting delivers superior flank finish on pressure components.",
+      "Verify 8 TPI pitch carefully against 1-3/8-6 UNC."
+    ],
+    "amazonSearchTerm": "1-3/8-8 UN tap"
+  },
+  {
+    "slug": "1-1-2-8-un-tap-drill-size",
+    "threadSize": "1-1/2-8 UN",
+    "system": "Unified Constant Pitch (8-UN)",
+    "tapDrill": "1-3/8 in Bore / Drill",
+    "tapDrillInches": "1.3750 in",
+    "tapDrillMm": "34.93 mm",
+    "clearanceDrillNormal": "1-9/16 in (1.5625 in)",
+    "clearanceDrillClose": "1-17/32 in (1.5313 in)",
+    "engagementTarget": "77% thread engagement (ASME pressure vessel / flange)",
+    "summary": "Heavy 1-1/2 inch 8-UN constant-pitch thread specified on ASME high-pressure flanges and power-plant bolting. Bore to 1-3/8 in (1.3750 in) prior to threading 1-1/2-8 UN.",
+    "guideNotes": [
+      "Opening the bore to 1.385 in reduces cutting drag in tough 4140 or 316 stainless while keeping safe Class 2B fit.",
+      "Ensure strict perpendicularity to the flange face so stud tension distributes evenly.",
+      "Use heavy sulfur tapping lubricant or CNC thread-milling cycles."
+    ],
+    "amazonSearchTerm": "1-1/2-8 UN tap"
+  },
+  {
+    "slug": "1-3-4-8-un-tap-drill-size",
+    "threadSize": "1-3/4-8 UN",
+    "system": "Unified Constant Pitch (8-UN)",
+    "tapDrill": "1-5/8 in Bore / Drill",
+    "tapDrillInches": "1.6250 in",
+    "tapDrillMm": "41.28 mm",
+    "clearanceDrillNormal": "1-13/16 in (1.8125 in)",
+    "clearanceDrillClose": "1-25/32 in (1.7813 in)",
+    "engagementTarget": "77% thread engagement (heavy refinery / turbine)",
+    "summary": "Heavy-duty 1-3/4 inch 8-UN constant-pitch thread used on large high-pressure flanges, wellhead equipment, and turbine casings. Bore to 1-5/8 in (1.6250 in) for 1-3/4-8 UN.",
+    "guideNotes": [
+      "Always confirm 8 TPI vs 5 TPI UNC before machining replacement high-pressure studs.",
+      "Machine on a rigid CNC mill or lathe to preserve exact pitch diameter control.",
+      "Inspect finished internal threads with a certified 1-3/4-8 UN GO/NO-GO gauge."
+    ],
+    "amazonSearchTerm": "1-3/4-8 UN tap"
+  },
+  {
+    "slug": "2-8-un-tap-drill-size",
+    "threadSize": "2-8 UN",
+    "system": "Unified Constant Pitch (8-UN)",
+    "tapDrill": "1-7/8 in Bore / Drill",
+    "tapDrillInches": "1.8750 in",
+    "tapDrillMm": "47.63 mm",
+    "clearanceDrillNormal": "2-1/16 in (2.0625 in)",
+    "clearanceDrillClose": "2-1/32 in (2.0313 in)",
+    "engagementTarget": "77% thread engagement (heavy pressure vessel / oilfield)",
+    "summary": "Standard 2-inch 8-UN constant-pitch thread for heavy oilfield flanges, petrochemical heat exchangers, and massive valve bonnets. Bore to 1-7/8 in (1.8750 in / 47.63 mm) for 2-8 UN.",
+    "guideNotes": [
+      "Because 8-UN keeps fine pitch on large diameters, torque precision and clamp load are much higher than 2-4.5 UNC.",
+      "Cut via single-point lathe threading or helical CNC thread milling.",
+      "Chamfer both ends cleanly and lubricate studs per ASME PCC-1 bolt-up guidelines."
+    ],
+    "amazonSearchTerm": "2-8 UN thread gauge"
+  },
+  {
+    "slug": "6-48-uns-tap-drill-size",
+    "threadSize": "#6-48 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "#31 Drill Bit",
+    "tapDrillInches": "0.1200 in",
+    "tapDrillMm": "3.05 mm",
+    "clearanceDrillNormal": "#27 Drill Bit (0.1440 in)",
+    "clearanceDrillClose": "#28 Drill Bit (0.1405 in)",
+    "engagementTarget": "67% thread engagement (precision optic & sight mount)",
+    "summary": "Classic US precision optical base and sight-mounting special thread designed for shallow blind holes in hard steel. A #31 drill bit (0.1200 in) is the industry-standard tap drill for #6-48 UNS.",
+    "guideNotes": [
+      "Never use a #33 drill (meant for #6-40) because #6-48 taps are fragile in hardened alloy steel; #31 is the standard choice.",
+      "Use a rigid drill press, carbide drill if the surface is case-hardened, and generous sulfur cutting oil.",
+      "Start with a plug tap and finish shallow blind holes carefully with a #6-48 bottoming tap."
+    ],
+    "amazonSearchTerm": "6-48 UNS tap and #31 drill bit"
+  },
+  {
+    "slug": "8-40-uns-tap-drill-size",
+    "threadSize": "#8-40 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "#28 Drill Bit",
+    "tapDrillInches": "0.1405 in",
+    "tapDrillMm": "3.57 mm",
+    "clearanceDrillNormal": "#18 Drill Bit (0.1695 in)",
+    "clearanceDrillClose": "#19 Drill Bit (0.1660 in)",
+    "engagementTarget": "72% thread engagement (heavy-duty optic mount / precision)",
+    "summary": "Upgraded heavy-duty optical rail and precision sight-base thread offering far higher shear strength than #6-48. A #28 wire gauge drill (0.1405 in) is the standard tap drill for #8-40 UNS.",
+    "guideNotes": [
+      "In very hard stainless or chromoly steel, a #27 drill (0.1440 in) reduces tap breakage risk while keeping strong ~62% engagement.",
+      "Confirm 40 TPI pitch carefully so it is never confused with #8-32 UNC or #8-36 UNF.",
+      "Clear chips every quarter turn in shallow blind holes."
+    ],
+    "amazonSearchTerm": "8-40 UNS tap and #28 drill bit"
+  },
+  {
+    "slug": "1-14-uns-tap-drill-size",
+    "threadSize": "1-14 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "15/16 in Drill Bit",
+    "tapDrillInches": "0.9375 in",
+    "tapDrillMm": "23.81 mm",
+    "clearanceDrillNormal": "1-1/16 in (1.0625 in)",
+    "clearanceDrillClose": "1-1/32 in (1.0313 in)",
+    "engagementTarget": "67% thread engagement (heavy automotive / tractor / suspension)",
+    "summary": "Extremely popular legacy 1-inch special fine thread used on heavy tractor hitch balls, trailer spindles, and rock-crawler suspension links. A 15/16 in drill bit (0.9375 in) is the standard tap drill for 1-14 UNS.",
+    "guideNotes": [
+      "1-14 UNS (former NF standard) is far more common on US trailer hitch balls and axles than ASME 1-12 UNF—always check with a pitch gauge.",
+      "A 59/64 in drill (0.9219 in) yields heavier ~84% engagement; 15/16 in (0.9375 in) cuts much cleaner in steel.",
+      "Check right-hand vs left-hand direction on adjustable suspension link bungs."
+    ],
+    "amazonSearchTerm": "1-14 UNS tap and 15/16 drill bit"
+  },
+  {
+    "slug": "7-8-20-unef-tap-drill-size",
+    "threadSize": "7/8-20 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "53/64 in Drill Bit",
+    "tapDrillInches": "0.8281 in",
+    "tapDrillMm": "21.03 mm",
+    "clearanceDrillNormal": "15/16 in (0.9375 in)",
+    "clearanceDrillClose": "29/32 in (0.9063 in)",
+    "engagementTarget": "72% thread engagement (precision collar / optics)",
+    "summary": "Extra-fine 7/8 inch thread used on thin-wall aerospace couplings, hydraulic gland nuts, and optical instrument mounts. A 53/64 in drill bit (21.03 mm) gives clean ~72% engagement for 7/8-20 UNEF.",
+    "guideNotes": [
+      "A 21.0 mm metric drill bit is virtually identical to 53/64 in (21.03 mm).",
+      "Bore on a lathe when concentricity matters on thin-wall sleeves.",
+      "Keep fine 20 TPI flutes flooded with light cutting oil."
+    ],
+    "amazonSearchTerm": "7/8-20 UNEF tap"
+  },
+  {
+    "slug": "1-20-unef-tap-drill-size",
+    "threadSize": "1-20 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "61/64 in Drill Bit",
+    "tapDrillInches": "0.9531 in",
+    "tapDrillMm": "24.21 mm",
+    "clearanceDrillNormal": "1-1/16 in (1.0625 in)",
+    "clearanceDrillClose": "1-1/32 in (1.0313 in)",
+    "engagementTarget": "72% thread engagement (precision spindle / adapter)",
+    "summary": "Extra-fine 1-inch thread popular on miniature lathe spindle accessories, propane regulator adapters, and precision optical tubes. A 61/64 in drill bit (24.21 mm) is standard for 1-20 UNEF.",
+    "guideNotes": [
+      "Standard 1-lb disposable camping propane cylinders use 1-20 UNEF external threads.",
+      "Bore to 0.953 in on a lathe for smooth, leak-free concentricity.",
+      "Verify 20 TPI pitch carefully against 1-14 UNS and 1-12 UNF."
+    ],
+    "amazonSearchTerm": "1-20 UNEF tap"
+  },
+  {
+    "slug": "1-16-un-tap-drill-size",
+    "threadSize": "1-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "15/16 in Drill Bit",
+    "tapDrillInches": "0.9375 in",
+    "tapDrillMm": "23.81 mm",
+    "clearanceDrillNormal": "1-1/16 in (1.0625 in)",
+    "clearanceDrillClose": "1-1/32 in (1.0313 in)",
+    "engagementTarget": "77% thread engagement (machinery collar / arbor)",
+    "summary": "Constant-pitch 1-inch 16-UN thread used on benchtop lathe chucks, bearing locknuts, and hydraulic adapters. A 15/16 in drill bit (23.81 mm) provides standard ~77% engagement for 1-16 UN.",
+    "guideNotes": [
+      "Verify 16 TPI carefully so 1-16 UN is not confused with 1-14 UNS or 1-12 UNF.",
+      "Bore to 0.938-0.943 in on a lathe for tough alloy steels.",
+      "Use heavy cutting oil and clear chips frequently."
+    ],
+    "amazonSearchTerm": "1-16 UN tap"
+  },
+  {
+    "slug": "11-16-16-un-tap-drill-size",
+    "threadSize": "11/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "5/8 in Drill Bit",
+    "tapDrillInches": "0.6250 in",
+    "tapDrillMm": "15.88 mm",
+    "clearanceDrillNormal": "23/32 in (0.7188 in)",
+    "clearanceDrillClose": "45/64 in (0.7031 in)",
+    "engagementTarget": "77% thread engagement (ORFS hydraulic / specialty)",
+    "summary": "Standard -6 ORFS (O-Ring Face Seal) hydraulic fitting thread and heavy machinery collar size. A 5/8 in drill bit (0.6250 in) gives standard ~77% engagement for 11/16-16 UN.",
+    "guideNotes": [
+      "A 16.0 mm bit (0.6299 in) drops engagement to ~71% and cuts smoother in stainless hydraulic blocks.",
+      "Confirm 16 TPI ORFS against 11/16-24 UNEF optical adapters.",
+      "Pre-drill with a 5/16 in pilot bit before stepping up to 5/8 in."
+    ],
+    "amazonSearchTerm": "11/16-16 UN tap and 5/8 drill bit"
+  },
+  {
+    "slug": "13-16-16-un-tap-drill-size",
+    "threadSize": "13/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "3/4 in Drill Bit",
+    "tapDrillInches": "0.7500 in",
+    "tapDrillMm": "19.05 mm",
+    "clearanceDrillNormal": "27/32 in (0.8438 in)",
+    "clearanceDrillClose": "53/64 in (0.8281 in)",
+    "engagementTarget": "77% thread engagement (ORFS hydraulic / oil filter)",
+    "summary": "Standard -8 ORFS hydraulic thread and common GM/domestic spin-on oil filter boss size (13/16-16 UN). A 3/4 in drill bit (19.05 mm) is the standard tap drill for 13/16-16 UN.",
+    "guideNotes": [
+      "Check oil filter threads carefully because GM engines often use 13/16-16 UN while Ford uses 3/4-16 UNF.",
+      "Step-drill up to 3/4 in on a rigid drill press to keep the bore round.",
+      "Use heavy cutting oil and verify engagement on a test fitting."
+    ],
+    "amazonSearchTerm": "13/16-16 UN tap and 3/4 drill bit"
+  },
+  {
+    "slug": "9-16-20-bicycle-pedal-tap-drill-size",
+    "threadSize": "9/16-20 UN (Bicycle Pedal)",
+    "system": "Unified / Bicycle Standard",
+    "tapDrill": "33/64 in Drill Bit",
+    "tapDrillInches": "0.5156 in",
+    "tapDrillMm": "13.10 mm",
+    "clearanceDrillNormal": "19/32 in (0.5938 in)",
+    "clearanceDrillClose": "37/64 in (0.5781 in)",
+    "engagementTarget": "72% thread engagement (aluminum/steel crank arm)",
+    "summary": "Universal modern multi-piece bicycle pedal thread used on road, mountain, gravel, and e-bike cranks. A 33/64 in drill bit (13.10 mm) is the standard tap drill for 9/16-20 pedal threads.",
+    "guideNotes": [
+      "CRITICAL: Right-side (drive-side) bicycle cranks use standard right-hand 9/16-20 threads, while left-side cranks use LEFT-HAND (reverse) 9/16-20 threads.",
+      "If installing a stripped-crank bushing insert, drill to the larger oversized diameter required by your specific repair kit.",
+      "Use aluminum cutting fluid and keep the tap strictly perpendicular to the crank face so the pedal does not wobble."
+    ],
+    "amazonSearchTerm": "9/16-20 bicycle pedal tap left and right"
+  },
+  {
+    "slug": "3-8-26-bscy-bicycle-axle-tap-drill-size",
+    "threadSize": "3/8-26 BSCY (Bicycle Axle)",
+    "system": "British Standard Cycle (BSCY)",
+    "tapDrill": "8.5 mm Drill Bit",
+    "tapDrillInches": "0.3346 in",
+    "tapDrillMm": "8.50 mm",
+    "clearanceDrillNormal": "25/64 in (0.3906 in)",
+    "clearanceDrillClose": "W Drill Bit (0.3860 in)",
+    "engagementTarget": "75% thread engagement (BMX / cruiser hub axle)",
+    "summary": "Classic 3/8-inch 26 TPI British Standard Cycle thread widely used on BMX hubs, beach cruisers, coaster-brake axles, and vintage British motorcycles. An 8.5 mm (or Letter R / 21/64 in) drill matches 3/8-26 BSCY.",
+    "guideNotes": [
+      "Do not confuse 3/8-26 BSCY (60-degree cycle thread) with 3/8-24 UNF—they feel similar for two turns before binding.",
+      "Use Letter Q (8.43 mm) or 8.5 mm in mild steel axle nuts.",
+      "Lubricate well when chasing hardened chromoly BMX hub axles."
+    ],
+    "amazonSearchTerm": "3/8-26 BSCY cycle tap"
+  },
+  {
+    "slug": "1-4-20-bsw-whitworth-tap-drill-size",
+    "threadSize": "1/4-20 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "5.1 mm Drill Bit",
+    "tapDrillInches": "0.2008 in",
+    "tapDrillMm": "5.10 mm",
+    "clearanceDrillNormal": "17/64 in (0.2656 in)",
+    "clearanceDrillClose": "F Drill Bit (0.2570 in)",
+    "engagementTarget": "77% thread engagement (55-deg Whitworth / camera tripod)",
+    "summary": "Classic 1/4-inch Whitworth thread famously standardized on camera tripods and found on vintage British machinery and cars. A 5.1 mm drill bit (#7 at 0.2010 in) is the standard tap drill for 1/4-20 BSW.",
+    "guideNotes": [
+      "Although 1/4-20 BSW and US 1/4-20 UNC share the same pitch and diameter, Whitworth uses a 55-degree rounded profile versus UNC's 60-degree profile.",
+      "A #7 wire drill (0.2010 in) matches 5.1 mm almost exactly in US shops.",
+      "Use light cutting oil when tapping brass or aluminum camera tripod mounts."
+    ],
+    "amazonSearchTerm": "1/4-20 BSW Whitworth tap and 5.1mm drill bit"
+  },
+  {
+    "slug": "5-16-18-bsw-whitworth-tap-drill-size",
+    "threadSize": "5/16-18 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "6.5 mm Drill Bit",
+    "tapDrillInches": "0.2559 in",
+    "tapDrillMm": "6.50 mm",
+    "clearanceDrillNormal": "21/64 in (0.3281 in)",
+    "clearanceDrillClose": "P Drill Bit (0.3230 in)",
+    "engagementTarget": "78% thread engagement (55-deg Whitworth / vintage UK)",
+    "summary": "Classic 5/16-inch British Standard Whitworth bolt common on vintage British motorcycles (Triumph, BSA, Norton) and older UK lathes. A 6.5 mm drill bit (Letter F at 0.2570 in) is standard for 5/16-18 BSW.",
+    "guideNotes": [
+      "Letter F (0.2570 in) is the closest US drill to 6.5 mm and cuts cleanly in cast iron and steel.",
+      "Verify 55-degree Whitworth form on vintage British restorations instead of forcing 60-degree UNC bolts.",
+      "Apply sulfur cutting oil and reverse often in tough steel brackets."
+    ],
+    "amazonSearchTerm": "5/16-18 BSW Whitworth tap and 6.5mm drill bit"
+  },
+  {
+    "slug": "3-8-16-bsw-whitworth-tap-drill-size",
+    "threadSize": "3/8-16 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "7.9 mm Drill Bit",
+    "tapDrillInches": "0.3110 in",
+    "tapDrillMm": "7.90 mm",
+    "clearanceDrillNormal": "25/64 in (0.3906 in)",
+    "clearanceDrillClose": "W Drill Bit (0.3860 in)",
+    "engagementTarget": "78% thread engagement (55-deg Whitworth / studio tripod)",
+    "summary": "Standard heavy camera/studio tripod thread and classic British restoration bolt size. A 7.9 mm drill bit (5/16 in at 0.3125 in / 7.94 mm) is the standard tap drill for 3/8-16 BSW.",
+    "guideNotes": [
+      "A standard US 5/16 in drill bit (7.94 mm) is an almost exact match for 7.9 mm.",
+      "Keep 3/8-16 BSW taps separate from US 3/8-16 UNC taps because of the 55 vs 60 degree thread angle.",
+      "Deburr smoothly when threading aluminum studio lighting clamps or tripod heads."
+    ],
+    "amazonSearchTerm": "3/8-16 BSW Whitworth tap and 5/16 drill bit"
+  },
+  {
+    "slug": "1-2-12-bsw-whitworth-tap-drill-size",
+    "threadSize": "1/2-12 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "10.5 mm Drill Bit",
+    "tapDrillInches": "0.4134 in",
+    "tapDrillMm": "10.50 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "79% thread engagement (55-deg Whitworth / vintage UK)",
+    "summary": "Distinctive 1/2-inch 12 TPI British Standard Whitworth bolt—unlike US 1/2-13 UNC—found on classic British machine tools, Land Rovers, and steam engines. A 10.5 mm drill (Letter Z at 0.4130 in) matches 1/2-12 BSW.",
+    "guideNotes": [
+      "1/2-12 BSW has 12 TPI (never compatible with US 1/2-13 UNC!), making it easy to identify with a pitch gauge.",
+      "A 27/64 in drill (10.72 mm) reduces tapping torque in tough steel while maintaining solid ~71% engagement.",
+      "Use heavy cutting oil and a pilot drill before stepping up to 10.5 mm."
+    ],
+    "amazonSearchTerm": "1/2-12 BSW Whitworth tap and 10.5mm drill bit"
+  },
+  {
+    "slug": "5-8-11-bsw-whitworth-tap-drill-size",
+    "threadSize": "5/8-11 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "13.5 mm Drill Bit",
+    "tapDrillInches": "0.5315 in",
+    "tapDrillMm": "13.50 mm",
+    "clearanceDrillNormal": "21/32 in (0.6563 in)",
+    "clearanceDrillClose": "41/64 in (0.6406 in)",
+    "engagementTarget": "78% thread engagement (55-deg Whitworth / heavy UK)",
+    "summary": "Heavy 5/8-inch British Standard Whitworth bolt seen on vintage British lathes, agricultural equipment, and heavy classic cars. A 13.5 mm drill bit (17/32 in is 13.49 mm) is standard for 5/8-11 BSW.",
+    "guideNotes": [
+      "A 17/32 in fractional bit (13.49 mm) is virtually identical to 13.5 mm.",
+      "Confirm 55-degree Whitworth form before replacing bolts on classic UK machinery.",
+      "Step-drill and use a taper tap first in deep cast-iron or steel holes."
+    ],
+    "amazonSearchTerm": "5/8-11 BSW Whitworth tap and 13.5mm drill bit"
+  },
+  {
+    "slug": "1-4-26-bsf-tap-drill-size",
+    "threadSize": "1/4-26 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "5.3 mm Drill Bit",
+    "tapDrillInches": "0.2087 in",
+    "tapDrillMm": "5.30 mm",
+    "clearanceDrillNormal": "17/64 in (0.2656 in)",
+    "clearanceDrillClose": "F Drill Bit (0.2570 in)",
+    "engagementTarget": "80% thread engagement (55-deg British Fine)",
+    "summary": "Classic 1/4-inch 26 TPI British Standard Fine fastener widely used on vintage British cars (MG, Jaguar, Rolls-Royce) and classic motorcycles. A 5.3 mm drill bit (#4 at 0.2090 in) matches 1/4-26 BSF.",
+    "guideNotes": [
+      "A #4 wire drill (0.2090 in) is an exact imperial match for 5.3 mm (use #3 at 5.41 mm in very tough steel).",
+      "Do not confuse 1/4-26 BSF with 1/4-28 UNF or 1/4-26 BSCY (which uses a 60-degree angle).",
+      "Lubricate well and back off every half turn."
+    ],
+    "amazonSearchTerm": "1/4-26 BSF tap and 5.3mm drill bit"
+  },
+  {
+    "slug": "5-16-22-bsf-tap-drill-size",
+    "threadSize": "5/16-22 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "6.8 mm Drill Bit",
+    "tapDrillInches": "0.2677 in",
+    "tapDrillMm": "6.80 mm",
+    "clearanceDrillNormal": "21/64 in (0.3281 in)",
+    "clearanceDrillClose": "P Drill Bit (0.3230 in)",
+    "engagementTarget": "75% thread engagement (55-deg British Fine)",
+    "summary": "Classic 5/16-inch 22 TPI British Standard Fine bolt found across vintage British automotive engines, gearboxes, and early Land Rovers. A 6.8 mm drill bit (Letter H at 0.2660 in) is standard for 5/16-22 BSF.",
+    "guideNotes": [
+      "Letter H (6.76 mm) or 6.8 mm cuts smoothly in both aluminum casings and steel brackets.",
+      "Always verify 22 TPI pitch with a Whitworth gauge before ordering replacement bolts.",
+      "Use dedicated aluminum cutting fluid on vintage British engine castings."
+    ],
+    "amazonSearchTerm": "5/16-22 BSF tap and 6.8mm drill bit"
+  },
+  {
+    "slug": "3-8-20-bsf-tap-drill-size",
+    "threadSize": "3/8-20 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "8.2 mm Drill Bit",
+    "tapDrillInches": "0.3228 in",
+    "tapDrillMm": "8.20 mm",
+    "clearanceDrillNormal": "25/64 in (0.3906 in)",
+    "clearanceDrillClose": "W Drill Bit (0.3860 in)",
+    "engagementTarget": "80% thread engagement (55-deg British Fine)",
+    "summary": "Popular 3/8-inch 20 TPI British Standard Fine fastener found on classic British car suspensions, engine mounts, and older UK workshop machinery. An 8.2 mm drill bit (Letter P at 0.3230 in) matches 3/8-20 BSF.",
+    "guideNotes": [
+      "Letter P (0.3230 in) matches 8.2 mm almost exactly; in tough alloy steel, 21/64 in (8.33 mm) eases tapping load.",
+      "Never substitute 3/8-24 UNF bolts into classic 3/8-20 BSF castings.",
+      "Keep cutting oil flowing and clear chips every half turn."
+    ],
+    "amazonSearchTerm": "3/8-20 BSF tap and 8.2mm drill bit"
+  }
+]

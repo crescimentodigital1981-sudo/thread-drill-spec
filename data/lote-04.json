@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "g-1-8-28-bspp-tap-drill-size",
+    "threadSize": "G 1/8-28 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "8.8 mm Drill Bit",
+    "tapDrillInches": "0.3465 in",
+    "tapDrillMm": "8.80 mm",
+    "clearanceDrillNormal": "10.0 mm (0.3937 in)",
+    "clearanceDrillClose": "9.8 mm (0.3858 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Compact 1/8-inch British parallel pipe thread widely used on European espresso machines, pneumatic manifolds, and pressure gauges. An 8.8 mm drill (11/32 in is 8.73 mm) is the standard tap drill for G 1/8-28 BSPP.",
+    "guideNotes": [
+      "Do not confuse G 1/8-28 BSPP (28 TPI, 55-degree profile) with 1/8-27 NPT (27 TPI, 60-degree tapered).",
+      "BSPP parallel threads do not seal on the thread flanks; provide a flat spotface for a Dowty bonded washer or O-ring.",
+      "In US shops without an 8.8 mm bit, a Letter S drill (0.3480 in) is a close equivalent."
+    ],
+    "amazonSearchTerm": "G 1/8-28 BSPP tap and 8.8mm drill bit"
+  },
+  {
+    "slug": "g-1-4-19-bspp-tap-drill-size",
+    "threadSize": "G 1/4-19 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "11.8 mm Drill Bit",
+    "tapDrillInches": "0.4646 in",
+    "tapDrillMm": "11.80 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "13.3 mm (0.5236 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Most common European hydraulic test-port, air-line, and pressure-washer accessory parallel pipe thread. An 11.8 mm drill bit is the ISO standard tap drill for G 1/4-19 BSPP.",
+    "guideNotes": [
+      "Verify 19 TPI pitch carefully so G 1/4 BSPP is not mixed up with US 1/4-18 NPT.",
+      "If drilling with imperial bits, 15/32 in (0.4688 in / 11.91 mm) works well in tough steel.",
+      "Machine a clean perpendicular sealing face above the port for crush washers or ED seals."
+    ],
+    "amazonSearchTerm": "G 1/4-19 BSPP tap and 11.8mm drill bit"
+  },
+  {
+    "slug": "g-3-8-19-bspp-tap-drill-size",
+    "threadSize": "G 3/8-19 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "15.25 mm Drill Bit",
+    "tapDrillInches": "0.6004 in",
+    "tapDrillMm": "15.25 mm",
+    "clearanceDrillNormal": "17.0 mm (0.6693 in)",
+    "clearanceDrillClose": "16.8 mm (0.6614 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Standard 3/8-inch British parallel pipe thread used on European plumbing supply lines, commercial coffee gear, and hydraulic valves. A 15.25 mm (or 15.2 mm) drill bit matches G 3/8-19 BSPP.",
+    "guideNotes": [
+      "A 19/32 in fractional drill (0.5938 in / 15.08 mm) is slightly tight; 15.25 mm or 39/64 in (15.48 mm) cuts easier in steel.",
+      "Always confirm parallel (BSPP) vs tapered (BSPT) fittings before tapping valve blocks.",
+      "Use heavy tapping oil and break chips frequently on 19 TPI Whitworth-form flanks."
+    ],
+    "amazonSearchTerm": "G 3/8-19 BSPP tap and 15.25mm drill bit"
+  },
+  {
+    "slug": "g-1-2-14-bspp-tap-drill-size",
+    "threadSize": "G 1/2-14 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "19.0 mm Drill Bit",
+    "tapDrillInches": "0.7480 in",
+    "tapDrillMm": "19.00 mm",
+    "clearanceDrillNormal": "21.5 mm (0.8465 in)",
+    "clearanceDrillClose": "21.2 mm (0.8346 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Universal European shower, faucet, and hydraulic manifold parallel pipe thread. A 19.0 mm drill bit (virtually identical to 3/4 in at 19.05 mm) is the standard tap drill for G 1/2-14 BSPP.",
+    "guideNotes": [
+      "A standard US 3/4 in drill bit (0.7500 in / 19.05 mm) is an almost exact shop substitute for 19.0 mm.",
+      "Although both G 1/2 BSPP and 1/2 NPT have 14 TPI, their thread angle (55 vs 60 deg) and taper make them incompatible.",
+      "Pre-drill with a 10 mm pilot hole to keep the 19 mm bore true and smooth."
+    ],
+    "amazonSearchTerm": "G 1/2-14 BSPP tap and 19mm drill bit"
+  },
+  {
+    "slug": "g-5-8-14-bspp-tap-drill-size",
+    "threadSize": "G 5/8-14 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "21.0 mm Drill Bit",
+    "tapDrillInches": "0.8268 in",
+    "tapDrillMm": "21.00 mm",
+    "clearanceDrillNormal": "23.5 mm (0.9252 in)",
+    "clearanceDrillClose": "23.1 mm (0.9094 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Specialty 5/8-inch British parallel pipe thread common on UK gas regulators, beverage CO2 cylinders, and imported hydraulic blocks. A 21.0 mm drill bit is the standard tap drill for G 5/8-14 BSPP.",
+    "guideNotes": [
+      "Measure outer diameter carefully (22.91 mm) because G 5/8 sits closely between G 1/2 and G 3/4.",
+      "Step-drill up to 21.0 mm on a rigid drill press or lathe for clean concentricity.",
+      "Seal with an appropriate rated gasket or bonded seal washer on the flat port shoulder."
+    ],
+    "amazonSearchTerm": "G 5/8-14 BSPP tap and 21mm drill bit"
+  },
+  {
+    "slug": "g-3-4-14-bspp-tap-drill-size",
+    "threadSize": "G 3/4-14 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "24.5 mm Drill Bit",
+    "tapDrillInches": "0.9646 in",
+    "tapDrillMm": "24.50 mm",
+    "clearanceDrillNormal": "27.0 mm (1.0630 in)",
+    "clearanceDrillClose": "26.6 mm (1.0472 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "High-flow 3/4-inch British parallel pipe thread used on European washing machine valves, hydraulic returns, and industrial water manifolds. A 24.5 mm drill bit is the ISO tap drill for G 3/4-14 BSPP.",
+    "guideNotes": [
+      "Do not confuse G 3/4-14 BSPP (26.44 mm OD) with US 3/4-11.5 GHT garden hose thread.",
+      "A 31/32 in drill bit (24.61 mm) is the closest imperial shop equivalent.",
+      "Use heavy sulfur cutting oil and clear steel chips every quarter turn."
+    ],
+    "amazonSearchTerm": "G 3/4-14 BSPP tap and 24.5mm drill bit"
+  },
+  {
+    "slug": "g-7-8-14-bspp-tap-drill-size",
+    "threadSize": "G 7/8-14 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "28.25 mm Drill Bit",
+    "tapDrillInches": "1.1122 in",
+    "tapDrillMm": "28.25 mm",
+    "clearanceDrillNormal": "31.0 mm (1.2205 in)",
+    "clearanceDrillClose": "30.4 mm (1.1969 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Uncommon intermediate 7/8-inch British parallel pipe thread found on specialized European marine plumbing and vintage machine-tool coolant manifolds. A 28.25 mm bore is standard for G 7/8-14 BSPP.",
+    "guideNotes": [
+      "Bore to 28.25 mm (1.112 in) on a lathe or milling machine for best accuracy on this rare size.",
+      "Verify 14 TPI Whitworth form with a pitch gauge before ordering replacement adapters.",
+      "Support the tap straight with a tailstock center to avoid crooked thread engagement."
+    ],
+    "amazonSearchTerm": "G 7/8-14 BSPP tap"
+  },
+  {
+    "slug": "g-1-11-bspp-tap-drill-size",
+    "threadSize": "G 1-11 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "30.75 mm Drill Bit",
+    "tapDrillInches": "1.2106 in",
+    "tapDrillMm": "30.75 mm",
+    "clearanceDrillNormal": "34.0 mm (1.3386 in)",
+    "clearanceDrillClose": "33.5 mm (1.3189 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Standard 1-inch British parallel pipe thread widely used in European industrial pumps, large hydraulic tanks, and boiler ports. A 30.75 mm drill or bore matches G 1-11 BSPP.",
+    "guideNotes": [
+      "Notice the pitch jumps to 11 TPI on G 1 and larger BSPP threads (unlike US 1-11.5 NPT).",
+      "A 1-7/32 in drill (30.96 mm) works well in tough steel when metric boring bars are unavailable.",
+      "Use heavy extreme-pressure tapping lubricant and a long-handle tap wrench."
+    ],
+    "amazonSearchTerm": "G 1-11 BSPP pipe tap"
+  },
+  {
+    "slug": "g-1-1-4-11-bspp-tap-drill-size",
+    "threadSize": "G 1-1/4-11 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "39.5 mm Bore / Drill",
+    "tapDrillInches": "1.5551 in",
+    "tapDrillMm": "39.50 mm",
+    "clearanceDrillNormal": "42.5 mm (1.6732 in)",
+    "clearanceDrillClose": "42.1 mm (1.6575 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Large 1-1/4 inch British parallel pipe thread used on European sink traps, hydraulic suction lines, and pump housings. A 39.5 mm bored hole is the standard pre-tap diameter for G 1-1/4-11 BSPP.",
+    "guideNotes": [
+      "At 39.5 mm diameter, bore the minor diameter on a lathe or CNC mill rather than hand-drilling.",
+      "Check major diameter (41.91 mm) and 11 TPI pitch before machining replacement pump flanges.",
+      "Keep cutting fluid flowing continuously to prevent chatter on large 11 TPI flanks."
+    ],
+    "amazonSearchTerm": "G 1-1/4-11 BSPP pipe tap"
+  },
+  {
+    "slug": "g-1-1-2-11-bspp-tap-drill-size",
+    "threadSize": "G 1-1/2-11 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "45.25 mm Bore / Drill",
+    "tapDrillInches": "1.7815 in",
+    "tapDrillMm": "45.25 mm",
+    "clearanceDrillNormal": "48.5 mm (1.9094 in)",
+    "clearanceDrillClose": "48.0 mm (1.8898 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Heavy 1-1/2 inch British parallel pipe thread used on industrial fluid manifolds, commercial drainage fittings, and bulk tank flanges. Bore to 45.25 mm (1-25/32 in) before cutting G 1-1/2-11 BSPP.",
+    "guideNotes": [
+      "Single-point threading on a lathe or thread milling on a CNC is often cleaner than hand-tapping 1-1/2 BSPP.",
+      "Ensure a wide, flat sealing face for elastomeric gaskets or bonded sealing rings.",
+      "Deburr lead threads smoothly so large brass or stainless fittings engage without cross-threading."
+    ],
+    "amazonSearchTerm": "G 1-1/2-11 BSPP pipe tap"
+  },
+  {
+    "slug": "g-1-3-4-11-bspp-tap-drill-size",
+    "threadSize": "G 1-3/4-11 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "51.25 mm Bore / Drill",
+    "tapDrillInches": "2.0177 in",
+    "tapDrillMm": "51.25 mm",
+    "clearanceDrillNormal": "54.5 mm (2.1457 in)",
+    "clearanceDrillClose": "54.0 mm (2.1260 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Specialized 1-3/4 inch British parallel pipe thread encountered on heavy European hydraulic reservoirs and marine heat exchangers. Bore to 51.25 mm (2.018 in) prior to threading G 1-3/4-11 BSPP.",
+    "guideNotes": [
+      "Verify nominal size carefully because G 1-3/4 has a 53.75 mm major diameter.",
+      "Prefer CNC thread milling or lathe boring-bar threading for consistent Class A/B fit.",
+      "Clean and lubricate both mating faces before torquing large hydraulic seals."
+    ],
+    "amazonSearchTerm": "G 1-3/4 BSPP thread gauge"
+  },
+  {
+    "slug": "g-2-11-bspp-tap-drill-size",
+    "threadSize": "G 2-11 BSPP",
+    "system": "British Standard Pipe Parallel (BSPP)",
+    "tapDrill": "57.0 mm Bore / Drill",
+    "tapDrillInches": "2.2441 in",
+    "tapDrillMm": "57.00 mm",
+    "clearanceDrillNormal": "60.5 mm (2.3819 in)",
+    "clearanceDrillClose": "59.8 mm (2.3543 in)",
+    "engagementTarget": "Parallel seal thread (uses bonded washer or O-ring)",
+    "summary": "Industrial 2-inch British parallel pipe thread used on drum bungs, bulk transfer pumps, and heavy hydraulic tank returns. Bore to 57.0 mm (2-1/4 in is 57.15 mm) for G 2-11 BSPP.",
+    "guideNotes": [
+      "Do not confuse G 2-11 BSPP (59.61 mm OD) with US 2-11.5 NPT drum plugs.",
+      "Machine on a rigid lathe or mill with thread-milling tooling for clean, burr-free 55-degree crests.",
+      "Inspect sealing face flatness before installing a 2-inch Dowty washer or flat gasket."
+    ],
+    "amazonSearchTerm": "G 2-11 BSPP pipe tap"
+  },
+  {
+    "slug": "r-1-16-28-bspt-tap-drill-size",
+    "threadSize": "Rc 1/16-28 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "6.5 mm Drill Bit",
+    "tapDrillInches": "0.2559 in",
+    "tapDrillMm": "6.50 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Miniature 1/16-inch British tapered pipe thread used on imported lubrication lines, micro-pneumatic cylinders, and instrumentation blocks. A 6.5 mm drill bit is the standard straight tap drill for Rc 1/16-28 BSPT.",
+    "guideNotes": [
+      "Confirm 28 TPI BSPT vs 27 TPI US 1/16 NPT before tapping manifold ports.",
+      "Apply PTFE tape or anaerobic pipe sealant because BSPT seals on the tapered flanks.",
+      "Control tap depth carefully so fittings tighten within the proper gauge plane."
+    ],
+    "amazonSearchTerm": "1/16-28 BSPT pipe tap and 6.5mm drill bit"
+  },
+  {
+    "slug": "r-1-8-28-bspt-tap-drill-size",
+    "threadSize": "Rc 1/8-28 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "8.5 mm Drill Bit",
+    "tapDrillInches": "0.3346 in",
+    "tapDrillMm": "8.50 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Extremely common 1/8-inch British tapered pipe thread found on Japanese/European oil pressure sensors, turbo oil feeds, and air compressors. An 8.5 mm drill (21/64 in is 8.33 mm) is standard for Rc 1/8-28 BSPT.",
+    "guideNotes": [
+      "Many Japanese automotive oil pressure senders use 1/8-28 BSPT, NOT 1/8-27 NPT—forcing NPT cracks aluminum blocks.",
+      "An 8.5 mm straight bore (or Letter Q at 8.43 mm) gives clean cutting torque for 1:16 taper taps.",
+      "Test-fit the mating male R 1/8 fitting progressively to stop at the right depth."
+    ],
+    "amazonSearchTerm": "1/8-28 BSPT pipe tap and 8.5mm drill bit"
+  },
+  {
+    "slug": "r-1-4-19-bspt-tap-drill-size",
+    "threadSize": "Rc 1/4-19 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "11.4 mm Drill Bit",
+    "tapDrillInches": "0.4488 in",
+    "tapDrillMm": "11.40 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Popular 1/4-inch British tapered pipe thread used on imported pneumatic tools, Japanese coolant sensors, and hydraulic valves. An 11.4 mm drill (or 11.5 mm / 29/64 in in tough steel) prepares the bore for Rc 1/4-19 BSPT.",
+    "guideNotes": [
+      "Use a 1:16 tapered pipe reamer before tapping hard stainless steel to dramatically extend tap life.",
+      "Never cross-mate 1/4-19 BSPT with 1/4-18 NPT under pressure.",
+      "Clear heavy chips every half turn and verify depth with a BSPT ring or test fitting."
+    ],
+    "amazonSearchTerm": "1/4-19 BSPT pipe tap and 11.4mm drill bit"
+  },
+  {
+    "slug": "r-3-8-19-bspt-tap-drill-size",
+    "threadSize": "Rc 3/8-19 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "14.9 mm Drill Bit",
+    "tapDrillInches": "0.5866 in",
+    "tapDrillMm": "14.90 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Standard 3/8-inch British tapered pipe thread found on Asian and European air compressors, hydraulic pumps, and coolant fittings. A 14.9 mm (or 15.0 mm / 19/32 in) drill prepares the straight bore for Rc 3/8-19 BSPT.",
+    "guideNotes": [
+      "A 19/32 in drill (15.08 mm) eases cutting torque in steel while staying safe for straight-drilled BSPT ports.",
+      "Apply generous sulfur cutting oil because tapered pipe taps engage all flutes simultaneously.",
+      "Seal the assembled joint with PTFE tape or liquid thread sealant."
+    ],
+    "amazonSearchTerm": "3/8-19 BSPT pipe tap and 15mm drill bit"
+  },
+  {
+    "slug": "r-1-2-14-bspt-tap-drill-size",
+    "threadSize": "Rc 1/2-14 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "18.5 mm Drill Bit",
+    "tapDrillInches": "0.7283 in",
+    "tapDrillMm": "18.50 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "High-volume 1/2-inch British tapered pipe thread used on European radiators, industrial steam lines, and imported hydraulic pumps. An 18.5 mm drill (47/64 in is 18.65 mm) is standard for Rc 1/2-14 BSPT.",
+    "guideNotes": [
+      "Do not mix with US 1/2-14 NPT even though both have 14 TPI; the 55-degree Whitworth form leaks with 60-degree NPT.",
+      "Pre-drill a pilot hole and consider taper-reaming before tapping deep steel manifolds.",
+      "Stop tapping as soon as a clean test fitting reaches 4 to 5 hand-tight turns."
+    ],
+    "amazonSearchTerm": "1/2-14 BSPT pipe tap and 18.5mm drill bit"
+  },
+  {
+    "slug": "r-3-4-14-bspt-tap-drill-size",
+    "threadSize": "Rc 3/4-14 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "24.0 mm Drill Bit",
+    "tapDrillInches": "0.9449 in",
+    "tapDrillMm": "24.00 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Heavy 3/4-inch British tapered pipe thread common on imported industrial pumps, boiler headers, and agricultural sprayers. A 24.0 mm drill (15/16 in is 23.81 mm) prepares the bore for Rc 3/4-14 BSPT.",
+    "guideNotes": [
+      "Step-drill up to 24.0 mm in two or three passes on a rigid drill press.",
+      "Use extreme-pressure tapping paste and back off often to break wide tapered chips.",
+      "Check port wall thickness so high radial wedging loads from tapered fittings do not split cast housings."
+    ],
+    "amazonSearchTerm": "3/4-14 BSPT pipe tap and 24mm drill bit"
+  },
+  {
+    "slug": "r-1-11-bspt-tap-drill-size",
+    "threadSize": "Rc 1-11 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "30.25 mm Drill Bit",
+    "tapDrillInches": "1.1909 in",
+    "tapDrillMm": "30.25 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Industrial 1-inch British tapered pipe thread used on European fluid manifolds, irrigation headers, and compressor receivers. A 30.25 mm bore (1-3/16 in is 30.16 mm) is standard for Rc 1-11 BSPT.",
+    "guideNotes": [
+      "Always confirm 11 TPI BSPT versus 11.5 TPI US 1-inch NPT before cutting.",
+      "Taper-reaming prior to tapping greatly reduces torque in steel and cast iron.",
+      "Verify thread depth with an Rc 1 taper plug gauge."
+    ],
+    "amazonSearchTerm": "1-11 BSPT pipe tap"
+  },
+  {
+    "slug": "r-1-1-4-11-bspt-tap-drill-size",
+    "threadSize": "Rc 1-1/4-11 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "38.75 mm Bore / Drill",
+    "tapDrillInches": "1.5256 in",
+    "tapDrillMm": "38.75 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Large 1-1/4 inch British tapered pipe thread used in European industrial process piping and pump casings. Bore to 38.75 mm (or taper-bore 1:16) before tapping Rc 1-1/4-11 BSPT.",
+    "guideNotes": [
+      "Bore on a lathe or rigid mill and pre-taper the hole whenever tapping alloy steel.",
+      "Use heavy sulfur cutting oil and secure the workpiece firmly against high tapping torque.",
+      "Apply rated pipe dope or PTFE tape on final installation."
+    ],
+    "amazonSearchTerm": "1-1/4-11 BSPT pipe tap"
+  },
+  {
+    "slug": "r-1-1-2-11-bspt-tap-drill-size",
+    "threadSize": "Rc 1-1/2-11 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "44.5 mm Bore / Drill",
+    "tapDrillInches": "1.7520 in",
+    "tapDrillMm": "44.50 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Heavy-duty 1-1/2 inch British tapered pipe thread used on international industrial pumps, fuel headers, and bulk valves. Bore to 44.5 mm (1-3/4 in) before threading Rc 1-1/2-11 BSPT.",
+    "guideNotes": [
+      "Single-point lathe threading or CNC thread milling is strongly preferred over hand tapping at 1-1/2 inches.",
+      "Ensure solid boss wall thickness around tapered ports to prevent radial cracking.",
+      "Inspect with an ISO 7-1 gauge to verify proper stand-off depth."
+    ],
+    "amazonSearchTerm": "1-1/2-11 BSPT pipe tap"
+  },
+  {
+    "slug": "r-2-11-bspt-tap-drill-size",
+    "threadSize": "Rc 2-11 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "56.25 mm Bore / Drill",
+    "tapDrillInches": "2.2146 in",
+    "tapDrillMm": "56.25 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Large 2-inch British tapered pipe thread for European plant headers, tank flanges, and heavy marine valves. Bore to 56.25 mm (2-7/32 in) prior to taper-reaming and threading Rc 2-11 BSPT.",
+    "guideNotes": [
+      "Machine a 1:16 internal taper on a lathe before chasing or tapping 2-inch BSPT.",
+      "Never force US 2-11.5 NPT fittings into an 11 TPI BSPT housing.",
+      "Use heavy pipe sealant rated for the service fluid and operating pressure."
+    ],
+    "amazonSearchTerm": "2-11 BSPT pipe tap"
+  },
+  {
+    "slug": "1-16-27-npt-tap-drill-size",
+    "threadSize": "1/16-27 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "D Drill Bit",
+    "tapDrillInches": "0.2460 in",
+    "tapDrillMm": "6.25 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Smallest standard US National Pipe Taper size, widely used on miniature pneumatic valves, grease fittings, and instrumentation blocks. A Letter D drill (0.2460 in) is the ASME standard tap drill for 1/16-27 NPT.",
+    "guideNotes": [
+      "A 1/4 in drill (0.2500 in) is slightly oversized and reduces remaining tap depth; use Letter D (0.2460 in) or 6.25 mm.",
+      "Verify 27 TPI NPT against 28 TPI 1/16 BSPT on imported pneumatic parts.",
+      "Tap slowly and check depth frequently with a clean male fitting."
+    ],
+    "amazonSearchTerm": "1/16-27 NPT pipe tap and Letter D drill bit"
+  },
+  {
+    "slug": "1-1-4-11-5-npt-tap-drill-size",
+    "threadSize": "1-1/4-11.5 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "1-1/2 in Drill Bit",
+    "tapDrillInches": "1.5000 in",
+    "tapDrillMm": "38.10 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Heavy 1-1/4 inch US National Pipe Taper thread common on pool pumps, commercial plumbing headers, and industrial air receivers. A 1-1/2 in straight drill (1.5000 in) is the standard tap drill for 1-1/4-11.5 NPT.",
+    "guideNotes": [
+      "Taper-reaming the 1-1/2 in bore before tapping significantly lowers cutting torque in steel.",
+      "Use heavy sulfur cutting oil and clamp the manifold securely.",
+      "Check engagement with an L1 NPT plug gauge or test nipple until hand-tight depth is reached."
+    ],
+    "amazonSearchTerm": "1-1/4-11.5 NPT pipe tap"
+  },
+  {
+    "slug": "1-1-2-11-5-npt-tap-drill-size",
+    "threadSize": "1-1/2-11.5 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "1-47/64 in Bore / Drill",
+    "tapDrillInches": "1.7344 in",
+    "tapDrillMm": "44.05 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Industrial 1-1/2 inch US National Pipe Taper thread used on centrifugal pumps, bulk water lines, and HVAC chillers. A 1-47/64 in (1.734 in) straight bore prepares the hole for 1-1/2-11.5 NPT.",
+    "guideNotes": [
+      "Bore on a lathe or vertical mill with a 1:16 taper rather than hand-drilling solid steel.",
+      "Use abundant extreme-pressure tapping lubricant and clear chips often.",
+      "Always seal with PTFE tape or pipe joint compound on assembly."
+    ],
+    "amazonSearchTerm": "1-1/2-11.5 NPT pipe tap"
+  },
+  {
+    "slug": "2-11-5-npt-tap-drill-size",
+    "threadSize": "2-11.5 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "2-7/32 in Bore / Drill",
+    "tapDrillInches": "2.2188 in",
+    "tapDrillMm": "56.36 mm",
+    "clearanceDrillNormal": "Not applicable (tapered seal thread)",
+    "clearanceDrillClose": "Not applicable (tapered seal thread)",
+    "engagementTarget": "1:16 tapered interference seal (requires sealant)",
+    "summary": "Standard 2-inch US National Pipe Taper thread found on 55-gallon steel drum bungs, fire protection headers, and commercial pump flanges. Bore to 2-7/32 in (2.219 in) before taper-reaming and threading 2-11.5 NPT.",
+    "guideNotes": [
+      "At 2 inches, single-point CNC/lathe threading or thread milling produces cleaner results than manual tapping.",
+      "Verify steel drum plugs carefully because some drums use 2-inch NPS (straight) or 2-inch buttress threads instead of NPT.",
+      "Confirm proper L1 stand-off gauge depth to prevent fittings from bottoming out."
+    ],
+    "amazonSearchTerm": "2-11.5 NPT pipe tap"
+  },
+  {
+    "slug": "1-8-27-npsm-tap-drill-size",
+    "threadSize": "1/8-27 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "11/32 in Drill Bit",
+    "tapDrillInches": "0.3438 in",
+    "tapDrillMm": "8.73 mm",
+    "clearanceDrillNormal": "13/32 in (0.4063 in)",
+    "clearanceDrillClose": "Z Drill Bit (0.4130 in)",
+    "engagementTarget": "Straight mechanical pipe thread (seals via gasket/swivel)",
+    "summary": "Straight (non-tapered) 1/8-inch US pipe thread used on lamp hardware, swivel hydraulic adapters, and mechanical locknuts. An 11/32 in drill bit (or Letter S in tough steel) is standard for 1/8-27 NPSM.",
+    "guideNotes": [
+      "Unlike 1/8-27 NPT, NPSM has zero taper and uses a slightly larger tap drill (11/32 in vs Letter R).",
+      "NPSM joints require a gasket, O-ring, or 30-degree cone seat to seal fluid pressure.",
+      "Confirm whether lamp tubing is 1/8-27 NPSM (0.405 in OD) before tapping decorative bases."
+    ],
+    "amazonSearchTerm": "1/8-27 NPSM straight pipe tap and 11/32 drill bit"
+  },
+  {
+    "slug": "1-4-18-npsm-tap-drill-size",
+    "threadSize": "1/4-18 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "7/16 in Drill Bit",
+    "tapDrillInches": "0.4375 in",
+    "tapDrillMm": "11.11 mm",
+    "clearanceDrillNormal": "35/64 in (0.5469 in)",
+    "clearanceDrillClose": "17/32 in (0.5313 in)",
+    "engagementTarget": "Straight mechanical pipe thread (seals via gasket/swivel)",
+    "summary": "Straight 1/4-inch US pipe thread used on hydraulic swivel nuts, bulkhead locknuts, and light-fixture couplings. A 7/16 in drill (or 29/64 in for slightly looser Class 2B fit) matches 1/4-18 NPSM.",
+    "guideNotes": [
+      "Do not use a tapered 1/4 NPT tap if you need a fitting or locknut to thread all the way through cleanly.",
+      "Use generous cutting oil because 18 TPI straight pipe threads remove substantial material.",
+      "Pair with an O-ring or flat sealing washer when used on pressurized fluid lines."
+    ],
+    "amazonSearchTerm": "1/4-18 NPSM straight pipe tap and 7/16 drill bit"
+  },
+  {
+    "slug": "3-8-18-npsm-tap-drill-size",
+    "threadSize": "3/8-18 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "37/64 in Drill Bit",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "11/16 in (0.6875 in)",
+    "clearanceDrillClose": "43/64 in (0.6719 in)",
+    "engagementTarget": "Straight mechanical pipe thread (seals via gasket/swivel)",
+    "summary": "Straight 3/8-inch US mechanical pipe thread widely used on hydraulic swivel unions, electrical conduit locknuts, and sensor bulkheads. A 37/64 in drill bit is the standard tap drill for 3/8-18 NPSM.",
+    "guideNotes": [
+      "A 19/32 in drill (0.5938 in) eases cutting load in stainless steel while keeping reliable mechanical engagement.",
+      "Verify straight NPSM vs tapered NPT before cutting swivel mating adapters.",
+      "Deburr both sides of bulkhead plates so locknuts tighten flush."
+    ],
+    "amazonSearchTerm": "3/8-18 NPSM straight pipe tap and 37/64 drill bit"
+  },
+  {
+    "slug": "1-2-14-npsm-tap-drill-size",
+    "threadSize": "1/2-14 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "23/32 in Drill Bit",
+    "tapDrillInches": "0.7188 in",
+    "tapDrillMm": "18.26 mm",
+    "clearanceDrillNormal": "55/64 in (0.8594 in)",
+    "clearanceDrillClose": "27/32 in (0.8438 in)",
+    "engagementTarget": "Straight mechanical pipe thread (seals via gasket/swivel)",
+    "summary": "Very common straight 1/2-inch US pipe thread used on faucet supply shanks, electrical conduit hubs, and hydraulic swivels. A 23/32 in drill bit (or 47/64 in in tough steel) prepares the bore for 1/2-14 NPSM.",
+    "guideNotes": [
+      "Standard US kitchen and bathroom faucet shanks use 1/2-14 NPSM straight threads with a cone washer seal.",
+      "Step-drill up to 23/32 in (18.26 mm) to keep the bore round and centered.",
+      "Apply cutting fluid generously and reverse frequently to clear wide chips."
+    ],
+    "amazonSearchTerm": "1/2-14 NPSM straight pipe tap and 23/32 drill bit"
+  }
+]
