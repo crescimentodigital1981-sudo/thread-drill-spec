@@ -1,9 +1,9 @@
-import ThreadFinder, { type ThreadSpec } from "@/components/ThreadFinder";
-import specsData from "@/data/specs.json";
-
-const specs = specsData as ThreadSpec[];
+import ThreadFinder from "@/components/ThreadFinder";
+import { getAllSpecs } from "@/lib/specs";
 
 export default function HomePage() {
+  const specs = getAllSpecs();
+
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
       <header className="mb-8 space-y-2">
