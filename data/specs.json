@@ -715,5 +715,545 @@
       "Ensure solid material around the port before tapping."
     ],
     "amazonSearchTerm": "1-11.5 NPT pipe tap and 1-1/8 drill bit"
+  },
+  {
+    "slug": "m3x0-35-metric-fine-tap-drill-size",
+    "threadSize": "M3 x 0.35",
+    "system": "ISO Metric Fine",
+    "tapDrill": "2.65 mm Drill Bit",
+    "tapDrillInches": "0.1043 in",
+    "tapDrillMm": "2.65 mm",
+    "clearanceDrillNormal": "3.4 mm (0.1339 in)",
+    "clearanceDrillClose": "3.2 mm (0.1260 in)",
+    "engagementTarget": "75% thread engagement (precision fine metal)",
+    "summary": "Precision miniature metric fine thread used in optical mounts, camera housings, and micro-adjusters. A 2.65 mm drill targets roughly 75% engagement for the delicate 0.35 mm pitch.",
+    "guideNotes": [
+      "Use a sensitive pin vise or precision tap guide because M3 x 0.35 taps snap easily under side load.",
+      "Apply light cutting fluid and clear fine chips frequently to avoid tearing shallow threads.",
+      "In stainless steel, consider a 2.70 mm drill to reduce tapping torque."
+    ],
+    "amazonSearchTerm": "M3 x 0.35 tap and 2.65mm drill bit"
+  },
+  {
+    "slug": "m4x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M4 x 0.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "3.5 mm Drill Bit",
+    "tapDrillInches": "0.1378 in",
+    "tapDrillMm": "3.50 mm",
+    "clearanceDrillNormal": "4.5 mm (0.1772 in)",
+    "clearanceDrillClose": "4.3 mm (0.1693 in)",
+    "engagementTarget": "75% thread engagement (general fine metal)",
+    "summary": "Fine-pitch M4 fastener common in instrumentation, RC hardware, and thin-wall aluminum enclosures where M4 x 0.7 is too coarse. Subtracting the 0.5 mm pitch gives a clean 3.5 mm tap drill.",
+    "guideNotes": [
+      "Verify the screw pitch with a thread gauge so M4 x 0.5 is not confused with standard M4 x 0.7.",
+      "Keep the tap strictly square on thin walls so the finer crests engage cleanly.",
+      "Use kerosene or aluminum cutting fluid in soft aluminum to prevent galling."
+    ],
+    "amazonSearchTerm": "M4 x 0.5 tap and 3.5mm drill bit"
+  },
+  {
+    "slug": "m5x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M5 x 0.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "4.5 mm Drill Bit",
+    "tapDrillInches": "0.1772 in",
+    "tapDrillMm": "4.50 mm",
+    "clearanceDrillNormal": "5.5 mm (0.2165 in)",
+    "clearanceDrillClose": "5.3 mm (0.2087 in)",
+    "engagementTarget": "75% thread engagement (precision fine metal)",
+    "summary": "Extra-fine M5 thread used in carburetor jets, optical adjusters, and precision laboratory clamps. A 4.5 mm drill provides clean engagement for the shallow 0.5 mm pitch.",
+    "guideNotes": [
+      "Chamfer the hole entrance lightly before starting to help the fine lead-in threads catch straight.",
+      "Do not force the tap in blind holes; switch to a bottoming tap for the final few threads.",
+      "Clean threads with compressed air before test-fitting precision brass or steel screws."
+    ],
+    "amazonSearchTerm": "M5 x 0.5 tap and 4.5mm drill bit"
+  },
+  {
+    "slug": "m6x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M6 x 0.75",
+    "system": "ISO Metric Fine",
+    "tapDrill": "5.25 mm Drill Bit",
+    "tapDrillInches": "0.2067 in",
+    "tapDrillMm": "5.25 mm",
+    "clearanceDrillNormal": "6.6 mm (0.2598 in)",
+    "clearanceDrillClose": "6.4 mm (0.2520 in)",
+    "engagementTarget": "75% thread engagement (general fine metal)",
+    "summary": "Fine-pitch M6 fastener found in motorcycle controls, carburetor adjusters, and thin-wall tubing fittings. A 5.25 mm drill matches the 0.75 mm pitch cleanly.",
+    "guideNotes": [
+      "If a 5.25 mm bit is unavailable, a 5.3 mm bit works well in tough alloy or stainless steel.",
+      "Always verify against standard M6 x 1.0 before tapping replacement parts.",
+      "Back the tap off every half turn to break stringy chips cleanly."
+    ],
+    "amazonSearchTerm": "M6 x 0.75 tap and 5.25mm drill bit"
+  },
+  {
+    "slug": "m6x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M6 x 0.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "5.5 mm Drill Bit",
+    "tapDrillInches": "0.2165 in",
+    "tapDrillMm": "5.50 mm",
+    "clearanceDrillNormal": "6.6 mm (0.2598 in)",
+    "clearanceDrillClose": "6.4 mm (0.2520 in)",
+    "engagementTarget": "75% thread engagement (extra-fine adjustment)",
+    "summary": "Extra-fine M6 thread used on micrometer-style adjusters, bicycle barrel adjusters, and pneumatic needles. A 5.5 mm drill leaves accurate stock for the 0.5 mm thread depth.",
+    "guideNotes": [
+      "Measure the drilled bore with a pin gauge or calipers because oversize holes rapidly reduce shallow thread engagement.",
+      "Use high-lubricity tapping oil to preserve smooth adjustment feel.",
+      "Avoid powered tapping on M6 x 0.5 unless using a rigid synchronized tapping cycle."
+    ],
+    "amazonSearchTerm": "M6 x 0.5 tap and 5.5mm drill bit"
+  },
+  {
+    "slug": "m7x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M7 x 0.75",
+    "system": "ISO Metric Fine",
+    "tapDrill": "6.25 mm Drill Bit",
+    "tapDrillInches": "0.2461 in",
+    "tapDrillMm": "6.25 mm",
+    "clearanceDrillNormal": "7.6 mm (0.2992 in)",
+    "clearanceDrillClose": "7.4 mm (0.2913 in)",
+    "engagementTarget": "75% thread engagement (specialty fine metal)",
+    "summary": "Specialty M7 fine thread seen in vintage European scooters, brake bleeders, and precision collet nuts. A 6.25 mm drill is the standard cutting tap size for M7 x 0.75.",
+    "guideNotes": [
+      "Confirm whether the existing part is M7 x 0.75 or coarse M7 x 1.0 before drilling.",
+      "A 6.3 mm drill can be substituted in harder steels to prevent binding.",
+      "Use a taper tap first when cutting deep holes in cast aluminum housings."
+    ],
+    "amazonSearchTerm": "M7 x 0.75 tap and 6.25mm drill bit"
+  },
+  {
+    "slug": "m8x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M8 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "7.0 mm Drill Bit",
+    "tapDrillInches": "0.2756 in",
+    "tapDrillMm": "7.00 mm",
+    "clearanceDrillNormal": "9.0 mm (0.3543 in)",
+    "clearanceDrillClose": "8.4 mm (0.3307 in)",
+    "engagementTarget": "75% thread engagement (automotive/general fine)",
+    "summary": "Very common fine-pitch M8 thread used in automotive suspension links, motorcycle brake hardware, and machine collars. Subtracting 1.0 mm from 8.0 mm gives the standard 7.0 mm tap drill.",
+    "guideNotes": [
+      "Check carefully against standard M8 x 1.25 before threading replacement automotive brackets.",
+      "Apply sulfur-based cutting oil on steel or dedicated aluminum lube on alloy castings.",
+      "Clear chips completely on blind engine-case holes to avoid cracking the bottom wall."
+    ],
+    "amazonSearchTerm": "M8 x 1.0 tap and 7mm drill bit"
+  },
+  {
+    "slug": "m8x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M8 x 0.75",
+    "system": "ISO Metric Fine",
+    "tapDrill": "7.25 mm Drill Bit",
+    "tapDrillInches": "0.2854 in",
+    "tapDrillMm": "7.25 mm",
+    "clearanceDrillNormal": "9.0 mm (0.3543 in)",
+    "clearanceDrillClose": "8.4 mm (0.3307 in)",
+    "engagementTarget": "75% thread engagement (extra-fine metal)",
+    "summary": "Extra-fine M8 thread used on small rotary tool collets, optical tubes, and fine tension adjusters. A 7.25 mm drill matches the shallow 0.75 mm pitch.",
+    "guideNotes": [
+      "Use a sharp drill at controlled RPM so the bore does not drill oversize in brass or aluminum.",
+      "Start the tap with a drill press spindle or tapping block to prevent cross-threading.",
+      "Inspect the first two threads closely because fine pitches cross-thread more easily than coarse fasteners."
+    ],
+    "amazonSearchTerm": "M8 x 0.75 tap and 7.25mm drill bit"
+  },
+  {
+    "slug": "m9x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M9 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "8.0 mm Drill Bit",
+    "tapDrillInches": "0.3150 in",
+    "tapDrillMm": "8.00 mm",
+    "clearanceDrillNormal": "10.0 mm (0.3937 in)",
+    "clearanceDrillClose": "9.5 mm (0.3740 in)",
+    "engagementTarget": "75% thread engagement (specialty fine metal)",
+    "summary": "Non-preferred intermediate fine thread found in European automotive brake guide pins, bicycle hubs, and specialized machinery repairs. An 8.0 mm drill is widely available and matches M9 x 1.0.",
+    "guideNotes": [
+      "Double-check the pitch because M9 also appears in 1.25 mm and 0.75 mm variants.",
+      "Use plenty of cutting oil when repairing worn caliper brackets or steel spindles.",
+      "Deburr both sides of through-holes after tapping for smooth bolt entry."
+    ],
+    "amazonSearchTerm": "M9 x 1.0 tap and 8mm drill bit"
+  },
+  {
+    "slug": "m9x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M9 x 0.75",
+    "system": "ISO Metric Fine",
+    "tapDrill": "8.25 mm Drill Bit",
+    "tapDrillInches": "0.3248 in",
+    "tapDrillMm": "8.25 mm",
+    "clearanceDrillNormal": "10.0 mm (0.3937 in)",
+    "clearanceDrillClose": "9.5 mm (0.3740 in)",
+    "engagementTarget": "75% thread engagement (precision fine metal)",
+    "summary": "Extra-fine M9 thread used in specialized instrument fittings, miniature pneumatic valves, and custom tool holders. An 8.25 mm drill maintains clean 75% thread depth.",
+    "guideNotes": [
+      "Verify bore diameter before tapping because M9 x 0.75 has minimal radial margin.",
+      "Turn slowly with steady two-hand torque on the tap wrench.",
+      "Clean and lubricate both mating parts before final assembly."
+    ],
+    "amazonSearchTerm": "M9 x 0.75 tap and 8.25mm drill bit"
+  },
+  {
+    "slug": "m10x1-25-metric-fine-tap-drill-size",
+    "threadSize": "M10 x 1.25",
+    "system": "ISO Metric Fine",
+    "tapDrill": "8.8 mm Drill Bit",
+    "tapDrillInches": "0.3465 in",
+    "tapDrillMm": "8.80 mm",
+    "clearanceDrillNormal": "11.0 mm (0.4331 in)",
+    "clearanceDrillClose": "10.5 mm (0.4134 in)",
+    "engagementTarget": "75% thread engagement (automotive fine)",
+    "summary": "One of the most popular fine metric threads in Japanese cars, motorcycles, and small engines (JIS standard). An 8.8 mm drill is the standard shop tap drill (8.75 mm theoretical) for M10 x 1.25.",
+    "guideNotes": [
+      "Never confuse M10 x 1.25 with standard M10 x 1.5 coarse or M10 x 1.0 brake-line threads.",
+      "A 11/32 in bit (8.73 mm) is a very close inch alternative in mild steel or aluminum.",
+      "Use generous cutting oil on suspension and exhaust manifold studs."
+    ],
+    "amazonSearchTerm": "M10 x 1.25 tap and 8.8mm drill bit"
+  },
+  {
+    "slug": "m10x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M10 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "9.0 mm Drill Bit",
+    "tapDrillInches": "0.3543 in",
+    "tapDrillMm": "9.00 mm",
+    "clearanceDrillNormal": "11.0 mm (0.4331 in)",
+    "clearanceDrillClose": "10.5 mm (0.4134 in)",
+    "engagementTarget": "75% thread engagement (automotive/lamp/bicycle)",
+    "summary": "Extra-fine M10 thread widely used on automotive brake banjo bolts, grease zerks, lighting lamp pipes, and bicycle derailleur hangers. A 9.0 mm drill gives clean engagement.",
+    "guideNotes": [
+      "Verify whether a brake fitting is M10 x 1.0 or M10 x 1.25 before chasing or tapping.",
+      "When tapping thin lamp pipe or bicycle hangers, align carefully to keep the fastener perpendicular.",
+      "Flush all metal shavings completely out of hydraulic brake ports after tapping."
+    ],
+    "amazonSearchTerm": "M10 x 1.0 tap and 9mm drill bit"
+  },
+  {
+    "slug": "m10x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M10 x 0.75",
+    "system": "ISO Metric Fine",
+    "tapDrill": "9.25 mm Drill Bit",
+    "tapDrillInches": "0.3642 in",
+    "tapDrillMm": "9.25 mm",
+    "clearanceDrillNormal": "11.0 mm (0.4331 in)",
+    "clearanceDrillClose": "10.5 mm (0.4134 in)",
+    "engagementTarget": "75% thread engagement (precision instrument)",
+    "summary": "Ultra-fine M10 thread common in panel-mount potentiometers, miniature pressure gauges, and optical housings. A 9.25 mm drill maintains proper minor diameter for the 0.75 mm pitch.",
+    "guideNotes": [
+      "Use a 9.2 mm or 9.25 mm drill depending on material hardness, avoiding oversize chatter.",
+      "Back off frequently to prevent fine chips from wedging in shallow flutes.",
+      "Test-fit a gauge nut gently without forcing the first turn."
+    ],
+    "amazonSearchTerm": "M10 x 0.75 tap and 9.25mm drill bit"
+  },
+  {
+    "slug": "m11x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M11 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "10.0 mm Drill Bit",
+    "tapDrillInches": "0.3937 in",
+    "tapDrillMm": "10.00 mm",
+    "clearanceDrillNormal": "12.0 mm (0.4724 in)",
+    "clearanceDrillClose": "11.5 mm (0.4528 in)",
+    "engagementTarget": "75% thread engagement (specialty fine metal)",
+    "summary": "Specialty M11 fine thread found in automotive seat-belt anchors, valve assemblies, and specific engine head repairs. A standard 10.0 mm drill bit matches M11 x 1.0 directly.",
+    "guideNotes": [
+      "Confirm pitch carefully because M11 also exists in 1.25 mm and 1.5 mm automotive head-bolt sizes.",
+      "Use heavy-duty tapping oil in high-tensile steel brackets.",
+      "Never reuse damaged safety-critical threads without inspecting engagement depth."
+    ],
+    "amazonSearchTerm": "M11 x 1.0 tap and 10mm drill bit"
+  },
+  {
+    "slug": "m12x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M12 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "10.5 mm Drill Bit",
+    "tapDrillInches": "0.4134 in",
+    "tapDrillMm": "10.50 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "13.0 mm (0.5118 in)",
+    "engagementTarget": "75% thread engagement (automotive/machinery fine)",
+    "summary": "Extremely common automotive and machinery fine thread used on European wheel lug bolts, oil drain plugs, and suspension arms. A 10.5 mm drill is the standard tap drill for M12 x 1.5.",
+    "guideNotes": [
+      "Confirm whether the vehicle uses M12 x 1.5 or M12 x 1.25 before servicing wheel hubs or studs.",
+      "Use a sturdy two-handle tap wrench and steady cutting oil in steel hubs.",
+      "Chamfer the hole edge to reduce burr formation on sealing drain-plug faces."
+    ],
+    "amazonSearchTerm": "M12 x 1.5 tap and 10.5mm drill bit"
+  },
+  {
+    "slug": "m12x1-25-metric-fine-tap-drill-size",
+    "threadSize": "M12 x 1.25",
+    "system": "ISO Metric Fine",
+    "tapDrill": "10.8 mm Drill Bit",
+    "tapDrillInches": "0.4252 in",
+    "tapDrillMm": "10.80 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "13.0 mm (0.5118 in)",
+    "engagementTarget": "75% thread engagement (automotive fine)",
+    "summary": "Standard Japanese automotive lug-stud, shift-knob, and motorcycle axle thread. A 10.8 mm drill is the standard ISO cutting tap drill (10.75 mm exact) for M12 x 1.25.",
+    "guideNotes": [
+      "Do not mix M12 x 1.25 with M12 x 1.5 or coarse M12 x 1.75 fasteners.",
+      "A 27/64 in bit (10.72 mm) is a very close inch substitute in softer metals.",
+      "Keep the tap aligned squarely when threading deep axle blocks or shift adapters."
+    ],
+    "amazonSearchTerm": "M12 x 1.25 tap and 10.8mm drill bit"
+  },
+  {
+    "slug": "m12x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M12 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "11.0 mm Drill Bit",
+    "tapDrillInches": "0.4331 in",
+    "tapDrillMm": "11.00 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "13.0 mm (0.5118 in)",
+    "engagementTarget": "75% thread engagement (extra-fine metal)",
+    "summary": "Extra-fine M12 thread used on industrial proximity sensors, bulkhead switches, and fine spindle locknuts. An 11.0 mm drill bit gives reliable engagement for the 1.0 mm pitch.",
+    "guideNotes": [
+      "Thin-wall sensor nuts have shallow threads, so avoid drilling oversize.",
+      "Use a taper tap to start cleanly in steel mounting plates.",
+      "Deburr both faces of sheet-metal brackets before installing sensor locknuts."
+    ],
+    "amazonSearchTerm": "M12 x 1.0 tap and 11mm drill bit"
+  },
+  {
+    "slug": "m14x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M14 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "12.5 mm Drill Bit",
+    "tapDrillInches": "0.4921 in",
+    "tapDrillMm": "12.50 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "15.0 mm (0.5906 in)",
+    "engagementTarget": "75% thread engagement (automotive/hydraulic fine)",
+    "summary": "Heavy-duty fine metric thread widely used on truck wheel lugs, oil drain pans, and metric hydraulic adapters. A 12.5 mm drill is the standard tap drill for M14 x 1.5.",
+    "guideNotes": [
+      "A 1/2 in drill (12.70 mm) is slightly oversize and lowers thread engagement; use 12.5 mm when maximum strength matters.",
+      "Apply thick cutting oil and break chips every quarter to half turn in tough steel.",
+      "Keep sealing faces around drain-plug ports flat and free of raised burrs."
+    ],
+    "amazonSearchTerm": "M14 x 1.5 tap and 12.5mm drill bit"
+  },
+  {
+    "slug": "m14x1-25-metric-fine-tap-drill-size",
+    "threadSize": "M14 x 1.25",
+    "system": "ISO Metric Fine",
+    "tapDrill": "12.8 mm Drill Bit",
+    "tapDrillInches": "0.5039 in",
+    "tapDrillMm": "12.80 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "15.0 mm (0.5906 in)",
+    "engagementTarget": "75% thread engagement (spark plug / fine metal)",
+    "summary": "The classic automotive spark plug thread found across millions of gasoline engines in the US. A 12.8 mm drill is the standard ISO tap drill (12.75 mm theoretical) for M14 x 1.25.",
+    "guideNotes": [
+      "When repairing stripped aluminum cylinder heads, check whether a dedicated spark-plug thread insert kit requires a larger STI drill size.",
+      "Use grease on tap flutes when chasing threads in place to help trap fine aluminum chips.",
+      "Always verify seating washer or taper seat cleanliness after threading."
+    ],
+    "amazonSearchTerm": "M14 x 1.25 spark plug tap and 12.8mm drill bit"
+  },
+  {
+    "slug": "m14x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M14 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "13.0 mm Drill Bit",
+    "tapDrillInches": "0.5118 in",
+    "tapDrillMm": "13.00 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "15.0 mm (0.5906 in)",
+    "engagementTarget": "75% thread engagement (extra-fine metal)",
+    "summary": "Extra-fine M14 thread found on precision spindle nuts, motorcycle steering stems, and instrument collars. A 13.0 mm drill bit provides standard 75% thread engagement.",
+    "guideNotes": [
+      "Pre-drill with a smaller pilot bit before stepping up to 13.0 mm for a rounder, truer bore.",
+      "Keep alignment dead square because large-diameter 1.0 mm pitches cross-thread easily.",
+      "Clean and oil the threads thoroughly before torquing thin collar nuts."
+    ],
+    "amazonSearchTerm": "M14 x 1.0 tap and 13mm drill bit"
+  },
+  {
+    "slug": "m15x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M15 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "13.5 mm Drill Bit",
+    "tapDrillInches": "0.5315 in",
+    "tapDrillMm": "13.50 mm",
+    "clearanceDrillNormal": "16.5 mm (0.6496 in)",
+    "clearanceDrillClose": "16.0 mm (0.6299 in)",
+    "engagementTarget": "75% thread engagement (bicycle/specialty fine)",
+    "summary": "Specialty M15 fine thread commonly seen on modern mountain-bike thru-axles, precision bearing locknuts, and specialty shaft ends. A 13.5 mm drill is the standard tap drill.",
+    "guideNotes": [
+      "Double-check bicycle thru-axle pitch because M15 axles also appear in 1.0 mm pitch variants.",
+      "Use aluminum-safe cutting fluid when threading alloy fork dropouts or axle blocks.",
+      "Verify full engagement length before applying axle clamping torque."
+    ],
+    "amazonSearchTerm": "M15 x 1.5 tap and 13.5mm drill bit"
+  },
+  {
+    "slug": "m16x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M16 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "14.5 mm Drill Bit",
+    "tapDrillInches": "0.5709 in",
+    "tapDrillMm": "14.50 mm",
+    "clearanceDrillNormal": "17.5 mm (0.6890 in)",
+    "clearanceDrillClose": "17.0 mm (0.6693 in)",
+    "engagementTarget": "75% thread engagement (industrial/conduit fine)",
+    "summary": "Widely used industrial fine thread for M16 cable glands, metric hydraulic ports, and heavy automotive tie-rod ends. A 14.5 mm drill matches the 1.5 mm pitch accurately.",
+    "guideNotes": [
+      "Step-drill the 14.5 mm hole using a 6 to 8 mm pilot first for better concentricity.",
+      "Confirm right-hand vs left-hand thread direction on automotive tie-rod sleeves.",
+      "Use a large T-handle or heavy bar wrench to maintain even torque on both sides."
+    ],
+    "amazonSearchTerm": "M16 x 1.5 tap and 14.5mm drill bit"
+  },
+  {
+    "slug": "m16x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M16 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "15.0 mm Drill Bit",
+    "tapDrillInches": "0.5906 in",
+    "tapDrillMm": "15.00 mm",
+    "clearanceDrillNormal": "17.5 mm (0.6890 in)",
+    "clearanceDrillClose": "17.0 mm (0.6693 in)",
+    "engagementTarget": "75% thread engagement (extra-fine precision)",
+    "summary": "Extra-fine M16 thread found on precision pneumatic cylinders, micrometer barrels, and specialty sensor housings. A 15.0 mm drill bit gives clean 75% engagement.",
+    "guideNotes": [
+      "Drill on a rigid drill press or mill so a 15.0 mm bit does not chatter oversize.",
+      "Use generous lubricant and stop often to clear fine chips from all flutes.",
+      "Protect the finished threads with a cap or sleeve during handling."
+    ],
+    "amazonSearchTerm": "M16 x 1.0 tap and 15mm drill bit"
+  },
+  {
+    "slug": "m18x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M18 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "16.5 mm Drill Bit",
+    "tapDrillInches": "0.6496 in",
+    "tapDrillMm": "16.50 mm",
+    "clearanceDrillNormal": "20.0 mm (0.7874 in)",
+    "clearanceDrillClose": "19.0 mm (0.7480 in)",
+    "engagementTarget": "75% thread engagement (automotive O2 sensor / fine)",
+    "summary": "The universal automotive oxygen (O2) sensor bung thread and a popular heavy hydraulic port size. A 16.5 mm drill is the standard cutting tap drill for M18 x 1.5.",
+    "guideNotes": [
+      "When tapping stainless steel exhaust bungs, use heavy sulfur cutting oil and slow, deliberate turns.",
+      "Apply high-temperature anti-seize only to sensor threads (never the sensor tip) during installation.",
+      "Step-drill up to 16.5 mm to avoid work-hardening stainless exhaust tubing."
+    ],
+    "amazonSearchTerm": "M18 x 1.5 O2 sensor tap and 16.5mm drill bit"
+  },
+  {
+    "slug": "m18x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M18 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "17.0 mm Drill Bit",
+    "tapDrillInches": "0.6693 in",
+    "tapDrillMm": "17.00 mm",
+    "clearanceDrillNormal": "20.0 mm (0.7874 in)",
+    "clearanceDrillClose": "19.0 mm (0.7480 in)",
+    "engagementTarget": "75% thread engagement (sensor/precision fine)",
+    "summary": "Extra-fine M18 thread standard for M18 cylindrical inductive proximity sensors and precision instrument sleeves. A 17.0 mm drill bit targets 75% thread engagement.",
+    "guideNotes": [
+      "Verify sensor body pitch because M18 industrial sensors almost always use 1.0 mm pitch rather than 1.5 mm.",
+      "Clamp thin mounting plates securely before drilling 17.0 mm holes to avoid grabbing.",
+      "Deburr both edges cleanly so sensor threads do not gall during adjustment."
+    ],
+    "amazonSearchTerm": "M18 x 1.0 tap and 17mm drill bit"
+  },
+  {
+    "slug": "m20x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M20 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "18.5 mm Drill Bit",
+    "tapDrillInches": "0.7283 in",
+    "tapDrillMm": "18.50 mm",
+    "clearanceDrillNormal": "22.0 mm (0.8661 in)",
+    "clearanceDrillClose": "21.0 mm (0.8268 in)",
+    "engagementTarget": "75% thread engagement (electrical/hydraulic fine)",
+    "summary": "Standard thread for M20 electrical cable glands, junction boxes, automotive oil filters, and hydraulic fittings. An 18.5 mm drill bit provides clean engagement for M20 x 1.5.",
+    "guideNotes": [
+      "In thin sheet-metal electrical enclosures, a 20.5 mm clearance punch plus locknut is often preferred over tapping.",
+      "Use a step-drill sequence and heavy lubricant when tapping thick cast-aluminum junction boxes.",
+      "Check squareness on the first two turns because large taps are hard to straighten once tilted."
+    ],
+    "amazonSearchTerm": "M20 x 1.5 tap and 18.5mm drill bit"
+  },
+  {
+    "slug": "m20x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M20 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "19.0 mm Drill Bit",
+    "tapDrillInches": "0.7480 in",
+    "tapDrillMm": "19.00 mm",
+    "clearanceDrillNormal": "22.0 mm (0.8661 in)",
+    "clearanceDrillClose": "21.0 mm (0.8268 in)",
+    "engagementTarget": "75% thread engagement (extra-fine machinery)",
+    "summary": "Extra-fine M20 thread used on precision lathe spindles, bearing locknuts, and optical barrel adapters. A 19.0 mm drill bit gives standard 75% thread engagement.",
+    "guideNotes": [
+      "Bore the 19.0 mm hole on a lathe or rigid mill when concentricity is critical.",
+      "Use plenty of cutting fluid and back off frequently to avoid tearing the fine 1.0 mm crest.",
+      "Clean all chips from bearing housing bores thoroughly before assembly."
+    ],
+    "amazonSearchTerm": "M20 x 1.0 tap and 19mm drill bit"
+  },
+  {
+    "slug": "m22x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M22 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "20.5 mm Drill Bit",
+    "tapDrillInches": "0.8071 in",
+    "tapDrillMm": "20.50 mm",
+    "clearanceDrillNormal": "24.0 mm (0.9449 in)",
+    "clearanceDrillClose": "23.0 mm (0.9055 in)",
+    "engagementTarget": "75% thread engagement (automotive/pressure washer)",
+    "summary": "Heavy fine thread widely used on pressure-washer hose couplings, automotive axle spindles, and large hydraulic ports. A 20.5 mm drill matches M22 x 1.5 cleanly.",
+    "guideNotes": [
+      "Confirm whether a pressure-washer M22 fitting uses a 14 mm or 15 mm inner seal bore when ordering mating parts.",
+      "Use a long-handle tap wrench and rigid workholding due to high cutting torque at 22 mm.",
+      "Apply cutting oil continuously throughout the cut in steel or brass manifolds."
+    ],
+    "amazonSearchTerm": "M22 x 1.5 tap and 20.5mm drill bit"
+  },
+  {
+    "slug": "m24x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M24 x 2.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "22.0 mm Drill Bit",
+    "tapDrillInches": "0.8661 in",
+    "tapDrillMm": "22.00 mm",
+    "clearanceDrillNormal": "26.0 mm (1.0236 in)",
+    "clearanceDrillClose": "25.0 mm (0.9843 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery fine)",
+    "summary": "Large structural fine metric thread used on heavy agricultural linkages, hydraulic cylinder clevises, and machine drawbars. A 22.0 mm drill is the standard tap drill for M24 x 2.0.",
+    "guideNotes": [
+      "Always pilot-drill in steps (such as 8 mm, 15 mm, then 22 mm) to keep the bore round and straight.",
+      "Use a taper tap followed by a plug or bottoming tap in deep blind steel bores.",
+      "Apply heavy extreme-pressure tapping fluid to prevent galling under high torque."
+    ],
+    "amazonSearchTerm": "M24 x 2.0 tap and 22mm drill bit"
+  },
+  {
+    "slug": "m24x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M24 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "22.5 mm Drill Bit",
+    "tapDrillInches": "0.8858 in",
+    "tapDrillMm": "22.50 mm",
+    "clearanceDrillNormal": "26.0 mm (1.0236 in)",
+    "clearanceDrillClose": "25.0 mm (0.9843 in)",
+    "engagementTarget": "75% thread engagement (heavy fine/faucet/hydraulic)",
+    "summary": "Extra-fine M24 thread seen on heavy automotive spindle nuts, hydraulic bulkhead ports, and industrial faucet aerator housings. A 22.5 mm drill provides clean 75% engagement.",
+    "guideNotes": [
+      "Verify pitch carefully against coarse M24 x 3.0 and medium-fine M24 x 2.0 before cutting.",
+      "Support the tap straight with a lathe tailstock or vertical guide whenever possible.",
+      "Remove burrs from both faces so large fine-pitch locknuts thread on smoothly by hand."
+    ],
+    "amazonSearchTerm": "M24 x 1.5 tap and 22.5mm drill bit"
   }
 ]
