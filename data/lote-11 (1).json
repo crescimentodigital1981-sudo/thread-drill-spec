@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "m2-5x0-35-metric-fine-tap-drill-size",
+    "threadSize": "M2.5 x 0.35",
+    "system": "ISO Metric Fine",
+    "tapDrill": "2.15 mm Drill Bit",
+    "tapDrillInches": "0.0846 in",
+    "tapDrillMm": "2.15 mm",
+    "clearanceDrillNormal": "2.7 mm (0.1063 in)",
+    "clearanceDrillClose": "2.6 mm (0.1024 in)",
+    "engagementTarget": "75% thread engagement (optics / micro-mechanics)",
+    "summary": "Miniature fine-pitch M2.5 x 0.35 metric thread used in optical mounts, watchmaking, and precision electronics. A 2.15 mm drill bit is standard.",
+    "guideNotes": [
+      "A #44 drill bit (0.0860 in) is a close imperial substitute.",
+      "Hand-tap gently using a pin vise and light oil.",
+      "Do not confuse with standard M2.5 x 0.45 coarse."
+    ],
+    "amazonSearchTerm": "M2.5 x 0.35 metric fine tap"
+  },
+  {
+    "slug": "m3-5x0-35-metric-fine-tap-drill-size",
+    "threadSize": "M3.5 x 0.35",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "3.15 mm Drill Bit",
+    "tapDrillInches": "0.1240 in",
+    "tapDrillMm": "3.15 mm",
+    "clearanceDrillNormal": "3.7 mm (0.1457 in)",
+    "clearanceDrillClose": "3.6 mm (0.1417 in)",
+    "engagementTarget": "75% thread engagement (precision instruments / optics)",
+    "summary": "Extra-fine M3.5 x 0.35 metric thread used in precision micrometers, optical adjusters, and fine scientific gear. A 3.15 mm (1/8 in) drill bit is standard.",
+    "guideNotes": [
+      "A standard 1/8 in drill bit (0.1250 in / 3.175 mm) is an almost exact match.",
+      "Fine 0.35 mm pitch strips easily in aluminum—avoid over-torquing.",
+      "Back out every quarter turn to clear fine chips."
+    ],
+    "amazonSearchTerm": "M3.5 x 0.35 metric tap"
+  },
+  {
+    "slug": "m4-5x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M4.5 x 0.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "4.0 mm Drill Bit",
+    "tapDrillInches": "0.1575 in",
+    "tapDrillMm": "4.00 mm",
+    "clearanceDrillNormal": "4.8 mm (0.1890 in)",
+    "clearanceDrillClose": "4.7 mm (0.1850 in)",
+    "engagementTarget": "75% thread engagement (precision / instrumentation)",
+    "summary": "Specialty fine-pitch M4.5 x 0.5 metric thread used in precision instruments, camera mechanisms, and small spindles. A 4.0 mm drill bit is standard.",
+    "guideNotes": [
+      "A #22 drill bit (0.1570 in) is virtually identical to 4.0 mm.",
+      "Verify 0.5 mm pitch against standard M4.5 x 0.75 coarse.",
+      "Use a tap guide block for straight starts."
+    ],
+    "amazonSearchTerm": "M4.5 x 0.5 metric tap"
+  },
+  {
+    "slug": "m5x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M5 x 0.75",
+    "system": "ISO Metric Fine",
+    "tapDrill": "4.25 mm Drill Bit",
+    "tapDrillInches": "0.1673 in",
+    "tapDrillMm": "4.25 mm",
+    "clearanceDrillNormal": "5.3 mm (0.2087 in)",
+    "clearanceDrillClose": "5.2 mm (0.2047 in)",
+    "engagementTarget": "75% thread engagement (specialty / automotive)",
+    "summary": "Specialty M5 x 0.75 metric fine thread (slightly finer than standard M5 x 0.8) used in vintage Japanese motorcycles and precision carburetors. Drill to 4.25 mm.",
+    "guideNotes": [
+      "A #19 drill bit (0.1660 in) is a close imperial match.",
+      "Always check pitch with a gauge—0.75 mm and 0.8 mm look nearly identical by eye.",
+      "Use light cutting oil when tapping brass carburetor bodies."
+    ],
+    "amazonSearchTerm": "M5 x 0.75 metric tap"
+  },
+  {
+    "slug": "m7x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M7 x 0.5",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "6.5 mm Drill Bit",
+    "tapDrillInches": "0.2559 in",
+    "tapDrillMm": "6.50 mm",
+    "clearanceDrillNormal": "7.4 mm (0.2913 in)",
+    "clearanceDrillClose": "7.2 mm (0.2835 in)",
+    "engagementTarget": "75% thread engagement (optics / electronics)",
+    "summary": "Extra-fine M7 x 0.5 metric thread used in panel-mount potentiometers, miniature switches, and optical barrels. A 6.5 mm drill bit is standard.",
+    "guideNotes": [
+      "A Letter F drill bit (0.2570 in) is an almost exact imperial match.",
+      "Commonly found on imported rotary encoders and toggle switches.",
+      "Deburr cleanly so the fine 0.5 mm pitch engages smoothly."
+    ],
+    "amazonSearchTerm": "M7 x 0.5 metric tap"
+  },
+  {
+    "slug": "m8x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M8 x 0.5",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "7.5 mm Drill Bit",
+    "tapDrillInches": "0.2953 in",
+    "tapDrillMm": "7.50 mm",
+    "clearanceDrillNormal": "8.4 mm (0.3307 in)",
+    "clearanceDrillClose": "8.2 mm (0.3228 in)",
+    "engagementTarget": "75% thread engagement (instrumentation / optics)",
+    "summary": "Extra-fine M8 x 0.5 metric thread used in fiber-optic connectors, laser mounts, and precision adjusters. A 7.5 mm drill bit is standard.",
+    "guideNotes": [
+      "A Letter M drill bit (0.2950 in) is practically identical to 7.5 mm.",
+      "Keep the tap perfectly square—0.5 mm pitch cross-threads easily.",
+      "Use light oil in brass or aluminum."
+    ],
+    "amazonSearchTerm": "M8 x 0.5 metric tap"
+  },
+  {
+    "slug": "m10x0-5-metric-fine-tap-drill-size",
+    "threadSize": "M10 x 0.5",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "9.5 mm Drill Bit",
+    "tapDrillInches": "0.3740 in",
+    "tapDrillMm": "9.50 mm",
+    "clearanceDrillNormal": "10.5 mm (0.4134 in)",
+    "clearanceDrillClose": "10.2 mm (0.4016 in)",
+    "engagementTarget": "75% thread engagement (optics / thin-wall)",
+    "summary": "Extra-fine M10 x 0.5 metric thread used in optical lenses, precision micrometers, and thin-wall sensor housings. A 9.5 mm (3/8 in) drill bit is standard.",
+    "guideNotes": [
+      "A standard 3/8 in drill bit (0.3750 in / 9.525 mm) is an exact match.",
+      "Ideal for thin-walled brass or aluminum tubes.",
+      "Use a fine-tooth tap and clear chips gently."
+    ],
+    "amazonSearchTerm": "M10 x 0.5 metric tap"
+  },
+  {
+    "slug": "m11x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M11 x 0.75",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "10.25 mm Drill Bit",
+    "tapDrillInches": "0.4035 in",
+    "tapDrillMm": "10.25 mm",
+    "clearanceDrillNormal": "11.5 mm (0.4528 in)",
+    "clearanceDrillClose": "11.2 mm (0.4409 in)",
+    "engagementTarget": "75% thread engagement (precision / automotive)",
+    "summary": "Extra-fine M11 x 0.75 metric thread used in specialty sensors, optical mounts, and precision lock rings. A 10.25 mm drill bit is standard.",
+    "guideNotes": [
+      "A Letter Y drill bit (0.4040 in) is virtually identical to 10.25 mm.",
+      "Verify pitch carefully against M11 x 1.0 and M11 x 1.25.",
+      "Use light tapping fluid."
+    ],
+    "amazonSearchTerm": "M11 x 0.75 metric tap"
+  },
+  {
+    "slug": "m12x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M12 x 0.75",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "11.25 mm Drill Bit",
+    "tapDrillInches": "0.4429 in",
+    "tapDrillMm": "11.25 mm",
+    "clearanceDrillNormal": "12.5 mm (0.4921 in)",
+    "clearanceDrillClose": "12.2 mm (0.4803 in)",
+    "engagementTarget": "75% thread engagement (optics / electronics)",
+    "summary": "Extra-fine M12 x 0.75 metric thread famous for CCTV M12 board camera lenses (S-mount) and panel-mount switches. A 11.25 mm drill bit is standard.",
+    "guideNotes": [
+      "Standard thread for M12 S-mount security and machine-vision camera lenses.",
+      "A 7/16 in drill bit (0.4375 in) is slightly tight; 11.25 mm or 11.3 mm is ideal.",
+      "Tap aluminum with kerosene or aluminum cutting fluid."
+    ],
+    "amazonSearchTerm": "M12 x 0.75 metric tap"
+  },
+  {
+    "slug": "m13x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M13 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "12.0 mm Drill Bit",
+    "tapDrillInches": "0.4724 in",
+    "tapDrillMm": "12.00 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "13.2 mm (0.5197 in)",
+    "engagementTarget": "75% thread engagement (specialty / machinery)",
+    "summary": "Specialty M13 x 1.0 metric fine thread used in custom spindles, bicycle components, and repair bushings. A 12.0 mm drill bit is the exact ISO standard.",
+    "guideNotes": [
+      "A 15/32 in drill bit (0.4688 in) is slightly tight; 12.0 mm is exact.",
+      "Verify 1.0 mm pitch against M13 x 1.5 before cutting.",
+      "Use cutting oil and clear chips every half turn."
+    ],
+    "amazonSearchTerm": "M13 x 1.0 metric tap"
+  },
+  {
+    "slug": "m14x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M14 x 0.75",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "13.25 mm Drill Bit",
+    "tapDrillInches": "0.5217 in",
+    "tapDrillMm": "13.25 mm",
+    "clearanceDrillNormal": "14.5 mm (0.5709 in)",
+    "clearanceDrillClose": "14.2 mm (0.5591 in)",
+    "engagementTarget": "75% thread engagement (optics / instrumentation)",
+    "summary": "Extra-fine M14 x 0.75 metric thread used in optical barrels, precision locknuts, and thin-wall housings. Drill or bore to 13.25 mm.",
+    "guideNotes": [
+      "A 33/64 in drill bit (0.5156 in) is slightly tight; 13.25 mm is standard.",
+      "Do not confuse with M14 x 1.25 (spark plug) or M14 x 1.5.",
+      "Keep the tap aligned on a drill press or mill."
+    ],
+    "amazonSearchTerm": "M14 x 0.75 metric tap"
+  },
+  {
+    "slug": "m15x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M15 x 1.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "14.0 mm Drill Bit",
+    "tapDrillInches": "0.5512 in",
+    "tapDrillMm": "14.00 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "15.2 mm (0.5984 in)",
+    "engagementTarget": "75% thread engagement (bicycles / locknuts)",
+    "summary": "Fine-pitch M15 x 1.0 metric thread used in KM2 bearing locknuts, mountain bike thru-axles, and precision shafts. A 14.0 mm drill bit is standard.",
+    "guideNotes": [
+      "Commonly used on 15 mm mountain bike fork thru-axles (also check M15 x 1.5!).",
+      "A 35/64 in drill bit (0.5469 in) is close, but 14.0 mm is exact.",
+      "Use light cutting oil in aluminum."
+    ],
+    "amazonSearchTerm": "M15 x 1.0 metric tap"
+  },
+  {
+    "slug": "m16x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M16 x 0.75",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "15.25 mm Drill Bit",
+    "tapDrillInches": "0.6004 in",
+    "tapDrillMm": "15.25 mm",
+    "clearanceDrillNormal": "16.5 mm (0.6496 in)",
+    "clearanceDrillClose": "16.2 mm (0.6378 in)",
+    "engagementTarget": "75% thread engagement (optics / thin-wall)",
+    "summary": "Extra-fine M16 x 0.75 metric thread used in optical tubes, precision sensors, and thin-wall retaining rings. Drill or bore to 15.25 mm.",
+    "guideNotes": [
+      "A 19/32 in drill bit (0.5938 in) is slightly undersize; bore to 15.25 mm.",
+      "Shallow 0.75 mm pitch requires a clean, burr-free chamfer.",
+      "Use light tapping fluid."
+    ],
+    "amazonSearchTerm": "M16 x 0.75 metric tap"
+  },
+  {
+    "slug": "m17x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M17 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "15.5 mm Drill Bit",
+    "tapDrillInches": "0.6102 in",
+    "tapDrillMm": "15.50 mm",
+    "clearanceDrillNormal": "17.5 mm (0.6890 in)",
+    "clearanceDrillClose": "17.2 mm (0.6772 in)",
+    "engagementTarget": "75% thread engagement (automotive / axles)",
+    "summary": "Specialty M17 x 1.5 metric fine thread used in European automotive axle nuts, steering shafts, and specialty spindles. A 15.5 mm drill bit is standard.",
+    "guideNotes": [
+      "A 39/64 in drill bit (0.6094 in) is virtually identical to 15.5 mm.",
+      "Verify pitch carefully against M17 x 1.0.",
+      "Use heavy cutting oil in alloy steel."
+    ],
+    "amazonSearchTerm": "M17 x 1.5 metric tap"
+  },
+  {
+    "slug": "m17x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M17 x 1.0",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "16.0 mm Drill Bit",
+    "tapDrillInches": "0.6299 in",
+    "tapDrillMm": "16.00 mm",
+    "clearanceDrillNormal": "17.5 mm (0.6890 in)",
+    "clearanceDrillClose": "17.2 mm (0.6772 in)",
+    "engagementTarget": "75% thread engagement (bearing locknuts / spindles)",
+    "summary": "Precision M17 x 1.0 metric extra-fine thread standard on KM3 bearing locknuts and 17 mm motor shafts. A 16.0 mm drill bit is the exact ISO standard.",
+    "guideNotes": [
+      "Standard thread for KM3 (17 mm) shaft bearing retention locknuts.",
+      "A 5/8 in drill bit (0.6250 in) is slightly tight; 16.0 mm is exact.",
+      "Keep tap square using a mill spindle or lathe tailstock."
+    ],
+    "amazonSearchTerm": "M17 x 1.0 metric tap"
+  },
+  {
+    "slug": "m19x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M19 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "17.5 mm Drill Bit",
+    "tapDrillInches": "0.6890 in",
+    "tapDrillMm": "17.50 mm",
+    "clearanceDrillNormal": "19.5 mm (0.7677 in)",
+    "clearanceDrillClose": "19.2 mm (0.7559 in)",
+    "engagementTarget": "75% thread engagement (specialty / hydraulics)",
+    "summary": "Specialty M19 x 1.5 metric fine thread used in custom hydraulic adapters, automotive repairs, and industrial shafts. A 17.5 mm drill bit is standard.",
+    "guideNotes": [
+      "An 11/16 in drill bit (0.6875 in) is an almost exact imperial match.",
+      "Pre-drill with a 10 mm pilot bit in solid steel.",
+      "Clear chips every half turn."
+    ],
+    "amazonSearchTerm": "M19 x 1.5 metric tap"
+  },
+  {
+    "slug": "m19x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M19 x 1.0",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "18.0 mm Drill Bit",
+    "tapDrillInches": "0.7087 in",
+    "tapDrillMm": "18.00 mm",
+    "clearanceDrillNormal": "19.5 mm (0.7677 in)",
+    "clearanceDrillClose": "19.2 mm (0.7559 in)",
+    "engagementTarget": "75% thread engagement (optics / precision)",
+    "summary": "Extra-fine M19 x 1.0 metric thread used in precision optical collars, thin-wall couplings, and specialty instruments. An 18.0 mm drill bit is standard.",
+    "guideNotes": [
+      "Bore to 18.0 mm on a lathe for best concentricity.",
+      "Avoid over-torquing shallow 1.0 mm threads in aluminum.",
+      "Use light cutting oil."
+    ],
+    "amazonSearchTerm": "M19 x 1.0 metric tap"
+  },
+  {
+    "slug": "m20x0-75-metric-fine-tap-drill-size",
+    "threadSize": "M20 x 0.75",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "19.25 mm Drill Bit",
+    "tapDrillInches": "0.7579 in",
+    "tapDrillMm": "19.25 mm",
+    "clearanceDrillNormal": "20.5 mm (0.8071 in)",
+    "clearanceDrillClose": "20.2 mm (0.7953 in)",
+    "engagementTarget": "75% thread engagement (optics / microscope)",
+    "summary": "Extra-fine M20 x 0.75 metric thread used in modern infinity-corrected microscope objectives and optical tubes. Bore or drill to 19.25 mm.",
+    "guideNotes": [
+      "Common alternative to RMS threads on modern Mitutoyo/Nikon microscope objectives.",
+      "Bore to 19.25 mm on a lathe for clean optical alignment.",
+      "Deburr the entry edge carefully."
+    ],
+    "amazonSearchTerm": "M20 x 0.75 metric tap"
+  },
+  {
+    "slug": "m21x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M21 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "19.5 mm Drill Bit",
+    "tapDrillInches": "0.7677 in",
+    "tapDrillMm": "19.50 mm",
+    "clearanceDrillNormal": "21.5 mm (0.8465 in)",
+    "clearanceDrillClose": "21.2 mm (0.8346 in)",
+    "engagementTarget": "75% thread engagement (machinery / specialty)",
+    "summary": "Specialty M21 x 1.5 metric fine thread used in custom machinery shafts, bicycle bottom brackets, and hydraulic repairs. Drill or bore to 19.5 mm.",
+    "guideNotes": [
+      "A 49/64 in drill bit (0.7656 in) is virtually identical to 19.5 mm.",
+      "Use heavy tapping oil in steel.",
+      "Keep the tap square to prevent chattering."
+    ],
+    "amazonSearchTerm": "M21 x 1.5 metric tap"
+  },
+  {
+    "slug": "m23x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M23 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "21.5 mm Drill Bit",
+    "tapDrillInches": "0.8465 in",
+    "tapDrillMm": "21.50 mm",
+    "clearanceDrillNormal": "23.5 mm (0.9252 in)",
+    "clearanceDrillClose": "23.2 mm (0.9134 in)",
+    "engagementTarget": "75% thread engagement (automotive / specialty)",
+    "summary": "Specialty M23 x 1.5 metric fine thread used in European automotive suspension nuts, hydraulic plugs, and repair inserts. Drill or bore to 21.5 mm.",
+    "guideNotes": [
+      "A 27/32 in drill bit (0.8438 in) is a close imperial match.",
+      "Bore on a mill or lathe for best accuracy.",
+      "Clear chips frequently."
+    ],
+    "amazonSearchTerm": "M23 x 1.5 metric tap"
+  },
+  {
+    "slug": "m25x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M25 x 2.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "23.0 mm Drill Bit",
+    "tapDrillInches": "0.9055 in",
+    "tapDrillMm": "23.00 mm",
+    "clearanceDrillNormal": "26.0 mm (1.0236 in)",
+    "clearanceDrillClose": "25.5 mm (1.0039 in)",
+    "engagementTarget": "75% thread engagement (machinery / spindles)",
+    "summary": "Medium-fine M25 x 2.0 metric thread used in industrial spindles, clamping collars, and heavy shafts. Drill or bore to 23.0 mm.",
+    "guideNotes": [
+      "Distinct from M25 x 1.5 (KM5 locknut and cable gland).",
+      "Bore to 23.0 mm on a lathe or mill.",
+      "Use heavy cutting oil in steel."
+    ],
+    "amazonSearchTerm": "M25 x 2.0 metric tap"
+  },
+  {
+    "slug": "m25x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M25 x 1.0",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "24.0 mm Drill Bit",
+    "tapDrillInches": "0.9449 in",
+    "tapDrillMm": "24.00 mm",
+    "clearanceDrillNormal": "25.5 mm (1.0039 in)",
+    "clearanceDrillClose": "25.2 mm (0.9921 in)",
+    "engagementTarget": "75% thread engagement (optics / thin-wall)",
+    "summary": "Extra-fine M25 x 1.0 metric thread used in optical barrels, precision lock rings, and thin-wall tubes. Bore to 24.0 mm.",
+    "guideNotes": [
+      "A 15/16 in bore (0.9375 in) is slightly tight; 24.0 mm is exact.",
+      "Ideal for thin-walled aluminum or brass housings.",
+      "Deburr thoroughly before assembly."
+    ],
+    "amazonSearchTerm": "M25 x 1.0 metric tap"
+  },
+  {
+    "slug": "m27x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M27 x 1.5",
+    "system": "ISO Metric Fine",
+    "tapDrill": "25.5 mm Drill Bit",
+    "tapDrillInches": "1.0039 in",
+    "tapDrillMm": "25.50 mm",
+    "clearanceDrillNormal": "28.0 mm (1.1024 in)",
+    "clearanceDrillClose": "27.5 mm (1.0827 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / automotive)",
+    "summary": "Popular M27 x 1.5 metric fine thread used in hydraulic ports (ISO 6149), automotive axle nuts, and oil drain plugs. Bore or drill to 25.5 mm.",
+    "guideNotes": [
+      "A standard 1-inch drill bit (25.4 mm) is within 0.1 mm of 25.5 mm.",
+      "Very common in DIN/ISO hydraulic fittings.",
+      "Use generous tapping oil in steel manifolds."
+    ],
+    "amazonSearchTerm": "M27 x 1.5 metric tap"
+  },
+  {
+    "slug": "m28x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M28 x 1.0",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "27.0 mm Drill Bit",
+    "tapDrillInches": "1.0630 in",
+    "tapDrillMm": "27.00 mm",
+    "clearanceDrillNormal": "28.5 mm (1.1220 in)",
+    "clearanceDrillClose": "28.2 mm (1.1102 in)",
+    "engagementTarget": "75% thread engagement (optics / precision)",
+    "summary": "Extra-fine M28 x 1.0 metric thread used in optical mounts, camera adapters, and precision retaining rings. Bore to 27.0 mm.",
+    "guideNotes": [
+      "A 1-1/16 in bore (26.99 mm) is an exact imperial match.",
+      "Machine on a lathe for concentric optical threads.",
+      "Use light cutting oil."
+    ],
+    "amazonSearchTerm": "M28 x 1.0 metric tap"
+  },
+  {
+    "slug": "m30x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M30 x 1.0",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "29.0 mm Drill Bit",
+    "tapDrillInches": "1.1417 in",
+    "tapDrillMm": "29.00 mm",
+    "clearanceDrillNormal": "30.5 mm (1.2008 in)",
+    "clearanceDrillClose": "30.2 mm (1.1890 in)",
+    "engagementTarget": "75% thread engagement (optics / thin-wall)",
+    "summary": "Extra-fine M30 x 1.0 metric thread used in optical instruments, lens housings, and thin-walled collars. Bore to 29.0 mm.",
+    "guideNotes": [
+      "A 1-9/64 in bore (28.97 mm) is virtually identical to 29.0 mm.",
+      "Do not confuse with M30 x 1.5 (KM6 locknut).",
+      "Deburr the entry edge cleanly."
+    ],
+    "amazonSearchTerm": "M30 x 1.0 metric tap"
+  },
+  {
+    "slug": "m33x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M33 x 1.5",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "31.5 mm Drill Bit",
+    "tapDrillInches": "1.2402 in",
+    "tapDrillMm": "31.50 mm",
+    "clearanceDrillNormal": "34.0 mm (1.3386 in)",
+    "clearanceDrillClose": "33.5 mm (1.3189 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / ISO 6149)",
+    "summary": "Standard M33 x 1.5 metric fine thread used in ISO 6149 hydraulic ports and heavy sensor housings. Bore to 31.5 mm.",
+    "guideNotes": [
+      "A 1-15/64 in bore (31.35 mm) is slightly tight; 31.5 mm is exact.",
+      "Commonly paired with an O-ring port chamfer for high-pressure hydraulics.",
+      "Use flood coolant during machine threading."
+    ],
+    "amazonSearchTerm": "M33 x 1.5 metric tap"
+  },
+  {
+    "slug": "m38x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M38 x 1.5",
+    "system": "ISO Metric Extra Fine",
+    "tapDrill": "36.5 mm Bore",
+    "tapDrillInches": "1.4370 in",
+    "tapDrillMm": "36.50 mm",
+    "clearanceDrillNormal": "39.0 mm (1.5354 in)",
+    "clearanceDrillClose": "38.5 mm (1.5157 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / spindles)",
+    "summary": "Fine-pitch M38 x 1.5 metric thread used in hydraulic cylinder caps, industrial spindles, and thin-wall couplings. Bore to 36.5 mm.",
+    "guideNotes": [
+      "A 1-7/16 in bore (36.51 mm) is an exact imperial match.",
+      "Machine on a lathe or CNC mill.",
+      "Check pitch diameter with a calibrated plug gauge."
+    ],
+    "amazonSearchTerm": "M38 x 1.5 metric tap"
+  },
+  {
+    "slug": "m39x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M39 x 3.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "36.0 mm Bore",
+    "tapDrillInches": "1.4173 in",
+    "tapDrillMm": "36.00 mm",
+    "clearanceDrillNormal": "41.0 mm (1.6142 in)",
+    "clearanceDrillClose": "40.0 mm (1.5748 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery / presses)",
+    "summary": "Medium-fine M39 x 3.0 metric thread used in heavy industrial tie-rods, press frames, and crane assemblies. Bore to 36.0 mm.",
+    "guideNotes": [
+      "Finer than M39 x 4.0 coarse for higher clamping force.",
+      "Single-point lathe threading or CNC thread-milling is recommended.",
+      "Use heavy sulfurized oil in alloy steel."
+    ],
+    "amazonSearchTerm": "M39 x 3.0 metric tap"
+  },
+  {
+    "slug": "m39x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M39 x 2.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "37.0 mm Bore",
+    "tapDrillInches": "1.4567 in",
+    "tapDrillMm": "37.00 mm",
+    "clearanceDrillNormal": "41.0 mm (1.6142 in)",
+    "clearanceDrillClose": "40.0 mm (1.5748 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / heavy shafts)",
+    "summary": "Fine-pitch M39 x 2.0 metric thread used in hydraulic glands, heavy couplings, and precision spindles. Bore to 37.0 mm.",
+    "guideNotes": [
+      "Bore to 37.0 mm on a lathe or CNC mill.",
+      "Verify 2.0 mm pitch against M39 x 3.0 and M39 x 4.0.",
+      "Deburr the lead thread cleanly."
+    ],
+    "amazonSearchTerm": "M39 x 2.0 metric tap"
+  },
+  {
+    "slug": "m42x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M42 x 3.0",
+    "system": "ISO Metric Fine",
+    "tapDrill": "39.0 mm Bore",
+    "tapDrillInches": "1.5354 in",
+    "tapDrillMm": "39.00 mm",
+    "clearanceDrillNormal": "44.0 mm (1.7323 in)",
+    "clearanceDrillClose": "43.0 mm (1.6929 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery / hydraulics)",
+    "summary": "Medium-fine M42 x 3.0 metric thread used in heavy hydraulic cylinders, industrial presses, and large shafts. Bore to 39.0 mm.",
+    "guideNotes": [
+      "Finer than standard M42 x 4.5 coarse.",
+      "CNC thread-milling or lathe single-point turning is standard.",
+      "Use flood coolant during threading."
+    ],
+    "amazonSearchTerm": "M42 x 3.0 metric tap"
+  }
+]

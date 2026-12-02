@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "1-3-8-12-unf-tap-drill-size",
+    "threadSize": "1-3/8-12 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "1-19/64 in Drill Bit",
+    "tapDrillInches": "1.2969 in",
+    "tapDrillMm": "32.94 mm",
+    "clearanceDrillNormal": "1-13/32 in (1.4063 in)",
+    "clearanceDrillClose": "1-25/64 in (1.3906 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery / hydraulics)",
+    "summary": "Heavy 1-3/8-12 UNF fine bolt thread used in hydraulic tie-rods, heavy axles, and industrial presses. Drill or bore to 1-19/64 in (32.94 mm).",
+    "guideNotes": [
+      "A 33.0 mm metric bore is virtually identical to 1-19/64 in.",
+      "Bore on a lathe or CNC mill rather than hand-drilling.",
+      "Use heavy sulfurized cutting oil to prevent galling."
+    ],
+    "amazonSearchTerm": "1-3/8-12 UNF tap"
+  },
+  {
+    "slug": "1-1-2-12-unf-tap-drill-size",
+    "threadSize": "1-1/2-12 UNF",
+    "system": "Unified National Fine (UNF)",
+    "tapDrill": "1-27/64 in Drill Bit",
+    "tapDrillInches": "1.4219 in",
+    "tapDrillMm": "36.12 mm",
+    "clearanceDrillNormal": "1-17/32 in (1.5313 in)",
+    "clearanceDrillClose": "1-33/64 in (1.5156 in)",
+    "engagementTarget": "75% thread engagement (heavy equipment / aerospace)",
+    "summary": "Large 1-1/2-12 UNF fine thread used in heavy hydraulic cylinders, crane pins, and industrial linkages. Bore or drill to 1-27/64 in (36.12 mm).",
+    "guideNotes": [
+      "A 36.0 mm or 36.2 mm bore is a close metric match.",
+      "Single-point threading or CNC thread-milling is ideal for 1-1/2 in diameters.",
+      "Verify pitch diameter with a calibrated 1-1/2-12 UNF plug gauge."
+    ],
+    "amazonSearchTerm": "1-1/2-12 UNF tap"
+  },
+  {
+    "slug": "1-5-8-12-un-tap-drill-size",
+    "threadSize": "1-5/8-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-35/64 in Bore",
+    "tapDrillInches": "1.5469 in",
+    "tapDrillMm": "39.29 mm",
+    "clearanceDrillNormal": "1-21/32 in (1.6563 in)",
+    "clearanceDrillClose": "1-41/64 in (1.6406 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / SAE-20 ORB)",
+    "summary": "Constant-pitch 1-5/8-12 UN thread famous as the SAE-20 (-20 AN) hydraulic O-ring boss port size and heavy shaft locknut thread. Bore to 1-35/64 in.",
+    "guideNotes": [
+      "Standard thread for -20 AN / SAE-20 high-flow hydraulic ports.",
+      "Bore to 1.547 in on a lathe or mill before threading.",
+      "Requires an SAE J1926 O-ring boss seat if used for hydraulic sealing."
+    ],
+    "amazonSearchTerm": "1-5/8-12 UN tap"
+  },
+  {
+    "slug": "1-3-4-12-un-tap-drill-size",
+    "threadSize": "1-3/4-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-43/64 in Bore",
+    "tapDrillInches": "1.6719 in",
+    "tapDrillMm": "42.47 mm",
+    "clearanceDrillNormal": "1-25/32 in (1.7813 in)",
+    "clearanceDrillClose": "1-49/64 in (1.7656 in)",
+    "engagementTarget": "75% thread engagement (heavy shafts / hydraulics)",
+    "summary": "Heavy 1-3/4-12 UN constant-pitch thread used in industrial hydraulic glands, press rams, and heavy locknuts. Bore to 1-43/64 in (42.47 mm).",
+    "guideNotes": [
+      "A 42.5 mm bore is an almost exact metric equivalent.",
+      "Machine on a lathe or CNC mill for concentricity.",
+      "Use flood coolant when threading alloy steel."
+    ],
+    "amazonSearchTerm": "1-3/4-12 UN tap"
+  },
+  {
+    "slug": "1-7-8-12-un-tap-drill-size",
+    "threadSize": "1-7/8-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-51/64 in Bore",
+    "tapDrillInches": "1.7969 in",
+    "tapDrillMm": "45.64 mm",
+    "clearanceDrillNormal": "1-29/32 in (1.9063 in)",
+    "clearanceDrillClose": "1-57/64 in (1.8906 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / SAE-24 ORB)",
+    "summary": "Large 1-7/8-12 UN thread used for SAE-24 (-24 AN) hydraulic ports, heavy actuator caps, and industrial spindles. Bore to 1-51/64 in (45.64 mm).",
+    "guideNotes": [
+      "Standard thread size for -24 AN / SAE-24 hydraulic ports.",
+      "Single-point turning or CNC thread-milling is strongly recommended.",
+      "Chamfer the entry cleanly at 45 degrees before threading."
+    ],
+    "amazonSearchTerm": "1-7/8-12 UN tap"
+  },
+  {
+    "slug": "2-12-un-tap-drill-size",
+    "threadSize": "2-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-59/64 in Bore",
+    "tapDrillInches": "1.9219 in",
+    "tapDrillMm": "48.82 mm",
+    "clearanceDrillNormal": "2-1/32 in (2.0313 in)",
+    "clearanceDrillClose": "2-1/64 in (2.0156 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery / hydraulics)",
+    "summary": "Industrial 2-inch 12-UN constant-pitch thread used in heavy hydraulic cylinders, bearing locknuts, and mill spindles. Bore to 1-59/64 in (48.82 mm).",
+    "guideNotes": [
+      "A 48.8 mm bore is exact; 49.0 mm gives ~70% thread engagement.",
+      "Use CNC thread-milling or lathe single-point threading.",
+      "Verify with a 2-12 UN Go/No-Go plug gauge."
+    ],
+    "amazonSearchTerm": "2-12 UN tap"
+  },
+  {
+    "slug": "3-4-12-un-tap-drill-size",
+    "threadSize": "3/4-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "43/64 in Drill Bit",
+    "tapDrillInches": "0.6719 in",
+    "tapDrillMm": "17.07 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (machinery / specialty)",
+    "summary": "Intermediate 3/4-12 UN constant-pitch thread sitting between 3/4-10 UNC and 3/4-16 UNF. A 43/64 in drill bit (17.07 mm) is the standard tap drill.",
+    "guideNotes": [
+      "A 17.0 mm metric drill bit is virtually identical to 43/64 in.",
+      "Verify 60-degree UN form so it is not confused with 3/4-12 BSF (55°).",
+      "Pre-drill with a 3/8 in pilot bit in solid steel."
+    ],
+    "amazonSearchTerm": "3/4-12 UN tap"
+  },
+  {
+    "slug": "7-8-12-un-tap-drill-size",
+    "threadSize": "7/8-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "51/64 in Drill Bit",
+    "tapDrillInches": "0.7969 in",
+    "tapDrillMm": "20.24 mm",
+    "clearanceDrillNormal": "29/32 in (0.9063 in)",
+    "clearanceDrillClose": "57/64 in (0.8906 in)",
+    "engagementTarget": "75% thread engagement (machinery / shafts)",
+    "summary": "Constant-pitch 7/8-12 UN thread used in specialty shafts, valve stems, and custom machinery assemblies. A 51/64 in drill bit (20.24 mm) is standard.",
+    "guideNotes": [
+      "A 20.25 mm metric bore is an exact match.",
+      "Distinct from 7/8-9 UNC and 7/8-14 UNF.",
+      "Use generous sulfurized cutting oil in steel."
+    ],
+    "amazonSearchTerm": "7/8-12 UN tap"
+  },
+  {
+    "slug": "15-16-12-un-tap-drill-size",
+    "threadSize": "15/16-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "55/64 in Drill Bit",
+    "tapDrillInches": "0.8594 in",
+    "tapDrillMm": "21.83 mm",
+    "clearanceDrillNormal": "31/32 in (0.9688 in)",
+    "clearanceDrillClose": "61/64 in (0.9531 in)",
+    "engagementTarget": "75% thread engagement (industrial / couplings)",
+    "summary": "Specialty 15/16-12 UN constant-pitch thread used in hydraulic adapters, industrial couplings, and shaft collars. Drill or bore to 55/64 in (21.83 mm).",
+    "guideNotes": [
+      "A 21.8 mm or 22.0 mm drill bit works well depending on alloy hardness.",
+      "Use a rigid drill press or mill to maintain squareness.",
+      "Clear chips every half turn."
+    ],
+    "amazonSearchTerm": "15/16-12 UN tap"
+  },
+  {
+    "slug": "1-3-16-12-un-tap-drill-size",
+    "threadSize": "1-3/16-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-7/64 in Bore",
+    "tapDrillInches": "1.1094 in",
+    "tapDrillMm": "28.18 mm",
+    "clearanceDrillNormal": "1-7/32 in (1.2188 in)",
+    "clearanceDrillClose": "1-13/64 in (1.2031 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / SAE-14 ORB)",
+    "summary": "Constant-pitch 1-3/16-12 UN thread used in SAE-14 (-14 AN) hydraulic O-ring boss ports and heavy couplings. Bore or drill to 1-7/64 in (28.18 mm).",
+    "guideNotes": [
+      "Standard thread size for -14 AN / SAE-14 hydraulic ports.",
+      "A 28.2 mm bore is exact.",
+      "Use a dedicated SAE-14 port form cutter if sealing with an O-ring."
+    ],
+    "amazonSearchTerm": "1-3/16-12 UN tap"
+  },
+  {
+    "slug": "1-5-16-12-un-tap-drill-size",
+    "threadSize": "1-5/16-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-15/64 in Bore",
+    "tapDrillInches": "1.2344 in",
+    "tapDrillMm": "31.35 mm",
+    "clearanceDrillNormal": "1-11/32 in (1.3438 in)",
+    "clearanceDrillClose": "1-21/64 in (1.3281 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / SAE-16 ORB)",
+    "summary": "Very common 1-5/16-12 UN thread used for SAE-16 (-16 AN) hydraulic ports, dry-sump tanks, and heavy valves. Bore to 1-15/64 in (31.35 mm).",
+    "guideNotes": [
+      "Industry-standard -16 AN / SAE-16 hydraulic O-ring boss thread.",
+      "Bore to 1.234 in on a lathe or mill for clean O-ring alignment.",
+      "Never use PTFE tape on SAE straight hydraulic threads."
+    ],
+    "amazonSearchTerm": "1-5/16-12 UN tap"
+  },
+  {
+    "slug": "1-7-16-12-un-tap-drill-size",
+    "threadSize": "1-7/16-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-23/64 in Bore",
+    "tapDrillInches": "1.3594 in",
+    "tapDrillMm": "34.53 mm",
+    "clearanceDrillNormal": "1-15/32 in (1.4688 in)",
+    "clearanceDrillClose": "1-29/64 in (1.4531 in)",
+    "engagementTarget": "75% thread engagement (machinery / locknuts)",
+    "summary": "Constant-pitch 1-7/16-12 UN thread used in heavy industrial shafts, bearing locknuts, and specialty hydraulic manifolds. Bore to 1-23/64 in (34.53 mm).",
+    "guideNotes": [
+      "A 34.5 mm bore is virtually identical to 1-23/64 in.",
+      "Machine on a lathe or CNC mill for best thread finish.",
+      "Deburr the entry edge cleanly."
+    ],
+    "amazonSearchTerm": "1-7/16-12 UN tap"
+  },
+  {
+    "slug": "1-9-16-12-un-tap-drill-size",
+    "threadSize": "1-9/16-12 UN",
+    "system": "Unified Constant Pitch (12-UN)",
+    "tapDrill": "1-31/64 in Bore",
+    "tapDrillInches": "1.4844 in",
+    "tapDrillMm": "37.70 mm",
+    "clearanceDrillNormal": "1-19/32 in (1.5938 in)",
+    "clearanceDrillClose": "1-37/64 in (1.5781 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery / spindles)",
+    "summary": "Specialty 1-9/16-12 UN constant-pitch thread used in heavy spindles, hydraulic end caps, and industrial couplings. Bore to 1-31/64 in (37.70 mm).",
+    "guideNotes": [
+      "Single-point threading on a lathe is preferred over hand-tapping.",
+      "Use flood coolant or heavy tapping paste.",
+      "Check with a calibrated 1-9/16-12 UN plug gauge."
+    ],
+    "amazonSearchTerm": "1-9/16-12 UN tap"
+  },
+  {
+    "slug": "1-1-16-16-un-tap-drill-size",
+    "threadSize": "1-1/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-1/64 in Drill Bit",
+    "tapDrillInches": "1.0156 in",
+    "tapDrillMm": "25.80 mm",
+    "clearanceDrillNormal": "1-3/32 in (1.0938 in)",
+    "clearanceDrillClose": "1-5/64 in (1.0781 in)",
+    "engagementTarget": "75% thread engagement (thin-wall / firearms / aerospace)",
+    "summary": "Constant-pitch 1-1/16-16 UN thread used in barrel tenons, thin-walled tubes, and aerospace retaining rings. Bore or drill to 1-1/64 in (25.80 mm).",
+    "guideNotes": [
+      "Common rifle barrel tenon thread size on custom bolt-action receivers.",
+      "Bore to 1.000 in–1.015 in on a lathe for exact 65–75% thread engagement.",
+      "Use high-grade sulfurized cutting oil."
+    ],
+    "amazonSearchTerm": "1-1/16-16 UN tap"
+  },
+  {
+    "slug": "1-1-8-16-un-tap-drill-size",
+    "threadSize": "1-1/8-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-1/16 in Drill Bit",
+    "tapDrillInches": "1.0625 in",
+    "tapDrillMm": "26.99 mm",
+    "clearanceDrillNormal": "1-5/32 in (1.1563 in)",
+    "clearanceDrillClose": "1-9/64 in (1.1406 in)",
+    "engagementTarget": "75% thread engagement (machinery / couplings)",
+    "summary": "Fine constant-pitch 1-1/8-16 UN thread used in hydraulic couplings, adjustable collars, and thin-wall housings. Drill or bore to 1-1/16 in (27.0 mm).",
+    "guideNotes": [
+      "A 27.0 mm bore is an exact match for 1-1/16 in.",
+      "Do not confuse with 1-1/8-12 UNF or 1-1/8-7 UNC.",
+      "Chamfer the lead-in at 45 degrees before tapping."
+    ],
+    "amazonSearchTerm": "1-1/8-16 UN tap"
+  },
+  {
+    "slug": "1-3-16-16-un-tap-drill-size",
+    "threadSize": "1-3/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-1/8 in Drill Bit",
+    "tapDrillInches": "1.1250 in",
+    "tapDrillMm": "28.58 mm",
+    "clearanceDrillNormal": "1-7/32 in (1.2188 in)",
+    "clearanceDrillClose": "1-13/64 in (1.2031 in)",
+    "engagementTarget": "75% thread engagement (firearms / aerospace)",
+    "summary": "Popular 1-3/16-16 UN constant-pitch thread used in AR-15 buffer tube receiver extensions, aerospace collars, and thin-wall tubing. Bore to 1-1/8 in.",
+    "guideNotes": [
+      "Standard thread size for AR-15 / M4 mil-spec and commercial receiver extensions.",
+      "A 1-1/8 in bore (1.1250 in) gives clean 75% engagement in 7075 aluminum.",
+      "Use aluminum cutting fluid to prevent galling."
+    ],
+    "amazonSearchTerm": "1-3/16-16 UN tap"
+  },
+  {
+    "slug": "1-1-4-16-un-tap-drill-size",
+    "threadSize": "1-1/4-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-3/16 in Bore",
+    "tapDrillInches": "1.1875 in",
+    "tapDrillMm": "30.16 mm",
+    "clearanceDrillNormal": "1-9/32 in (1.2813 in)",
+    "clearanceDrillClose": "1-17/64 in (1.2656 in)",
+    "engagementTarget": "75% thread engagement (machinery / thin-wall)",
+    "summary": "Constant-pitch 1-1/4-16 UN thread used in AR-15 barrel nuts, optical housings, and precision retaining collars. Bore or drill to 1-3/16 in (30.16 mm).",
+    "guideNotes": [
+      "Standard thread size for AR-15 upper receiver barrel nuts (1-1/4-18 is also used on some rifles—verify 16 vs 18 TPI!).",
+      "Bore to 1.188 in on a lathe or mill.",
+      "Deburr thoroughly after threading."
+    ],
+    "amazonSearchTerm": "1-1/4-16 UN tap"
+  },
+  {
+    "slug": "1-5-16-16-un-tap-drill-size",
+    "threadSize": "1-5/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-1/4 in Bore",
+    "tapDrillInches": "1.2500 in",
+    "tapDrillMm": "31.75 mm",
+    "clearanceDrillNormal": "1-11/32 in (1.3438 in)",
+    "clearanceDrillClose": "1-21/64 in (1.3281 in)",
+    "engagementTarget": "75% thread engagement (industrial / couplings)",
+    "summary": "Constant-pitch 1-5/16-16 UN thread used in thin-walled couplings, hydraulic retaining nuts, and specialty housings. Bore to 1-1/4 in (31.75 mm).",
+    "guideNotes": [
+      "A standard 1-1/4 in bore gives ~77% thread engagement.",
+      "Use CNC thread-milling or lathe single-point turning.",
+      "Verify with a 1-5/16-16 UN plug gauge."
+    ],
+    "amazonSearchTerm": "1-5/16-16 UN tap"
+  },
+  {
+    "slug": "1-3-8-16-un-tap-drill-size",
+    "threadSize": "1-3/8-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-5/16 in Bore",
+    "tapDrillInches": "1.3125 in",
+    "tapDrillMm": "33.34 mm",
+    "clearanceDrillNormal": "1-13/32 in (1.4063 in)",
+    "clearanceDrillClose": "1-25/64 in (1.3906 in)",
+    "engagementTarget": "75% thread engagement (machinery / spindles)",
+    "summary": "Constant-pitch 1-3/8-16 UN thread used in machine tool collars, hydraulic glands, and precision couplings. Bore to 1-5/16 in (33.34 mm).",
+    "guideNotes": [
+      "Distinct from 1-3/8-12 UNF and 1-3/8-18 UNEF.",
+      "Bore to 1.313 in on a lathe or mill.",
+      "Apply generous cutting oil during threading."
+    ],
+    "amazonSearchTerm": "1-3/8-16 UN tap"
+  },
+  {
+    "slug": "1-7-16-16-un-tap-drill-size",
+    "threadSize": "1-7/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-3/8 in Bore",
+    "tapDrillInches": "1.3750 in",
+    "tapDrillMm": "34.93 mm",
+    "clearanceDrillNormal": "1-15/32 in (1.4688 in)",
+    "clearanceDrillClose": "1-29/64 in (1.4531 in)",
+    "engagementTarget": "75% thread engagement (aerospace / couplings)",
+    "summary": "Constant-pitch 1-7/16-16 UN thread used in aerospace fluid couplings, thin-wall tubing, and specialty locknuts. Bore to 1-3/8 in (34.93 mm).",
+    "guideNotes": [
+      "A 35.0 mm bore is virtually identical to 1-3/8 in.",
+      "Single-point turning ensures concentricity.",
+      "Deburr the lead thread cleanly."
+    ],
+    "amazonSearchTerm": "1-7/16-16 UN tap"
+  },
+  {
+    "slug": "1-1-2-16-un-tap-drill-size",
+    "threadSize": "1-1/2-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-7/16 in Bore",
+    "tapDrillInches": "1.4375 in",
+    "tapDrillMm": "36.51 mm",
+    "clearanceDrillNormal": "1-17/32 in (1.5313 in)",
+    "clearanceDrillClose": "1-33/64 in (1.5156 in)",
+    "engagementTarget": "75% thread engagement (industrial / thin-wall)",
+    "summary": "Constant-pitch 1-1/2-16 UN thread used in hydraulic cylinders, bearing retaining rings, and industrial couplings. Bore to 1-7/16 in (36.51 mm).",
+    "guideNotes": [
+      "A 36.5 mm bore is an exact metric match.",
+      "Use flood coolant on a lathe or CNC mill.",
+      "Verify pitch with a 16 TPI gauge."
+    ],
+    "amazonSearchTerm": "1-1/2-16 UN tap"
+  },
+  {
+    "slug": "1-5-8-16-un-tap-drill-size",
+    "threadSize": "1-5/8-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-9/16 in Bore",
+    "tapDrillInches": "1.5625 in",
+    "tapDrillMm": "39.69 mm",
+    "clearanceDrillNormal": "1-21/32 in (1.6563 in)",
+    "clearanceDrillClose": "1-41/64 in (1.6406 in)",
+    "engagementTarget": "75% thread engagement (machinery / couplings)",
+    "summary": "Large 1-5/8-16 UN constant-pitch thread used in thin-wall hydraulic glands and specialty industrial adapters. Bore to 1-9/16 in (39.69 mm).",
+    "guideNotes": [
+      "Machine via CNC thread-milling or lathe single-point threading.",
+      "Do not confuse with 1-5/8-12 UN (SAE-20).",
+      "Check with a calibrated plug gauge."
+    ],
+    "amazonSearchTerm": "1-5/8-16 UN tap"
+  },
+  {
+    "slug": "1-3-4-16-un-tap-drill-size",
+    "threadSize": "1-3/4-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-11/16 in Bore",
+    "tapDrillInches": "1.6875 in",
+    "tapDrillMm": "42.86 mm",
+    "clearanceDrillNormal": "1-25/32 in (1.7813 in)",
+    "clearanceDrillClose": "1-49/64 in (1.7656 in)",
+    "engagementTarget": "75% thread engagement (industrial / optics)",
+    "summary": "Large 1-3/4-16 UN constant-pitch thread used in large optical barrels, hydraulic collars, and machine tool adapters. Bore to 1-11/16 in (42.86 mm).",
+    "guideNotes": [
+      "A 43.0 mm bore is very close for aluminum or brass.",
+      "Single-point lathe threading gives the cleanest finish.",
+      "Use light, steady spring passes."
+    ],
+    "amazonSearchTerm": "1-3/4-16 UN tap"
+  },
+  {
+    "slug": "1-7-8-16-un-tap-drill-size",
+    "threadSize": "1-7/8-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-13/16 in Bore",
+    "tapDrillInches": "1.8125 in",
+    "tapDrillMm": "46.04 mm",
+    "clearanceDrillNormal": "1-29/32 in (1.9063 in)",
+    "clearanceDrillClose": "1-57/64 in (1.8906 in)",
+    "engagementTarget": "75% thread engagement (heavy machinery / thin-wall)",
+    "summary": "Constant-pitch 1-7/8-16 UN thread used in thin-walled industrial housings, retaining rings, and heavy couplings. Bore to 1-13/16 in (46.04 mm).",
+    "guideNotes": [
+      "A 46.0 mm bore is an exact match.",
+      "Always machine on a lathe or CNC mill.",
+      "Apply anti-seize on stainless mating threads."
+    ],
+    "amazonSearchTerm": "1-7/8-16 UN tap"
+  },
+  {
+    "slug": "2-16-un-tap-drill-size",
+    "threadSize": "2-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "1-15/16 in Bore",
+    "tapDrillInches": "1.9375 in",
+    "tapDrillMm": "49.21 mm",
+    "clearanceDrillNormal": "2-1/32 in (2.0313 in)",
+    "clearanceDrillClose": "2-1/64 in (2.0156 in)",
+    "engagementTarget": "75% thread engagement (industrial / thin-wall)",
+    "summary": "Large 2-inch 16-UN constant-pitch thread used in thin-wall cylinders, locknuts, and heavy instrumentation housings. Bore to 1-15/16 in (49.21 mm).",
+    "guideNotes": [
+      "CNC thread-milling or lathe single-point turning is standard.",
+      "Distinct from 2-12 UN and 2-4.5 UNC.",
+      "Deburr thoroughly to avoid cross-threading."
+    ],
+    "amazonSearchTerm": "2-16 UN tap"
+  },
+  {
+    "slug": "15-16-16-un-tap-drill-size",
+    "threadSize": "15/16-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "7/8 in Drill Bit",
+    "tapDrillInches": "0.8750 in",
+    "tapDrillMm": "22.23 mm",
+    "clearanceDrillNormal": "31/32 in (0.9688 in)",
+    "clearanceDrillClose": "61/64 in (0.9531 in)",
+    "engagementTarget": "75% thread engagement (machinery / couplings)",
+    "summary": "Constant-pitch 15/16-16 UN thread used in hydraulic fittings, adjustable linkages, and specialty collars. A standard 7/8 in drill bit (22.23 mm) is the tap drill.",
+    "guideNotes": [
+      "Standard 7/8 in drill bit makes this easy to drill on a rigid mill.",
+      "Use heavy cutting oil in steel.",
+      "Verify 16 TPI with a pitch gauge."
+    ],
+    "amazonSearchTerm": "15/16-16 UN tap"
+  },
+  {
+    "slug": "7-8-16-un-tap-drill-size",
+    "threadSize": "7/8-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "13/16 in Drill Bit",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "29/32 in (0.9063 in)",
+    "clearanceDrillClose": "57/64 in (0.8906 in)",
+    "engagementTarget": "75% thread engagement (industrial / thin-wall)",
+    "summary": "Constant-pitch 7/8-16 UN thread used in thin-wall tubing, specialty shafts, and instrumentation mounts. A 13/16 in drill bit (20.64 mm) is standard.",
+    "guideNotes": [
+      "Do not confuse with 7/8-14 UNF (which also uses a 13/16 in drill).",
+      "Always verify 16 TPI vs 14 TPI before tapping.",
+      "Use a tap guide to keep threads square."
+    ],
+    "amazonSearchTerm": "7/8-16 UN tap"
+  },
+  {
+    "slug": "5-8-16-un-tap-drill-size",
+    "threadSize": "5/8-16 UN",
+    "system": "Unified Constant Pitch (16-UN)",
+    "tapDrill": "9/16 in Drill Bit",
+    "tapDrillInches": "0.5625 in",
+    "tapDrillMm": "14.29 mm",
+    "clearanceDrillNormal": "21/32 in (0.6563 in)",
+    "clearanceDrillClose": "41/64 in (0.6406 in)",
+    "engagementTarget": "75% thread engagement (machinery / specialty)",
+    "summary": "Intermediate 5/8-16 UN constant-pitch thread sitting between 5/8-11 UNC and 5/8-18 UNF. A standard 9/16 in drill bit (14.29 mm) is the tap drill.",
+    "guideNotes": [
+      "A 14.3 mm metric drill bit is virtually identical to 9/16 in.",
+      "Verify 16 TPI carefully so it is not confused with 5/8-18 UNF.",
+      "Apply tapping fluid and clear chips every half turn."
+    ],
+    "amazonSearchTerm": "5/8-16 UN tap"
+  },
+  {
+    "slug": "2-1-4-4-5-unc-tap-drill-size",
+    "threadSize": "2-1/4-4.5 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "2-1/32 in Bore",
+    "tapDrillInches": "2.0313 in",
+    "tapDrillMm": "51.59 mm",
+    "clearanceDrillNormal": "2-5/16 in (2.3125 in)",
+    "clearanceDrillClose": "2-9/32 in (2.2813 in)",
+    "engagementTarget": "76% thread engagement (heavy civil / structural)",
+    "summary": "Massive 2-1/4 inch coarse structural bolt (4.5 TPI) used in bridge anchors, wind turbine foundations, and heavy presses. Bore to 2-1/32 in (51.59 mm).",
+    "guideNotes": [
+      "Always bore and single-point thread on a lathe or CNC mill.",
+      "4.5 TPI removes heavy material—take multiple light passes.",
+      "Inspect with a calibrated 2-1/4-4.5 UNC plug gauge."
+    ],
+    "amazonSearchTerm": "2-1/4-4.5 UNC thread gauge"
+  },
+  {
+    "slug": "2-1-2-4-unc-tap-drill-size",
+    "threadSize": "2-1/2-4 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "2-1/4 in Bore",
+    "tapDrillInches": "2.2500 in",
+    "tapDrillMm": "57.15 mm",
+    "clearanceDrillNormal": "2-9/16 in (2.5625 in)",
+    "clearanceDrillClose": "2-17/32 in (2.5313 in)",
+    "engagementTarget": "77% thread engagement (heavy structural / mining)",
+    "summary": "Extra-heavy 2-1/2 inch coarse structural thread (4 TPI) used in dam gates, mining crushers, and massive steel foundations. Bore to 2-1/4 in (57.15 mm).",
+    "guideNotes": [
+      "Machine via lathe single-point turning or CNC thread-milling.",
+      "Use heavy flood coolant and rigid tooling.",
+      "Chamfer entry at 45 degrees to 2.55 in diameter."
+    ],
+    "amazonSearchTerm": "2-1/2-4 UNC thread gauge"
+  }
+]
