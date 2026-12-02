@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "1-16-27-nptf-tap-drill-size",
+    "threadSize": "1/16-27 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "D Drill Bit (0.2460 in)",
+    "tapDrillInches": "0.2460 in",
+    "tapDrillMm": "6.25 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Miniature 1/16-27 NPTF Dryseal pipe thread used in fuel lines, grease fittings, and pneumatic manifolds. Use a Letter D drill bit (0.2460 in) without a reamer.",
+    "guideNotes": [
+      "NPTF seals by crest-to-root metal deformation without mandatory PTFE tape.",
+      "Use a 1/16 NPTF taper pipe reamer before tapping for best leak-free results.",
+      "Check depth with an L1 NPTF ring or plug gauge."
+    ],
+    "amazonSearchTerm": "1/16-27 NPTF tap and Letter D drill bit"
+  },
+  {
+    "slug": "1-8-27-nptf-tap-drill-size",
+    "threadSize": "1/8-27 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "Q Drill Bit (0.3320 in)",
+    "tapDrillInches": "0.3320 in",
+    "tapDrillMm": "8.43 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Extremely popular 1/8-27 NPTF Dryseal thread used in oil pressure senders, air brake fittings, and fuel blocks. A Letter Q drill bit (0.3320 in) is standard.",
+    "guideNotes": [
+      "Letter Q (0.332 in) is slightly smaller than standard NPT's Letter R (0.339 in) for tighter crest crush.",
+      "An 8.4 mm or 8.5 mm metric drill bit can be used in a pinch.",
+      "Use a taper pipe reamer in tough stainless steel to reduce tap torque."
+    ],
+    "amazonSearchTerm": "1/8-27 NPTF tap and Letter Q drill bit"
+  },
+  {
+    "slug": "1-4-18-nptf-tap-drill-size",
+    "threadSize": "1/4-18 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "7/16 in Drill Bit",
+    "tapDrillInches": "0.4375 in",
+    "tapDrillMm": "11.11 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Standard 1/4-18 NPTF Dryseal pipe thread used in hydraulic valves, compressed air lines, and fuel regulators. A 7/16 in drill bit (0.4375 in) is standard.",
+    "guideNotes": [
+      "Always use an NPTF-designated tap—standard NPT taps will not cut Dryseal crest truncation.",
+      "Tap to the correct L1 gauge depth; over-tapping causes fittings to bottom out.",
+      "Use sulfurized cutting oil in steel or aluminum-specific fluid in aluminum manifolds."
+    ],
+    "amazonSearchTerm": "1/4-18 NPTF tap and 7/16 drill bit"
+  },
+  {
+    "slug": "3-8-18-nptf-tap-drill-size",
+    "threadSize": "3/8-18 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "37/64 in Drill Bit",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Heavy-duty 3/8-18 NPTF Dryseal thread used in hydraulic blocks, pneumatic cylinders, and fuel systems. A 37/64 in drill bit (0.5781 in) is standard.",
+    "guideNotes": [
+      "A 14.7 mm metric drill bit is virtually identical to 37/64 in.",
+      "Pre-reaming with a 3/8 NPT taper reamer dramatically extends tap life.",
+      "Clean all chips thoroughly so debris does not score hydraulic valves."
+    ],
+    "amazonSearchTerm": "3/8-18 NPTF tap and 37/64 drill bit"
+  },
+  {
+    "slug": "1-2-14-nptf-tap-drill-size",
+    "threadSize": "1/2-14 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "45/64 in Drill Bit",
+    "tapDrillInches": "0.7031 in",
+    "tapDrillMm": "17.86 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Common 1/2-14 NPTF Dryseal thread used in high-pressure hydraulic manifolds, fuel pumps, and industrial plumbing. A 45/64 in drill bit (0.7031 in) is standard.",
+    "guideNotes": [
+      "Use a 23/32 in (0.7188 in) drill if you are NOT using a taper pipe reamer in hard steel.",
+      "Check thread depth frequently with a male 1/2 NPTF plug or L1 gauge.",
+      "Back out every quarter turn to break heavy tapered chips."
+    ],
+    "amazonSearchTerm": "1/2-14 NPTF tap and 45/64 drill bit"
+  },
+  {
+    "slug": "3-4-14-nptf-tap-drill-size",
+    "threadSize": "3/4-14 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "59/64 in Drill Bit",
+    "tapDrillInches": "0.9219 in",
+    "tapDrillMm": "23.42 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Large 3/4-14 NPTF Dryseal pipe thread used in heavy hydraulics, fuel transfer pumps, and industrial air headers. A 59/64 in drill bit (0.9219 in) is standard.",
+    "guideNotes": [
+      "Step-drill on a rigid mill or drill press before running the 59/64 in bit.",
+      "Use a 3/4 NPT taper reamer before tapping to avoid excessive torque.",
+      "Interrupted-thread pipe taps help prevent tearing in stainless steel."
+    ],
+    "amazonSearchTerm": "3/4-14 NPTF tap and 59/64 drill bit"
+  },
+  {
+    "slug": "1-11-5-nptf-tap-drill-size",
+    "threadSize": "1-11.5 NPTF",
+    "system": "National Pipe Taper Fuel (NPTF Dryseal)",
+    "tapDrill": "1-5/32 in Drill Bit",
+    "tapDrillInches": "1.1563 in",
+    "tapDrillMm": "29.37 mm",
+    "clearanceDrillNormal": "N/A (Tapered Dryseal Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Dryseal Pipe)",
+    "engagementTarget": "Dryseal metal-to-metal interference fit",
+    "summary": "Heavy 1-inch NPTF Dryseal pipe thread (11.5 TPI) used in industrial hydraulic reservoirs and fuel distribution manifolds. Drill or bore to 1-5/32 in.",
+    "guideNotes": [
+      "Boring to 1.156 in with a taper reamer pass is ideal on a mill or lathe.",
+      "Use an interrupted-thread tap for smoother cutting in sticky alloys.",
+      "Verify with an L1 Dryseal plug gauge before removing the part from the setup."
+    ],
+    "amazonSearchTerm": "1-11.5 NPTF tap"
+  },
+  {
+    "slug": "2-1-2-8-npt-tap-drill-size",
+    "threadSize": "2-1/2-8 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "2-5/8 in Drill Bit",
+    "tapDrillInches": "2.6250 in",
+    "tapDrillMm": "66.68 mm",
+    "clearanceDrillNormal": "N/A (Tapered Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Pipe)",
+    "engagementTarget": "Standard ASME B1.20.1 tapered pipe seal",
+    "summary": "Large 2-1/2 inch NPT pipe thread (8 TPI) used in commercial plumbing, fire protection risers, and industrial manifolds. Bore to 2-5/8 in (2.6250 in).",
+    "guideNotes": [
+      "Always bore on a lathe or CNC mill—2-5/8 in is too large for standard drill presses.",
+      "CNC thread-milling or single-point lathe threading is standard for 2-1/2 NPT.",
+      "Apply PTFE tape or pipe dope rated for the media and pressure."
+    ],
+    "amazonSearchTerm": "2-1/2-8 NPT pipe tap"
+  },
+  {
+    "slug": "3-8-npt-tap-drill-size",
+    "threadSize": "3-8 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "3-1/4 in Bore",
+    "tapDrillInches": "3.2500 in",
+    "tapDrillMm": "82.55 mm",
+    "clearanceDrillNormal": "N/A (Tapered Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Pipe)",
+    "engagementTarget": "Standard ASME B1.20.1 tapered pipe seal",
+    "summary": "Heavy 3-inch NPT pipe thread (8 TPI) used in industrial water mains, steam lines, and petrochemical manifolds. Bore the hole to 3-1/4 in (3.2500 in).",
+    "guideNotes": [
+      "Single-point threading or CNC thread-milling is strongly preferred over solid taps.",
+      "Maintain the exact 1:16 taper angle (1° 47' per side).",
+      "Inspect with a calibrated 3-inch NPT L1 plug gauge."
+    ],
+    "amazonSearchTerm": "3-8 NPT pipe tap"
+  },
+  {
+    "slug": "3-1-2-8-npt-tap-drill-size",
+    "threadSize": "3-1/2-8 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "3-3/4 in Bore",
+    "tapDrillInches": "3.7500 in",
+    "tapDrillMm": "95.25 mm",
+    "clearanceDrillNormal": "N/A (Tapered Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Pipe)",
+    "engagementTarget": "Standard ASME B1.20.1 tapered pipe seal",
+    "summary": "Industrial 3-1/2 inch NPT pipe thread (8 TPI) found in specialized process piping and legacy steam headers. Bore to 3-3/4 in (3.7500 in).",
+    "guideNotes": [
+      "Bore with a 1:16 internal taper on a lathe before single-point threading.",
+      "Ensure heavy flood coolant during threading to avoid chatter.",
+      "Check engagement depth carefully with an L1 taper gauge."
+    ],
+    "amazonSearchTerm": "3-1/2 NPT pipe thread gauge"
+  },
+  {
+    "slug": "4-8-npt-tap-drill-size",
+    "threadSize": "4-8 NPT",
+    "system": "National Pipe Taper (NPT)",
+    "tapDrill": "4-1/4 in Bore",
+    "tapDrillInches": "4.2500 in",
+    "tapDrillMm": "107.95 mm",
+    "clearanceDrillNormal": "N/A (Tapered Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Pipe)",
+    "engagementTarget": "Standard ASME B1.20.1 tapered pipe seal",
+    "summary": "Massive 4-inch NPT pipe thread (8 TPI) used in municipal waterworks, oilfield manifolds, and fire mains. Bore to 4-1/4 in (4.2500 in).",
+    "guideNotes": [
+      "Machine via CNC thread-milling or lathe single-point turning.",
+      "Verify 8 TPI pitch and 60-degree thread form before final pass.",
+      "Always deburr the start of the thread to prevent galling heavy fittings."
+    ],
+    "amazonSearchTerm": "4-8 NPT pipe thread gauge"
+  },
+  {
+    "slug": "3-4-14-npsm-tap-drill-size",
+    "threadSize": "3/4-14 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "61/64 in Drill Bit",
+    "tapDrillInches": "0.9531 in",
+    "tapDrillMm": "24.21 mm",
+    "clearanceDrillNormal": "1-3/32 in (1.0938 in)",
+    "clearanceDrillClose": "1-1/16 in (1.0625 in)",
+    "engagementTarget": "Straight mechanical pipe joint (uses gasket/O-ring)",
+    "summary": "Straight 3/4-14 NPSM pipe thread used in electrical conduit locknuts, swivel unions, and mechanical pipe joints. A 61/64 in drill bit (0.9531 in) is standard.",
+    "guideNotes": [
+      "NPSM is straight (not tapered), so it requires an O-ring, gasket, or cone seat to seal.",
+      "Larger tap drill than 3/4 NPT (59/64 in) because the thread does not taper.",
+      "Common on 3/4 in rigid electrical conduit hubs."
+    ],
+    "amazonSearchTerm": "3/4-14 NPSM straight pipe tap"
+  },
+  {
+    "slug": "1-11-5-npsm-tap-drill-size",
+    "threadSize": "1-11.5 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "1-3/16 in Drill Bit",
+    "tapDrillInches": "1.1875 in",
+    "tapDrillMm": "30.16 mm",
+    "clearanceDrillNormal": "1-3/8 in (1.3750 in)",
+    "clearanceDrillClose": "1-11/32 in (1.3438 in)",
+    "engagementTarget": "Straight mechanical pipe joint (uses gasket/O-ring)",
+    "summary": "Straight 1-inch NPSM mechanical pipe thread (11.5 TPI) used in hydraulic swivel fittings, electrical enclosures, and tank bulkheads. Drill or bore to 1-3/16 in.",
+    "guideNotes": [
+      "Do not use a tapered 1-inch NPT tap when a straight NPSM thread is specified.",
+      "Requires a flat washer, gasket, or O-ring face seal for pressure tightness.",
+      "A 30.2 mm metric bore is an exact match."
+    ],
+    "amazonSearchTerm": "1-11.5 NPSM straight pipe tap"
+  },
+  {
+    "slug": "1-1-4-11-5-npsm-tap-drill-size",
+    "threadSize": "1-1/4-11.5 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "1-17/32 in Drill Bit",
+    "tapDrillInches": "1.5313 in",
+    "tapDrillMm": "38.89 mm",
+    "clearanceDrillNormal": "1-23/32 in (1.7188 in)",
+    "clearanceDrillClose": "1-11/16 in (1.6875 in)",
+    "engagementTarget": "Straight mechanical pipe joint (uses gasket/O-ring)",
+    "summary": "Straight 1-1/4 inch NPSM pipe thread used in industrial conduit hubs, pump suction unions, and mechanical couplings. Bore or drill to 1-17/32 in.",
+    "guideNotes": [
+      "Bore to 1.531 in on a lathe or mill for clean straight threads.",
+      "Compatible with standard 1-1/4 in conduit locknuts.",
+      "Use heavy cutting oil and clear chips frequently."
+    ],
+    "amazonSearchTerm": "1-1/4-11.5 NPSM tap"
+  },
+  {
+    "slug": "1-1-2-11-5-npsm-tap-drill-size",
+    "threadSize": "1-1/2-11.5 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "1-49/64 in Drill Bit",
+    "tapDrillInches": "1.7656 in",
+    "tapDrillMm": "44.85 mm",
+    "clearanceDrillNormal": "1-31/32 in (1.9688 in)",
+    "clearanceDrillClose": "1-15/16 in (1.9375 in)",
+    "engagementTarget": "Straight mechanical pipe joint (uses gasket/O-ring)",
+    "summary": "Straight 1-1/2 inch NPSM pipe thread used in drain traps, electrical junction boxes, and large swivel couplings. Bore to 1-49/64 in (1.7656 in).",
+    "guideNotes": [
+      "Verify straight vs. tapered requirement before machining.",
+      "A 45.0 mm bore is very close for non-critical mechanical fits.",
+      "Use an O-ring or flat rubber gasket for fluid sealing."
+    ],
+    "amazonSearchTerm": "1-1/2-11.5 NPSM tap"
+  },
+  {
+    "slug": "2-11-5-npsm-tap-drill-size",
+    "threadSize": "2-11.5 NPSM",
+    "system": "National Pipe Straight Mechanical (NPSM)",
+    "tapDrill": "2-15/64 in Bore",
+    "tapDrillInches": "2.2344 in",
+    "tapDrillMm": "56.75 mm",
+    "clearanceDrillNormal": "2-7/16 in (2.4375 in)",
+    "clearanceDrillClose": "2-13/32 in (2.4063 in)",
+    "engagementTarget": "Straight mechanical pipe joint (uses gasket/O-ring)",
+    "summary": "Large 2-inch NPSM straight pipe thread used in 55-gallon drum bungs, tank adapters, and 2-inch conduit hubs. Bore to 2-15/64 in (2.2344 in).",
+    "guideNotes": [
+      "Standard thread on the large bung opening of steel 55-gallon drums.",
+      "Machine on a lathe or CNC mill rather than hand-tapping.",
+      "Always seal with a Buna-N or EPDM gasket."
+    ],
+    "amazonSearchTerm": "2-11.5 NPSM tap"
+  },
+  {
+    "slug": "pg7-cable-gland-tap-drill-size",
+    "threadSize": "PG7 (12.5 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "11.4 mm Drill Bit",
+    "tapDrillInches": "0.4488 in",
+    "tapDrillMm": "11.40 mm",
+    "clearanceDrillNormal": "12.7 mm (0.5000 in)",
+    "clearanceDrillClose": "12.5 mm (0.4921 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Smallest standard PG7 cable gland thread (20 TPI, 12.5 mm OD) used in European control cabinets, sensors, and junction boxes. A 11.4 mm drill bit is standard.",
+    "guideNotes": [
+      "PG threads use an 80-degree thread angle—never substitute a metric or NPT tap.",
+      "A 29/64 in drill bit (0.4531 in) is a close imperial alternative.",
+      "Ideal for 3–6.5 mm diameter control cables."
+    ],
+    "amazonSearchTerm": "PG7 cable gland tap"
+  },
+  {
+    "slug": "pg9-cable-gland-tap-drill-size",
+    "threadSize": "PG9 (15.2 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "14.0 mm Drill Bit",
+    "tapDrillInches": "0.5512 in",
+    "tapDrillMm": "14.00 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "15.2 mm (0.5984 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Very common PG9 cable gland thread (18 TPI, 15.2 mm OD) used in industrial PLC panels, motor terminal boxes, and automation enclosures. Drill to 14.0 mm.",
+    "guideNotes": [
+      "A 35/64 in drill bit (0.5469 in) is slightly tight; 14.0 mm is exact.",
+      "Use a PG9 tap only in enclosures with wall thickness >= 3 mm; otherwise use a locknut.",
+      "Accommodates 4–8 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG9 cable gland tap and 14mm drill bit"
+  },
+  {
+    "slug": "pg11-cable-gland-tap-drill-size",
+    "threadSize": "PG11 (18.6 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "17.3 mm Drill Bit",
+    "tapDrillInches": "0.6811 in",
+    "tapDrillMm": "17.30 mm",
+    "clearanceDrillNormal": "18.8 mm (0.7402 in)",
+    "clearanceDrillClose": "18.6 mm (0.7323 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Popular PG11 cable gland thread (18 TPI, 18.6 mm OD) used in industrial machinery wiring and waterproof junction boxes. A 17.3 mm drill bit is standard.",
+    "guideNotes": [
+      "An 11/16 in drill bit (0.6875 in) works well in aluminum or plastic enclosures.",
+      "Check that the gland O-ring seats flat against the machined face.",
+      "Accommodates 5–10 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG11 cable gland tap"
+  },
+  {
+    "slug": "pg13-5-cable-gland-tap-drill-size",
+    "threadSize": "PG13.5 (20.4 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "19.1 mm Drill Bit",
+    "tapDrillInches": "0.7520 in",
+    "tapDrillMm": "19.10 mm",
+    "clearanceDrillNormal": "20.7 mm (0.8150 in)",
+    "clearanceDrillClose": "20.4 mm (0.8031 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Workhorse PG13.5 cable gland thread (18 TPI, 20.4 mm OD) used in DIN-rail control boxes and motor housings. A 19.1 mm (3/4 in) drill bit is an exact match.",
+    "guideNotes": [
+      "A standard 3/4 in drill bit (0.7500 in / 19.05 mm) is virtually identical to 19.1 mm.",
+      "Do not confuse with M20 x 1.5; PG13.5 is 20.4 mm OD with 18 TPI.",
+      "Accommodates 6–12 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG13.5 cable gland tap"
+  },
+  {
+    "slug": "pg16-cable-gland-tap-drill-size",
+    "threadSize": "PG16 (22.5 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "21.3 mm Drill Bit",
+    "tapDrillInches": "0.8386 in",
+    "tapDrillMm": "21.30 mm",
+    "clearanceDrillNormal": "22.8 mm (0.8976 in)",
+    "clearanceDrillClose": "22.5 mm (0.8858 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Common PG16 cable gland thread (18 TPI, 22.5 mm OD) used in industrial power cables and NEMA/IP68 enclosures. A 21.3 mm drill bit is standard.",
+    "guideNotes": [
+      "A 27/32 in drill bit (0.8438 in) is a close imperial substitute.",
+      "Use light cutting oil when tapping cast aluminum junction boxes.",
+      "Accommodates 10–14 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG16 cable gland tap"
+  },
+  {
+    "slug": "pg21-cable-gland-tap-drill-size",
+    "threadSize": "PG21 (28.3 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "26.8 mm Drill Bit",
+    "tapDrillInches": "1.0551 in",
+    "tapDrillMm": "26.80 mm",
+    "clearanceDrillNormal": "28.6 mm (1.1260 in)",
+    "clearanceDrillClose": "28.3 mm (1.1142 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Heavy-duty PG21 cable gland thread (16 TPI, 28.3 mm OD) used for multi-conductor power cables in industrial switchgear. Drill or bore to 26.8 mm.",
+    "guideNotes": [
+      "A 1-1/16 in drill bit (1.0625 in) is slightly loose but acceptable in enclosures.",
+      "Notice the pitch changes from 18 TPI to 16 TPI starting at PG21.",
+      "Accommodates 13–18 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG21 cable gland tap"
+  },
+  {
+    "slug": "pg29-cable-gland-tap-drill-size",
+    "threadSize": "PG29 (37.0 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "35.5 mm Drill Bit",
+    "tapDrillInches": "1.3976 in",
+    "tapDrillMm": "35.50 mm",
+    "clearanceDrillNormal": "37.4 mm (1.4724 in)",
+    "clearanceDrillClose": "37.0 mm (1.4567 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Large PG29 cable gland thread (16 TPI, 37.0 mm OD) used for heavy 3-phase motor feeders and industrial cabinets. Bore to 35.5 mm.",
+    "guideNotes": [
+      "Use a hydraulic knockout punch (37 mm) if mounting with a locknut instead of tapping.",
+      "For threaded cast housings, bore to 35.5 mm on a mill.",
+      "Accommodates 18–25 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG29 cable gland tap"
+  },
+  {
+    "slug": "pg36-cable-gland-tap-drill-size",
+    "threadSize": "PG36 (47.0 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "45.5 mm Bore",
+    "tapDrillInches": "1.7913 in",
+    "tapDrillMm": "45.50 mm",
+    "clearanceDrillNormal": "47.4 mm (1.8661 in)",
+    "clearanceDrillClose": "47.0 mm (1.8504 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Extra-large PG36 cable gland thread (16 TPI, 47.0 mm OD) used in heavy industrial distribution panels. Bore to 45.5 mm.",
+    "guideNotes": [
+      "CNC thread-milling is the cleanest way to cut PG36 in cast aluminum enclosures.",
+      "Verify 16 TPI pitch and 80-degree profile.",
+      "Accommodates 22–32 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG36 cable gland"
+  },
+  {
+    "slug": "pg42-cable-gland-tap-drill-size",
+    "threadSize": "PG42 (54.0 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "52.5 mm Bore",
+    "tapDrillInches": "2.0669 in",
+    "tapDrillMm": "52.50 mm",
+    "clearanceDrillNormal": "54.4 mm (2.1417 in)",
+    "clearanceDrillClose": "54.0 mm (2.1260 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Industrial PG42 cable gland thread (16 TPI, 54.0 mm OD) used for large armored cables in factory switchgear. Bore to 52.5 mm.",
+    "guideNotes": [
+      "Typically machined via CNC interpolation or mounted with a 54 mm knockout and locknut.",
+      "Check wall thickness before tapping; thin sheet metal requires a locknut.",
+      "Accommodates 30–38 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG42 cable gland"
+  },
+  {
+    "slug": "pg48-cable-gland-tap-drill-size",
+    "threadSize": "PG48 (59.3 mm)",
+    "system": "Panzergewinde (PG) Electrical Conduit",
+    "tapDrill": "57.8 mm Bore",
+    "tapDrillInches": "2.2756 in",
+    "tapDrillMm": "57.80 mm",
+    "clearanceDrillNormal": "59.8 mm (2.3543 in)",
+    "clearanceDrillClose": "59.3 mm (2.3346 in)",
+    "engagementTarget": "DIN 40430 80-degree electrical cable gland",
+    "summary": "Largest standard PG48 cable gland thread (16 TPI, 59.3 mm OD) used in heavy power distribution cabinets. Bore to 57.8 mm.",
+    "guideNotes": [
+      "Always machine on a lathe or CNC mill if threading directly into a housing.",
+      "Ensure the sealing face is flat for IP68 O-ring compression.",
+      "Accommodates 34–44 mm cable diameters."
+    ],
+    "amazonSearchTerm": "PG48 cable gland"
+  },
+  {
+    "slug": "m40x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M40 x 1.5",
+    "system": "ISO Metric Conduit / Extra Fine",
+    "tapDrill": "38.5 mm Bore",
+    "tapDrillInches": "1.5157 in",
+    "tapDrillMm": "38.50 mm",
+    "clearanceDrillNormal": "40.5 mm (1.5945 in)",
+    "clearanceDrillClose": "40.2 mm (1.5827 in)",
+    "engagementTarget": "75% thread engagement (IEC 60423 cable glands)",
+    "summary": "Standard M40 x 1.5 metric cable gland and conduit thread used in modern European and US automation panels. Bore to 38.5 mm.",
+    "guideNotes": [
+      "Replaced PG29 in modern IEC 60423 metric electrical standards.",
+      "Bore to 38.5 mm on a mill or use a 40.5 mm knockout punch with a locknut.",
+      "Use light oil when threading aluminum enclosures."
+    ],
+    "amazonSearchTerm": "M40 x 1.5 metric tap"
+  },
+  {
+    "slug": "m50x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M50 x 1.5",
+    "system": "ISO Metric Conduit / Extra Fine",
+    "tapDrill": "48.5 mm Bore",
+    "tapDrillInches": "1.9094 in",
+    "tapDrillMm": "48.50 mm",
+    "clearanceDrillNormal": "50.5 mm (1.9882 in)",
+    "clearanceDrillClose": "50.2 mm (1.9764 in)",
+    "engagementTarget": "75% thread engagement (IEC 60423 cable glands)",
+    "summary": "Large M50 x 1.5 metric cable gland thread used for heavy power feeders in industrial control panels. Bore to 48.5 mm.",
+    "guideNotes": [
+      "Replaced PG36 in modern metric enclosure designs.",
+      "CNC thread-milling is the most accurate way to cut M50 x 1.5.",
+      "Deburr thoroughly to protect cable insulation."
+    ],
+    "amazonSearchTerm": "M50 x 1.5 metric tap"
+  },
+  {
+    "slug": "m63x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M63 x 1.5",
+    "system": "ISO Metric Conduit / Extra Fine",
+    "tapDrill": "61.5 mm Bore",
+    "tapDrillInches": "2.4213 in",
+    "tapDrillMm": "61.50 mm",
+    "clearanceDrillNormal": "63.5 mm (2.5000 in)",
+    "clearanceDrillClose": "63.2 mm (2.4882 in)",
+    "engagementTarget": "75% thread engagement (IEC 60423 cable glands)",
+    "summary": "Extra-large M63 x 1.5 metric cable gland thread used in heavy industrial switchgear and motor drives. Bore to 61.5 mm.",
+    "guideNotes": [
+      "Replaced PG48 in modern IEC metric cable gland standards.",
+      "Single-point or CNC thread-mill the 1.5 mm pitch for best accuracy.",
+      "For sheet metal cabinets, use a 63.5 mm punch and M63 locknut."
+    ],
+    "amazonSearchTerm": "M63 x 1.5 metric tap"
+  },
+  {
+    "slug": "r-2-1-2-11-bspt-tap-drill-size",
+    "threadSize": "R 2-1/2-11 BSPT",
+    "system": "British Standard Pipe Taper (BSPT)",
+    "tapDrill": "72.0 mm Bore",
+    "tapDrillInches": "2.8346 in",
+    "tapDrillMm": "72.00 mm",
+    "clearanceDrillNormal": "N/A (Tapered Pipe)",
+    "clearanceDrillClose": "N/A (Tapered Pipe)",
+    "engagementTarget": "ISO 7-1 55-degree Whitworth tapered pipe",
+    "summary": "Large R 2-1/2 inch BSPT tapered pipe thread (11 TPI, 55-degree profile) used in international industrial piping and pumps. Bore to 72.0 mm.",
+    "guideNotes": [
+      "BSPT has a 55-degree thread angle and 11 TPI—not compatible with 2-1/2 NPT (8 TPI, 60°).",
+      "Machine on a lathe or CNC mill with a 1:16 taper.",
+      "Seal with PTFE tape or anaerobic pipe sealant."
+    ],
+    "amazonSearchTerm": "2-1/2 BSPT pipe thread gauge"
+  }
+]

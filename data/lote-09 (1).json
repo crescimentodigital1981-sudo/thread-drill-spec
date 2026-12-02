@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "3-16-24-bsw-whitworth-tap-drill-size",
+    "threadSize": "3/16-24 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "#26 Drill Bit",
+    "tapDrillInches": "0.1470 in",
+    "tapDrillMm": "3.73 mm",
+    "clearanceDrillNormal": "#10 (0.1935 in)",
+    "clearanceDrillClose": "#11 (0.1910 in)",
+    "engagementTarget": "75% thread engagement (vintage British / classic cars)",
+    "summary": "Small 3/16-24 BSW Whitworth coarse thread found on classic British motorcycles, vintage machinery, and antique cameras. A #26 drill bit (0.1470 in) is standard.",
+    "guideNotes": [
+      "A 3.7 mm or 3.75 mm metric drill bit is an exact match.",
+      "BSW uses a 55-degree thread angle—do not mix with 60-degree UNC/UNF.",
+      "Use light cutting oil when restoring vintage brass or cast iron parts."
+    ],
+    "amazonSearchTerm": "3/16-24 BSW Whitworth tap"
+  },
+  {
+    "slug": "7-16-14-bsw-whitworth-tap-drill-size",
+    "threadSize": "7/16-14 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "23/64 in Drill Bit",
+    "tapDrillInches": "0.3594 in",
+    "tapDrillMm": "9.13 mm",
+    "clearanceDrillNormal": "29/64 in (0.4531 in)",
+    "clearanceDrillClose": "15/32 in (0.4688 in)",
+    "engagementTarget": "75% thread engagement (classic British machinery)",
+    "summary": "Classic 7/16-14 BSW Whitworth thread used on vintage British lathes, MG/Triumph engines, and heritage equipment. A 23/64 in drill bit (0.3594 in) is standard.",
+    "guideNotes": [
+      "Shares 14 TPI with 7/16 UNC, but BSW has a 55-degree Whitworth form.",
+      "A 9.2 mm metric drill bit is a close alternative.",
+      "Use a 3-piece Whitworth tap set for clean thread form."
+    ],
+    "amazonSearchTerm": "7/16-14 BSW Whitworth tap"
+  },
+  {
+    "slug": "3-4-10-bsw-whitworth-tap-drill-size",
+    "threadSize": "3/4-10 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "41/64 in Drill Bit",
+    "tapDrillInches": "0.6406 in",
+    "tapDrillMm": "16.27 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (heavy vintage British machinery)",
+    "summary": "Heavy 3/4-10 BSW Whitworth coarse thread found in vintage British machine tools, steam engines, and heavy castings. A 41/64 in drill bit (16.25 mm) is standard.",
+    "guideNotes": [
+      "A 16.25 mm or 16.5 mm metric drill bit works well in cast iron.",
+      "Pre-drill with a 3/8 in pilot bit before stepping up to 41/64 in.",
+      "Never force a 3/4-10 UNC bolt into a BSW hole without checking pitch angle."
+    ],
+    "amazonSearchTerm": "3/4-10 BSW Whitworth tap"
+  },
+  {
+    "slug": "7-8-9-bsw-whitworth-tap-drill-size",
+    "threadSize": "7/8-9 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "3/4 in Drill Bit",
+    "tapDrillInches": "0.7500 in",
+    "tapDrillMm": "19.05 mm",
+    "clearanceDrillNormal": "29/32 in (0.9063 in)",
+    "clearanceDrillClose": "57/64 in (0.8906 in)",
+    "engagementTarget": "75% thread engagement (heavy heritage machinery)",
+    "summary": "Large 7/8-9 BSW Whitworth fastener used in historic British railway, marine, and industrial equipment. A standard 3/4 in drill bit (19.05 mm) is the tap drill.",
+    "guideNotes": [
+      "Uses a slightly smaller tap drill (3/4 in) than 7/8-9 UNC (49/64 in).",
+      "Use heavy sulfurized oil when tapping steel; tap cast iron dry.",
+      "Start with a taper tap to establish the 55-degree Whitworth profile."
+    ],
+    "amazonSearchTerm": "7/8-9 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-8-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-8 BSW",
+    "system": "British Standard Whitworth (BSW)",
+    "tapDrill": "55/64 in Drill Bit",
+    "tapDrillInches": "0.8594 in",
+    "tapDrillMm": "21.83 mm",
+    "clearanceDrillNormal": "1-1/32 in (1.0313 in)",
+    "clearanceDrillClose": "1-1/64 in (1.0156 in)",
+    "engagementTarget": "75% thread engagement (heavy British industrial)",
+    "summary": "Heavy 1-inch BSW Whitworth thread (8 TPI) used in classic British presses, boilers, and structural castings. Drill or bore to 55/64 in (21.83 mm).",
+    "guideNotes": [
+      "A 22.0 mm metric drill bit is a close substitute in tough steels.",
+      "Bore on a mill or lathe for best squareness.",
+      "Verify 55-degree Whitworth form with a thread gauge."
+    ],
+    "amazonSearchTerm": "1-8 BSW Whitworth tap"
+  },
+  {
+    "slug": "7-16-18-bsf-tap-drill-size",
+    "threadSize": "7/16-18 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "3/8 in Drill Bit",
+    "tapDrillInches": "0.3750 in",
+    "tapDrillMm": "9.53 mm",
+    "clearanceDrillNormal": "29/64 in (0.4531 in)",
+    "clearanceDrillClose": "15/32 in (0.4688 in)",
+    "engagementTarget": "75% thread engagement (classic British automotive)",
+    "summary": "Classic 7/16-18 BSF fine thread found in vintage British cars (Jaguar, Austin-Healey, Rolls-Royce) and motorcycles. A standard 3/8 in drill bit (9.53 mm) is the tap drill.",
+    "guideNotes": [
+      "9.5 mm metric drill bit is virtually identical to 3/8 in.",
+      "55-degree Whitworth thread form—distinct from 7/16-20 UNF.",
+      "Use cutting oil and clear chips every half turn."
+    ],
+    "amazonSearchTerm": "7/16-18 BSF tap and 3/8 drill bit"
+  },
+  {
+    "slug": "1-2-16-bsf-tap-drill-size",
+    "threadSize": "1/2-16 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "27/64 in Drill Bit",
+    "tapDrillInches": "0.4219 in",
+    "tapDrillMm": "10.72 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "75% thread engagement (British automotive / machinery)",
+    "summary": "Popular 1/2-16 BSF fine thread used in classic British chassis, suspension, and gearbox assemblies. A 27/64 in drill bit (10.72 mm) is standard.",
+    "guideNotes": [
+      "A 10.7 mm or 10.8 mm metric drill bit is an exact match.",
+      "Do not confuse with 1/2-20 UNF or 1/2-12 BSW.",
+      "Use a tap guide to keep the 16 TPI thread straight."
+    ],
+    "amazonSearchTerm": "1/2-16 BSF tap"
+  },
+  {
+    "slug": "9-16-16-bsf-tap-drill-size",
+    "threadSize": "9/16-16 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "31/64 in Drill Bit",
+    "tapDrillInches": "0.4844 in",
+    "tapDrillMm": "12.30 mm",
+    "clearanceDrillNormal": "19/32 in (0.5938 in)",
+    "clearanceDrillClose": "37/64 in (0.5781 in)",
+    "engagementTarget": "75% thread engagement (classic British vehicles)",
+    "summary": "Fine-pitch 9/16-16 BSF thread used in vintage British engine mounts, axles, and machine tools. A 31/64 in drill bit (12.30 mm) is standard.",
+    "guideNotes": [
+      "A 12.3 mm or 12.4 mm metric drill bit works well.",
+      "Verify 16 TPI with a Whitworth pitch gauge before tapping.",
+      "Apply tapping fluid generously in alloy steel."
+    ],
+    "amazonSearchTerm": "9/16-16 BSF tap"
+  },
+  {
+    "slug": "5-8-14-bsf-tap-drill-size",
+    "threadSize": "5/8-14 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "17/32 in Drill Bit",
+    "tapDrillInches": "0.5313 in",
+    "tapDrillMm": "13.49 mm",
+    "clearanceDrillNormal": "21/32 in (0.6563 in)",
+    "clearanceDrillClose": "41/64 in (0.6406 in)",
+    "engagementTarget": "75% thread engagement (British heavy automotive)",
+    "summary": "Heavy 5/8-14 BSF fine thread used in vintage British trucks, tractors, and industrial machinery. A 17/32 in drill bit (13.49 mm) is standard.",
+    "guideNotes": [
+      "A 13.5 mm metric drill bit is an exact match for 17/32 in.",
+      "Pre-drill with a 5/16 in pilot bit before running 17/32 in.",
+      "Use a sturdy T-handle or tap wrench with cutting oil."
+    ],
+    "amazonSearchTerm": "5/8-14 BSF tap"
+  },
+  {
+    "slug": "3-4-12-bsf-tap-drill-size",
+    "threadSize": "3/4-12 BSF",
+    "system": "British Standard Fine (BSF)",
+    "tapDrill": "41/64 in Drill Bit",
+    "tapDrillInches": "0.6406 in",
+    "tapDrillMm": "16.27 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (classic British machinery)",
+    "summary": "Large 3/4-12 BSF fine thread used in vintage British heavy vehicles and machine tool spindles. A 41/64 in drill bit (16.27 mm) is standard.",
+    "guideNotes": [
+      "A 16.5 mm metric drill bit is a good alternative in harder steels.",
+      "Distinct from 3/4-16 UNF and 3/4-10 BSW.",
+      "Drill on a rigid drill press or mill."
+    ],
+    "amazonSearchTerm": "3/4-12 BSF tap"
+  },
+  {
+    "slug": "0ba-british-association-tap-drill-size",
+    "threadSize": "0BA (6.0 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "5.1 mm Drill Bit",
+    "tapDrillInches": "0.2008 in",
+    "tapDrillMm": "5.10 mm",
+    "clearanceDrillNormal": "6.2 mm (0.2441 in)",
+    "clearanceDrillClose": "6.1 mm (0.2402 in)",
+    "engagementTarget": "75% thread engagement (vintage British instruments)",
+    "summary": "Largest British Association thread (0BA, 6.0 mm OD, 1.0 mm pitch, 47.5° angle) used in vintage British electrical gear and scientific instruments. Drill to 5.1 mm.",
+    "guideNotes": [
+      "BA threads use a unique 47.5-degree thread angle—never substitute M6 x 1.0.",
+      "A #7 drill bit (0.2010 in) is virtually identical to 5.1 mm.",
+      "Common on classic British switchboards and model engineering."
+    ],
+    "amazonSearchTerm": "0BA tap and 5.1mm drill bit"
+  },
+  {
+    "slug": "2ba-british-association-tap-drill-size",
+    "threadSize": "2BA (4.7 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "4.0 mm Drill Bit",
+    "tapDrillInches": "0.1575 in",
+    "tapDrillMm": "4.00 mm",
+    "clearanceDrillNormal": "4.9 mm (0.1929 in)",
+    "clearanceDrillClose": "4.8 mm (0.1890 in)",
+    "engagementTarget": "75% thread engagement (British electrical / classic cars)",
+    "summary": "Very common 2BA thread (4.7 mm OD, 0.81 mm pitch) used in Lucas electrical components, vintage British cars, and model steam engines. A 4.0 mm drill bit is standard.",
+    "guideNotes": [
+      "A #22 drill bit (0.1570 in) is an almost exact imperial match.",
+      "Frequently encountered when restoring classic Triumph, MG, and BSA electrics.",
+      "Tap brass dry or with light kerosene."
+    ],
+    "amazonSearchTerm": "2BA tap and 4mm drill bit"
+  },
+  {
+    "slug": "4ba-british-association-tap-drill-size",
+    "threadSize": "4BA (3.6 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "3.0 mm Drill Bit",
+    "tapDrillInches": "0.1181 in",
+    "tapDrillMm": "3.00 mm",
+    "clearanceDrillNormal": "3.8 mm (0.1496 in)",
+    "clearanceDrillClose": "3.7 mm (0.1457 in)",
+    "engagementTarget": "75% thread engagement (model engineering / instruments)",
+    "summary": "Popular 4BA thread (3.6 mm OD, 0.66 mm pitch) used in model locomotives, vintage radios, and British instrumentation. A 3.0 mm drill bit is standard.",
+    "guideNotes": [
+      "A #32 drill bit (0.1160 in) or #31 (0.1200 in) are close imperial options.",
+      "Use a small pin-vise tap wrench to avoid breaking the fine tap.",
+      "Verify 47.5-degree BA profile before ordering replacement screws."
+    ],
+    "amazonSearchTerm": "4BA tap and 3mm drill bit"
+  },
+  {
+    "slug": "6ba-british-association-tap-drill-size",
+    "threadSize": "6BA (2.8 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "2.3 mm Drill Bit",
+    "tapDrillInches": "0.0906 in",
+    "tapDrillMm": "2.30 mm",
+    "clearanceDrillNormal": "3.0 mm (0.1181 in)",
+    "clearanceDrillClose": "2.9 mm (0.1142 in)",
+    "engagementTarget": "75% thread engagement (electronics / model steam)",
+    "summary": "Classic 6BA miniature thread (2.8 mm OD, 0.53 mm pitch) used in vintage British avionics, radios, and scale models. A 2.3 mm drill bit is standard.",
+    "guideNotes": [
+      "A #43 drill bit (0.0890 in) is a close imperial substitute.",
+      "Back out every quarter turn to prevent chip packing.",
+      "Ideal for brass and mild steel model fittings."
+    ],
+    "amazonSearchTerm": "6BA tap and 2.3mm drill bit"
+  },
+  {
+    "slug": "8ba-british-association-tap-drill-size",
+    "threadSize": "8BA (2.2 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "1.8 mm Drill Bit",
+    "tapDrillInches": "0.0709 in",
+    "tapDrillMm": "1.80 mm",
+    "clearanceDrillNormal": "2.4 mm (0.0945 in)",
+    "clearanceDrillClose": "2.3 mm (0.0906 in)",
+    "engagementTarget": "75% thread engagement (horology / scale models)",
+    "summary": "Fine 8BA thread (2.2 mm OD, 0.43 mm pitch) used in clockmaking, precision gauges, and fine model engineering. A 1.8 mm drill bit is standard.",
+    "guideNotes": [
+      "A #50 drill bit (0.0700 in) is practically identical to 1.8 mm.",
+      "Always use a sensitive tap guide to prevent snapping the tiny tap.",
+      "Use light watchmaker's oil in steel."
+    ],
+    "amazonSearchTerm": "8BA tap and 1.8mm drill bit"
+  },
+  {
+    "slug": "10ba-british-association-tap-drill-size",
+    "threadSize": "10BA (1.7 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "1.4 mm Drill Bit",
+    "tapDrillInches": "0.0551 in",
+    "tapDrillMm": "1.40 mm",
+    "clearanceDrillNormal": "1.9 mm (0.0748 in)",
+    "clearanceDrillClose": "1.8 mm (0.0709 in)",
+    "engagementTarget": "75% thread engagement (micro-mechanics / clocks)",
+    "summary": "Miniature 10BA thread (1.7 mm OD, 0.35 mm pitch) used in antique clocks, optical instruments, and micro-scale models. A 1.4 mm drill bit is standard.",
+    "guideNotes": [
+      "A #54 drill bit (0.0550 in) is an exact imperial match.",
+      "Hand-tap gently with a finger-turned pin vise.",
+      "Inspect threads under magnification to ensure clean cuts."
+    ],
+    "amazonSearchTerm": "10BA tap and 1.4mm drill bit"
+  },
+  {
+    "slug": "11-16-24-unef-tap-drill-size",
+    "threadSize": "11/16-24 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "41/64 in Drill Bit",
+    "tapDrillInches": "0.6406 in",
+    "tapDrillMm": "16.27 mm",
+    "clearanceDrillNormal": "23/32 in (0.7188 in)",
+    "clearanceDrillClose": "45/64 in (0.7031 in)",
+    "engagementTarget": "75% thread engagement (firearms / aerospace)",
+    "summary": "Specialty 11/16-24 UNEF extra-fine thread used in firearm muzzle devices, aerospace couplings, and thin-wall tubes. A 41/64 in drill bit (0.6406 in) is standard.",
+    "guideNotes": [
+      "Popular muzzle thread size for .450 Bushmaster and .458 SOCOM barrels.",
+      "A 16.3 mm metric drill bit is very close to 41/64 in.",
+      "Use a lathe or rigid mill for concentric muzzle brake threading."
+    ],
+    "amazonSearchTerm": "11/16-24 UNEF tap"
+  },
+  {
+    "slug": "13-16-20-unef-tap-drill-size",
+    "threadSize": "13/16-20 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "49/64 in Drill Bit",
+    "tapDrillInches": "0.7656 in",
+    "tapDrillMm": "19.45 mm",
+    "clearanceDrillNormal": "27/32 in (0.8438 in)",
+    "clearanceDrillClose": "53/64 in (0.8281 in)",
+    "engagementTarget": "75% thread engagement (aerospace / hydraulic)",
+    "summary": "Extra-fine 13/16-20 UNEF thread used in aerospace fittings, instrument housings, and specialty couplings. A 49/64 in drill bit (0.7656 in) is standard.",
+    "guideNotes": [
+      "A 19.5 mm metric drill bit is an almost exact match.",
+      "Fine 20 TPI pitch is ideal for thin-walled steel or aluminum tubes.",
+      "Deburr the lead thread cleanly to prevent galling."
+    ],
+    "amazonSearchTerm": "13/16-20 UNEF tap"
+  },
+  {
+    "slug": "15-16-20-unef-tap-drill-size",
+    "threadSize": "15/16-20 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "57/64 in Drill Bit",
+    "tapDrillInches": "0.8906 in",
+    "tapDrillMm": "22.62 mm",
+    "clearanceDrillNormal": "31/32 in (0.9688 in)",
+    "clearanceDrillClose": "61/64 in (0.9531 in)",
+    "engagementTarget": "75% thread engagement (aerospace / precision)",
+    "summary": "Extra-fine 15/16-20 UNEF thread used in aviation connectors, precision collars, and hydraulic valves. A 57/64 in drill bit (22.62 mm) is standard.",
+    "guideNotes": [
+      "Bore to 0.891 in on a lathe or mill for best thread concentricity.",
+      "Use cutting oil suitable for aluminum or stainless steel.",
+      "Verify with a 15/16-20 UNEF plug gauge."
+    ],
+    "amazonSearchTerm": "15/16-20 UNEF tap"
+  },
+  {
+    "slug": "1-1-16-18-unef-tap-drill-size",
+    "threadSize": "1-1/16-18 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "1-1/64 in Drill Bit",
+    "tapDrillInches": "1.0156 in",
+    "tapDrillMm": "25.80 mm",
+    "clearanceDrillNormal": "1-3/32 in (1.0938 in)",
+    "clearanceDrillClose": "1-5/64 in (1.0781 in)",
+    "engagementTarget": "75% thread engagement (hydraulics / aerospace)",
+    "summary": "Extra-fine 1-1/16-18 UNEF thread used in aerospace fluid connectors, retaining rings, and precision spindles. Bore or drill to 1-1/64 in (1.0156 in).",
+    "guideNotes": [
+      "A 25.8 mm bore is exact; 1-1/64 in is standard fractional.",
+      "Do not confuse with 1-1/16-12 UN (-12 AN/SAE hydraulic).",
+      "Use flood coolant or heavy tapping fluid."
+    ],
+    "amazonSearchTerm": "1-1/16-18 UNEF tap"
+  },
+  {
+    "slug": "1-1-8-18-unef-tap-drill-size",
+    "threadSize": "1-1/8-18 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "1-5/64 in Drill Bit",
+    "tapDrillInches": "1.0781 in",
+    "tapDrillMm": "27.38 mm",
+    "clearanceDrillNormal": "1-5/32 in (1.1563 in)",
+    "clearanceDrillClose": "1-9/64 in (1.1406 in)",
+    "engagementTarget": "75% thread engagement (precision / optics / firearms)",
+    "summary": "Extra-fine 1-1/8-18 UNEF thread used in suppressor mounts, optical barrels, and aerospace locknuts. Bore or drill to 1-5/64 in (1.0781 in).",
+    "guideNotes": [
+      "Commonly used in modular firearm suppressor piston housings.",
+      "Single-point turning on a lathe guarantees perfect bore concentricity.",
+      "Chamfer the entry at 45 degrees before threading."
+    ],
+    "amazonSearchTerm": "1-1/8-18 UNEF tap"
+  },
+  {
+    "slug": "1-3-16-18-unef-tap-drill-size",
+    "threadSize": "1-3/16-18 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "1-9/64 in Drill Bit",
+    "tapDrillInches": "1.1406 in",
+    "tapDrillMm": "28.97 mm",
+    "clearanceDrillNormal": "1-7/32 in (1.2188 in)",
+    "clearanceDrillClose": "1-13/64 in (1.2031 in)",
+    "engagementTarget": "75% thread engagement (aerospace / couplings)",
+    "summary": "Extra-fine 1-3/16-18 UNEF thread used in mil-spec circular connectors, hydraulic collars, and thin-wall housings. Bore to 1-9/64 in (1.1406 in).",
+    "guideNotes": [
+      "A 29.0 mm bore is virtually identical to 1-9/64 in.",
+      "Keep cutting edges sharp to avoid tearing fine 18 TPI threads.",
+      "Use anti-seize on stainless steel mating parts."
+    ],
+    "amazonSearchTerm": "1-3/16-18 UNEF tap"
+  },
+  {
+    "slug": "1-1-4-18-unef-tap-drill-size",
+    "threadSize": "1-1/4-18 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "1-13/64 in Drill Bit",
+    "tapDrillInches": "1.2031 in",
+    "tapDrillMm": "30.56 mm",
+    "clearanceDrillNormal": "1-9/32 in (1.2813 in)",
+    "clearanceDrillClose": "1-17/64 in (1.2656 in)",
+    "engagementTarget": "75% thread engagement (precision / aerospace)",
+    "summary": "Extra-fine 1-1/4-18 UNEF thread used in aerospace bulkhead fittings, optical mounts, and precision locknuts. Bore to 1-13/64 in (1.2031 in).",
+    "guideNotes": [
+      "Bore to 1.203 in on a lathe or CNC mill before threading.",
+      "Distinct from 1-1/4-12 UNF and 1-1/4-7 UNC.",
+      "Check pitch diameter with a calibrated plug gauge."
+    ],
+    "amazonSearchTerm": "1-1/4-18 UNEF tap"
+  },
+  {
+    "slug": "1-3-8-18-unef-tap-drill-size",
+    "threadSize": "1-3/8-18 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "1-21/64 in Bore",
+    "tapDrillInches": "1.3281 in",
+    "tapDrillMm": "33.73 mm",
+    "clearanceDrillNormal": "1-13/32 in (1.4063 in)",
+    "clearanceDrillClose": "1-25/64 in (1.3906 in)",
+    "engagementTarget": "75% thread engagement (firearms / aerospace)",
+    "summary": "Very popular 1-3/8-18 UNEF (HUB / Bravo) extra-fine thread used in rifle suppressor mounts, aerospace couplings, and precision tubing. Bore to 1-21/64 in.",
+    "guideNotes": [
+      "Industry-standard 'HUB' (1.375-24 is also used; verify 18 vs 24 TPI carefully!).",
+      "Always bore and thread on a lathe or CNC mill for concentric alignment.",
+      "Use light cutting oil and deburr cleanly."
+    ],
+    "amazonSearchTerm": "1-3/8-18 UNEF tap"
+  },
+  {
+    "slug": "1-1-2-18-unef-tap-drill-size",
+    "threadSize": "1-1/2-18 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "1-29/64 in Bore",
+    "tapDrillInches": "1.4531 in",
+    "tapDrillMm": "36.91 mm",
+    "clearanceDrillNormal": "1-17/32 in (1.5313 in)",
+    "clearanceDrillClose": "1-33/64 in (1.5156 in)",
+    "engagementTarget": "75% thread engagement (aerospace / spindles)",
+    "summary": "Large 1-1/2-18 UNEF extra-fine thread used in aerospace actuators, spindle noses, and thin-wall retaining rings. Bore to 1-29/64 in (1.4531 in).",
+    "guideNotes": [
+      "A 37.0 mm bore is very close, though 1.453 in exact bore is preferred.",
+      "CNC thread-milling produces the cleanest finish in 18 TPI.",
+      "Verify with a 1-1/2-18 UNEF Go/No-Go gauge."
+    ],
+    "amazonSearchTerm": "1-1/2-18 UNEF tap"
+  },
+  {
+    "slug": "7-16-20-sae-an4-hydraulic-tap-drill-size",
+    "threadSize": "7/16-20 UNF (-4 AN / SAE ORB)",
+    "system": "SAE / AN Hydraulic Straight Thread",
+    "tapDrill": "25/64 in Drill Bit",
+    "tapDrillInches": "0.3906 in",
+    "tapDrillMm": "9.92 mm",
+    "clearanceDrillNormal": "29/64 in (0.4531 in)",
+    "clearanceDrillClose": "7/16 in (0.4375 in)",
+    "engagementTarget": "75% thread engagement (SAE J1926 O-ring boss)",
+    "summary": "Standard -4 AN / SAE-4 O-ring boss hydraulic port thread (7/16-20 UNF) used in brake lines, fuel rails, and hydraulic manifolds. Drill to 25/64 in.",
+    "guideNotes": [
+      "Requires an SAE J1926-1 O-ring counterbore (spotface + 12° seat) to seal.",
+      "Do not use PTFE tape; sealing is done entirely by the Viton/Buna-N O-ring.",
+      "Use a dedicated -4 SAE port form cutter for leak-free hydraulic blocks."
+    ],
+    "amazonSearchTerm": "7/16-20 SAE ORB port cutter and tap"
+  },
+  {
+    "slug": "9-16-18-sae-an6-hydraulic-tap-drill-size",
+    "threadSize": "9/16-18 UNF (-6 AN / SAE ORB)",
+    "system": "SAE / AN Hydraulic Straight Thread",
+    "tapDrill": "33/64 in Drill Bit",
+    "tapDrillInches": "0.5156 in",
+    "tapDrillMm": "13.10 mm",
+    "clearanceDrillNormal": "19/32 in (0.5938 in)",
+    "clearanceDrillClose": "37/64 in (0.5781 in)",
+    "engagementTarget": "75% thread engagement (SAE J1926 O-ring boss)",
+    "summary": "Extremely popular -6 AN / SAE-6 O-ring boss port thread (9/16-18 UNF) used in automotive fuel systems, power steering, and hydraulics. Drill to 33/64 in.",
+    "guideNotes": [
+      "Must be paired with a proper SAE-6 O-ring boss chamfer and spotface.",
+      "A 13.1 mm metric drill bit is an exact match for 33/64 in.",
+      "Clean all aluminum shavings thoroughly before installing fuel fittings."
+    ],
+    "amazonSearchTerm": "9/16-18 SAE-6 ORB port cutter and tap"
+  },
+  {
+    "slug": "3-4-16-sae-an8-hydraulic-tap-drill-size",
+    "threadSize": "3/4-16 UNF (-8 AN / SAE ORB)",
+    "system": "SAE / AN Hydraulic Straight Thread",
+    "tapDrill": "11/16 in Drill Bit",
+    "tapDrillInches": "0.6875 in",
+    "tapDrillMm": "17.46 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (SAE J1926 O-ring boss)",
+    "summary": "Workhorse -8 AN / SAE-8 O-ring boss hydraulic port thread (3/4-16 UNF) used in oil coolers, fuel pumps, and hydraulic valves. Drill to 11/16 in.",
+    "guideNotes": [
+      "Requires an SAE-8 port counterbore and 15-degree O-ring seat.",
+      "A 17.5 mm metric drill bit is virtually identical to 11/16 in.",
+      "Lubricate the O-ring with assembly oil before torquing the fitting."
+    ],
+    "amazonSearchTerm": "3/4-16 SAE-8 ORB port cutter and tap"
+  },
+  {
+    "slug": "7-8-14-sae-an10-hydraulic-tap-drill-size",
+    "threadSize": "7/8-14 UNF (-10 AN / SAE ORB)",
+    "system": "SAE / AN Hydraulic Straight Thread",
+    "tapDrill": "13/16 in Drill Bit",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "29/32 in (0.9063 in)",
+    "clearanceDrillClose": "57/64 in (0.8906 in)",
+    "engagementTarget": "75% thread engagement (SAE J1926 O-ring boss)",
+    "summary": "High-flow -10 AN / SAE-10 O-ring boss hydraulic port thread (7/8-14 UNF) used in dry-sump oil systems, turbo drains, and heavy hydraulics. Drill to 13/16 in.",
+    "guideNotes": [
+      "Use a -10 SAE J1926 port form tool before tapping for a proper O-ring seat.",
+      "Step-drill on a rigid mill before running the 13/16 in drill.",
+      "Never use pipe dope on SAE straight O-ring boss threads."
+    ],
+    "amazonSearchTerm": "7/8-14 SAE-10 ORB port cutter and tap"
+  },
+  {
+    "slug": "1-1-16-12-sae-an12-hydraulic-tap-drill-size",
+    "threadSize": "1-1/16-12 UN (-12 AN / SAE ORB)",
+    "system": "SAE / AN Hydraulic Straight Thread",
+    "tapDrill": "63/64 in Drill Bit",
+    "tapDrillInches": "0.9844 in",
+    "tapDrillMm": "25.00 mm",
+    "clearanceDrillNormal": "1-3/32 in (1.0938 in)",
+    "clearanceDrillClose": "1-5/64 in (1.0781 in)",
+    "engagementTarget": "75% thread engagement (SAE J1926 O-ring boss)",
+    "summary": "Heavy-duty -12 AN / SAE-12 O-ring boss hydraulic port thread (1-1/16-12 UN) used in industrial hydraulic manifolds and dry-sump tanks. Drill to 63/64 in (25.0 mm).",
+    "guideNotes": [
+      "A 25.0 mm metric drill bit is an exact match for 63/64 in.",
+      "Requires an SAE-12 O-ring boss counterbore and 15-degree sealing chamfer.",
+      "Bore and thread on a mill or lathe for best O-ring concentricity."
+    ],
+    "amazonSearchTerm": "1-1/16-12 UN tap and 63/64 drill bit"
+  }
+]
