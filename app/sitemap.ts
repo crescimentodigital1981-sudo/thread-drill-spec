@@ -3,7 +3,7 @@ import { getAllSpecs } from "@/lib/specs";
 
 export const dynamic = "force-static";
 
-const SITE_URL = "https://thread-drill-spec.pages.dev";
+const SITE_URL = "https://threaddrillguide.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const specs = getAllSpecs();
