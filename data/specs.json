@@ -2,7 +2,7 @@
   {
     "slug": "1-4-20-unc-tap-drill-size",
     "threadSize": "1/4-20 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "#7 Drill Bit",
     "tapDrillInches": "0.2010 in",
     "tapDrillMm": "5.11 mm",
@@ -20,7 +20,7 @@
   {
     "slug": "3-8-16-unc-tap-drill-size",
     "threadSize": "3/8-16 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "5/16 in Drill Bit",
     "tapDrillInches": "0.3125 in",
     "tapDrillMm": "7.94 mm",
@@ -71,7 +71,7 @@
   {
     "slug": "1-2-13-unc-tap-drill-size",
     "threadSize": "1/2-13 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "27/64 in Drill Bit",
     "tapDrillInches": "0.4219 in",
     "tapDrillMm": "10.72 mm",
@@ -89,7 +89,7 @@
   {
     "slug": "5-16-18-unc-tap-drill-size",
     "threadSize": "5/16-18 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "F Drill Bit",
     "tapDrillInches": "0.2570 in",
     "tapDrillMm": "6.53 mm",
@@ -107,7 +107,7 @@
   {
     "slug": "10-24-unc-tap-drill-size",
     "threadSize": "10-24 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "#25 Drill Bit",
     "tapDrillInches": "0.1495 in",
     "tapDrillMm": "3.80 mm",
@@ -125,7 +125,7 @@
   {
     "slug": "10-32-unf-tap-drill-size",
     "threadSize": "10-32 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "#21 Drill Bit",
     "tapDrillInches": "0.1590 in",
     "tapDrillMm": "4.04 mm",
@@ -143,7 +143,7 @@
   {
     "slug": "1-4-28-unf-tap-drill-size",
     "threadSize": "1/4-28 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "#3 Drill Bit",
     "tapDrillInches": "0.2130 in",
     "tapDrillMm": "5.41 mm",
@@ -161,7 +161,7 @@
   {
     "slug": "3-8-24-unf-tap-drill-size",
     "threadSize": "3/8-24 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "Q Drill Bit",
     "tapDrillInches": "0.3320 in",
     "tapDrillMm": "8.43 mm",
@@ -179,7 +179,7 @@
   {
     "slug": "1-2-20-unf-tap-drill-size",
     "threadSize": "1/2-20 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "29/64 in Drill Bit",
     "tapDrillInches": "0.4531 in",
     "tapDrillMm": "11.51 mm",
@@ -359,7 +359,7 @@
   {
     "slug": "6-32-unc-tap-drill-size",
     "threadSize": "6-32 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "#36 Drill Bit",
     "tapDrillInches": "0.1065 in",
     "tapDrillMm": "2.71 mm",
@@ -377,7 +377,7 @@
   {
     "slug": "8-32-unc-tap-drill-size",
     "threadSize": "8-32 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "#29 Drill Bit",
     "tapDrillInches": "0.1360 in",
     "tapDrillMm": "3.45 mm",
@@ -395,7 +395,7 @@
   {
     "slug": "7-16-14-unc-tap-drill-size",
     "threadSize": "7/16-14 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "U Drill Bit",
     "tapDrillInches": "0.3680 in",
     "tapDrillMm": "9.35 mm",
@@ -413,7 +413,7 @@
   {
     "slug": "9-16-12-unc-tap-drill-size",
     "threadSize": "9/16-12 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "31/64 in Drill Bit",
     "tapDrillInches": "0.4844 in",
     "tapDrillMm": "12.30 mm",
@@ -431,7 +431,7 @@
   {
     "slug": "5-8-11-unc-tap-drill-size",
     "threadSize": "5/8-11 UNC",
-    "system": "Inch Unified Coarse (UNC)",
+    "system": "Unified National Coarse (UNC)",
     "tapDrill": "17/32 in Drill Bit",
     "tapDrillInches": "0.5312 in",
     "tapDrillMm": "13.49 mm",
@@ -449,7 +449,7 @@
   {
     "slug": "5-16-24-unf-tap-drill-size",
     "threadSize": "5/16-24 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "I Drill Bit",
     "tapDrillInches": "0.2720 in",
     "tapDrillMm": "6.91 mm",
@@ -467,7 +467,7 @@
   {
     "slug": "7-16-20-unf-tap-drill-size",
     "threadSize": "7/16-20 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "25/64 in Drill Bit",
     "tapDrillInches": "0.3906 in",
     "tapDrillMm": "9.92 mm",
@@ -485,7 +485,7 @@
   {
     "slug": "9-16-18-unf-tap-drill-size",
     "threadSize": "9/16-18 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "33/64 in Drill Bit",
     "tapDrillInches": "0.5156 in",
     "tapDrillMm": "13.10 mm",
@@ -503,7 +503,7 @@
   {
     "slug": "5-8-18-unf-tap-drill-size",
     "threadSize": "5/8-18 UNF",
-    "system": "Inch Unified Fine (UNF)",
+    "system": "Unified National Fine (UNF)",
     "tapDrill": "37/64 in Drill Bit",
     "tapDrillInches": "0.5781 in",
     "tapDrillMm": "14.68 mm",
@@ -771,24 +771,6 @@
     "amazonSearchTerm": "M5 x 0.5 tap and 4.5mm drill bit"
   },
   {
-    "slug": "m6x0-75-metric-fine-tap-drill-size",
-    "threadSize": "M6 x 0.75",
-    "system": "ISO Metric Fine",
-    "tapDrill": "5.25 mm Drill Bit",
-    "tapDrillInches": "0.2067 in",
-    "tapDrillMm": "5.25 mm",
-    "clearanceDrillNormal": "6.6 mm (0.2598 in)",
-    "clearanceDrillClose": "6.4 mm (0.2520 in)",
-    "engagementTarget": "75% thread engagement (general fine metal)",
-    "summary": "Fine-pitch M6 fastener found in motorcycle controls, carburetor adjusters, and thin-wall tubing fittings. A 5.25 mm drill matches the 0.75 mm pitch cleanly.",
-    "guideNotes": [
-      "If a 5.25 mm bit is unavailable, a 5.3 mm bit works well in tough alloy or stainless steel.",
-      "Always verify against standard M6 x 1.0 before tapping replacement parts.",
-      "Back the tap off every half turn to break stringy chips cleanly."
-    ],
-    "amazonSearchTerm": "M6 x 0.75 tap and 5.25mm drill bit"
-  },
-  {
     "slug": "m6x0-5-metric-fine-tap-drill-size",
     "threadSize": "M6 x 0.5",
     "system": "ISO Metric Fine",
@@ -823,24 +805,6 @@
       "Use a taper tap first when cutting deep holes in cast aluminum housings."
     ],
     "amazonSearchTerm": "M7 x 0.75 tap and 6.25mm drill bit"
-  },
-  {
-    "slug": "m8x1-0-metric-fine-tap-drill-size",
-    "threadSize": "M8 x 1.0",
-    "system": "ISO Metric Fine",
-    "tapDrill": "7.0 mm Drill Bit",
-    "tapDrillInches": "0.2756 in",
-    "tapDrillMm": "7.00 mm",
-    "clearanceDrillNormal": "9.0 mm (0.3543 in)",
-    "clearanceDrillClose": "8.4 mm (0.3307 in)",
-    "engagementTarget": "75% thread engagement (automotive/general fine)",
-    "summary": "Very common fine-pitch M8 thread used in automotive suspension links, motorcycle brake hardware, and machine collars. Subtracting 1.0 mm from 8.0 mm gives the standard 7.0 mm tap drill.",
-    "guideNotes": [
-      "Check carefully against standard M8 x 1.25 before threading replacement automotive brackets.",
-      "Apply sulfur-based cutting oil on steel or dedicated aluminum lube on alloy castings.",
-      "Clear chips completely on blind engine-case holes to avoid cracking the bottom wall."
-    ],
-    "amazonSearchTerm": "M8 x 1.0 tap and 7mm drill bit"
   },
   {
     "slug": "m8x0-75-metric-fine-tap-drill-size",
@@ -897,24 +861,6 @@
     "amazonSearchTerm": "M9 x 0.75 tap and 8.25mm drill bit"
   },
   {
-    "slug": "m10x1-25-metric-fine-tap-drill-size",
-    "threadSize": "M10 x 1.25",
-    "system": "ISO Metric Fine",
-    "tapDrill": "8.8 mm Drill Bit",
-    "tapDrillInches": "0.3465 in",
-    "tapDrillMm": "8.80 mm",
-    "clearanceDrillNormal": "11.0 mm (0.4331 in)",
-    "clearanceDrillClose": "10.5 mm (0.4134 in)",
-    "engagementTarget": "75% thread engagement (automotive fine)",
-    "summary": "One of the most popular fine metric threads in Japanese cars, motorcycles, and small engines (JIS standard). An 8.8 mm drill is the standard shop tap drill (8.75 mm theoretical) for M10 x 1.25.",
-    "guideNotes": [
-      "Never confuse M10 x 1.25 with standard M10 x 1.5 coarse or M10 x 1.0 brake-line threads.",
-      "A 11/32 in bit (8.73 mm) is a very close inch alternative in mild steel or aluminum.",
-      "Use generous cutting oil on suspension and exhaust manifold studs."
-    ],
-    "amazonSearchTerm": "M10 x 1.25 tap and 8.8mm drill bit"
-  },
-  {
     "slug": "m10x1-0-metric-fine-tap-drill-size",
     "threadSize": "M10 x 1.0",
     "system": "ISO Metric Fine",
@@ -967,42 +913,6 @@
       "Never reuse damaged safety-critical threads without inspecting engagement depth."
     ],
     "amazonSearchTerm": "M11 x 1.0 tap and 10mm drill bit"
-  },
-  {
-    "slug": "m12x1-5-metric-fine-tap-drill-size",
-    "threadSize": "M12 x 1.5",
-    "system": "ISO Metric Fine",
-    "tapDrill": "10.5 mm Drill Bit",
-    "tapDrillInches": "0.4134 in",
-    "tapDrillMm": "10.50 mm",
-    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
-    "clearanceDrillClose": "13.0 mm (0.5118 in)",
-    "engagementTarget": "75% thread engagement (automotive/machinery fine)",
-    "summary": "Extremely common automotive and machinery fine thread used on European wheel lug bolts, oil drain plugs, and suspension arms. A 10.5 mm drill is the standard tap drill for M12 x 1.5.",
-    "guideNotes": [
-      "Confirm whether the vehicle uses M12 x 1.5 or M12 x 1.25 before servicing wheel hubs or studs.",
-      "Use a sturdy two-handle tap wrench and steady cutting oil in steel hubs.",
-      "Chamfer the hole edge to reduce burr formation on sealing drain-plug faces."
-    ],
-    "amazonSearchTerm": "M12 x 1.5 tap and 10.5mm drill bit"
-  },
-  {
-    "slug": "m12x1-25-metric-fine-tap-drill-size",
-    "threadSize": "M12 x 1.25",
-    "system": "ISO Metric Fine",
-    "tapDrill": "10.8 mm Drill Bit",
-    "tapDrillInches": "0.4252 in",
-    "tapDrillMm": "10.80 mm",
-    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
-    "clearanceDrillClose": "13.0 mm (0.5118 in)",
-    "engagementTarget": "75% thread engagement (automotive fine)",
-    "summary": "Standard Japanese automotive lug-stud, shift-knob, and motorcycle axle thread. A 10.8 mm drill is the standard ISO cutting tap drill (10.75 mm exact) for M12 x 1.25.",
-    "guideNotes": [
-      "Do not mix M12 x 1.25 with M12 x 1.5 or coarse M12 x 1.75 fasteners.",
-      "A 27/64 in bit (10.72 mm) is a very close inch substitute in softer metals.",
-      "Keep the tap aligned squarely when threading deep axle blocks or shift adapters."
-    ],
-    "amazonSearchTerm": "M12 x 1.25 tap and 10.8mm drill bit"
   },
   {
     "slug": "m12x1-0-metric-fine-tap-drill-size",
