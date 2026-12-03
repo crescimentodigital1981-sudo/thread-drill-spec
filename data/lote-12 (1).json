@@ -36,4 +36,507 @@
     "amazonSearchTerm": "1-11.5 NH fire hose coupling"
   },
   {
-    "slug": "1-1-2
+    "slug": "1-1-2-9-nh-fire-hose-tap-drill-size",
+    "threadSize": "1-1/2-9 NH (Fire Hose)",
+    "system": "National Hose Thread (NH / NST)",
+    "tapDrill": "1-55/64 in Bore",
+    "tapDrillInches": "1.8594 in",
+    "tapDrillMm": "47.23 mm",
+    "clearanceDrillNormal": "2.000 in (2.0000 in)",
+    "clearanceDrillClose": "1-63/64 in (1.9844 in)",
+    "engagementTarget": "Straight fire hose coupling (gasket seal)",
+    "summary": "Standard 1-1/2 inch NH/NST fire hose thread (9 TPI, 1.990 in OD) used on municipal fire attack lines, standpipes, and hydrants. Bore to 1-55/64 in.",
+    "guideNotes": [
+      "9 TPI straight thread—completely different from 1-1/2 NPT (11.5 TPI tapered).",
+      "Single-point turn on a lathe with Higbee blunt-start lead.",
+      "Seals with a 1-1/2 in fire hose rubber gasket."
+    ],
+    "amazonSearchTerm": "1-1/2 NH fire hose thread gauge"
+  },
+  {
+    "slug": "5-16-26-bscy-bicycle-tap-drill-size",
+    "threadSize": "5/16-26 BSCY (Bicycle)",
+    "system": "British Standard Cycle (BSCY / CEI)",
+    "tapDrill": "Letter I Drill Bit (0.2720 in)",
+    "tapDrillInches": "0.2720 in",
+    "tapDrillMm": "6.91 mm",
+    "clearanceDrillNormal": "21/64 in (0.3281 in)",
+    "clearanceDrillClose": "Letter O (0.3160 in)",
+    "engagementTarget": "75% thread engagement (front bicycle axles / vintage)",
+    "summary": "Classic 5/16-26 BSCY bicycle thread (60-degree profile, 26 TPI) used on vintage and kids' front bicycle wheel axles and British motorcycles. Drill to Letter I (6.9 mm).",
+    "guideNotes": [
+      "A 6.9 mm or 7.0 mm metric drill bit is an exact match.",
+      "Common on classic Raleigh, Triumph, and BSA motorcycles.",
+      "Verify 26 TPI carefully against 5/16-24 UNF."
+    ],
+    "amazonSearchTerm": "5/16-26 BSCY cycle tap"
+  },
+  {
+    "slug": "1-4-26-bscy-bicycle-tap-drill-size",
+    "threadSize": "1/4-26 BSCY (Bicycle)",
+    "system": "British Standard Cycle (BSCY / CEI)",
+    "tapDrill": "#3 Drill Bit",
+    "tapDrillInches": "0.2130 in",
+    "tapDrillMm": "5.41 mm",
+    "clearanceDrillNormal": "17/64 in (0.2656 in)",
+    "clearanceDrillClose": "Letter F (0.2570 in)",
+    "engagementTarget": "75% thread engagement (vintage British cycle / moto)",
+    "summary": "Fine 1/4-26 BSCY cycle thread (26 TPI, 60-degree angle) found on classic British motorcycles (Triumph, Norton, BSA) and vintage bicycles. Drill to #3 (5.4 mm).",
+    "guideNotes": [
+      "A 5.4 mm or 5.5 mm metric drill bit works well.",
+      "Do not confuse with 1/4-28 UNF or 1/4-26 BSF (55°).",
+      "Use cutting oil when chasing vintage steel frame threads."
+    ],
+    "amazonSearchTerm": "1/4-26 BSCY cycle tap"
+  },
+  {
+    "slug": "7-16-26-bscy-bicycle-tap-drill-size",
+    "threadSize": "7/16-26 BSCY (Bicycle)",
+    "system": "British Standard Cycle (BSCY / CEI)",
+    "tapDrill": "25/64 in Drill Bit",
+    "tapDrillInches": "0.3906 in",
+    "tapDrillMm": "9.92 mm",
+    "clearanceDrillNormal": "29/64 in (0.4531 in)",
+    "clearanceDrillClose": "7/16 in (0.4375 in)",
+    "engagementTarget": "75% thread engagement (vintage British motorcycles)",
+    "summary": "Specialty 7/16-26 BSCY cycle thread used on classic British motorcycle engine studs, shock mounts, and vintage hubs. A 25/64 in drill bit (9.92 mm) is standard.",
+    "guideNotes": [
+      "A 10.0 mm metric drill bit is very close (~70% thread).",
+      "Uses a 60-degree thread form unlike 55-degree Whitworth.",
+      "Apply tapping fluid generously in alloy steel."
+    ],
+    "amazonSearchTerm": "7/16-26 BSCY cycle tap"
+  },
+  {
+    "slug": "1-2-26-bscy-bicycle-tap-drill-size",
+    "threadSize": "1/2-26 BSCY (Bicycle)",
+    "system": "British Standard Cycle (BSCY / CEI)",
+    "tapDrill": "29/64 in Drill Bit",
+    "tapDrillInches": "0.4531 in",
+    "tapDrillMm": "11.51 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "75% thread engagement (classic British motorcycles)",
+    "summary": "Fine 1/2-26 BSCY cycle thread used on vintage British motorcycle rear axles, swingarms, and fork tops. A 29/64 in drill bit (11.5 mm) is standard.",
+    "guideNotes": [
+      "An 11.5 mm metric drill bit is an exact match for 29/64 in.",
+      "Distinct from 1/2-20 UNF and 1/2-28 UNEF.",
+      "Use a tap guide to keep threads square."
+    ],
+    "amazonSearchTerm": "1/2-26 BSCY cycle tap"
+  },
+  {
+    "slug": "1-24-bscy-bicycle-headset-tap-drill-size",
+    "threadSize": "1-24 BSCY (Bicycle Headset)",
+    "system": "British Standard Cycle (ISO 6698)",
+    "tapDrill": "61/64 in Bore",
+    "tapDrillInches": "0.9531 in",
+    "tapDrillMm": "24.21 mm",
+    "clearanceDrillNormal": "1-1/32 in (1.0313 in)",
+    "clearanceDrillClose": "1-1/64 in (1.0156 in)",
+    "engagementTarget": "75% thread engagement (1-inch threaded steerer)",
+    "summary": "Classic 1-24 TPI bicycle headset thread used on threaded 1-inch bicycle fork steerers and locknuts. Bore to 61/64 in (24.21 mm).",
+    "guideNotes": [
+      "Standard ISO 1-inch threaded headset size (25.4 mm x 24 TPI).",
+      "Use a dedicated bicycle headset locknut tap or lathe single-point threading.",
+      "Use plenty of cutting oil on chromoly steel."
+    ],
+    "amazonSearchTerm": "1-24 bicycle headset tap"
+  },
+  {
+    "slug": "1-370-24-bsa-bottom-bracket-tap-drill-size",
+    "threadSize": "1.370-24 BSA (Bottom Bracket)",
+    "system": "British Standard Cycle (ISO 6696)",
+    "tapDrill": "1.325 in Bore",
+    "tapDrillInches": "1.3250 in",
+    "tapDrillMm": "33.66 mm",
+    "clearanceDrillNormal": "1.390 in (1.3900 in)",
+    "clearanceDrillClose": "1.380 in (1.3800 in)",
+    "engagementTarget": "75% thread engagement (bicycle bottom bracket)",
+    "summary": "Universal 1.370 in x 24 TPI BSA/English bicycle bottom bracket shell thread (right-hand on left side, left-hand on drive side). Bore to 33.66 mm.",
+    "guideNotes": [
+      "Drive-side (right) cup is LEFT-HAND threaded; non-drive (left) cup is RIGHT-HAND threaded.",
+      "Always use a guided bicycle bottom bracket tap set to keep both sides coaxial.",
+      "Use heavy cutting oil in steel or aluminum frames."
+    ],
+    "amazonSearchTerm": "BSA 1.370x24 bottom bracket tap"
+  },
+  {
+    "slug": "1-32-c-mount-lens-tap-drill-size",
+    "threadSize": "1-32 UN (C-Mount Lens)",
+    "system": "Unified Special / Optical (ANSI B1.1)",
+    "tapDrill": "31/32 in Bore",
+    "tapDrillInches": "0.9688 in",
+    "tapDrillMm": "24.61 mm",
+    "clearanceDrillNormal": "1-1/32 in (1.0313 in)",
+    "clearanceDrillClose": "1-1/64 in (1.0156 in)",
+    "engagementTarget": "75% thread engagement (machine vision / CCTV)",
+    "summary": "Universal 1-32 UN (1 inch, 32 TPI) C-Mount and CS-Mount thread used on industrial machine-vision cameras, microscopes, and cinema lenses. Bore to 31/32 in.",
+    "guideNotes": [
+      "Flange focal distance is 17.526 mm for C-Mount and 12.526 mm for CS-Mount.",
+      "Always bore and thread on a precision lathe for optical concentricity.",
+      "Anodize aluminum mounts black to reduce internal reflections."
+    ],
+    "amazonSearchTerm": "1-32 UN C-mount tap"
+  },
+  {
+    "slug": "0-800-36-rms-microscope-tap-drill-size",
+    "threadSize": "0.800-36 RMS (Microscope)",
+    "system": "Royal Microscopical Society (RMS)",
+    "tapDrill": "0.768 in Bore",
+    "tapDrillInches": "0.7680 in",
+    "tapDrillMm": "19.51 mm",
+    "clearanceDrillNormal": "0.820 in (0.8200 in)",
+    "clearanceDrillClose": "0.810 in (0.8100 in)",
+    "engagementTarget": "55-degree Whitworth optical thread",
+    "summary": "Historic 0.800 in x 36 TPI RMS (Royal Microscopical Society) thread standard on classic biological microscope objectives. Bore to 0.768 in (19.5 mm).",
+    "guideNotes": [
+      "Uses a 55-degree Whitworth profile—not a 60-degree UN form.",
+      "A 19.5 mm bore is an exact match.",
+      "Single-point turning on a lathe is ideal for optical adapters."
+    ],
+    "amazonSearchTerm": "0.800-36 RMS microscope tap"
+  },
+  {
+    "slug": "m42x0-75-t-mount-camera-tap-drill-size",
+    "threadSize": "M42 x 0.75 (T-Mount / T2)",
+    "system": "ISO Metric Optical",
+    "tapDrill": "41.25 mm Bore",
+    "tapDrillInches": "1.6240 in",
+    "tapDrillMm": "41.25 mm",
+    "clearanceDrillNormal": "42.5 mm (1.6732 in)",
+    "clearanceDrillClose": "42.2 mm (1.6614 in)",
+    "engagementTarget": "75% thread engagement (astrophotography / lenses)",
+    "summary": "Universal M42 x 0.75 T-Mount (T2) thread used on telescopes, astrophotography cameras, and lens adapters. Bore to 41.25 mm.",
+    "guideNotes": [
+      "Do not confuse with M42 x 1.0 (vintage Pentax/Praktica screw-mount lenses).",
+      "Machine on a lathe or CNC mill for dead-flat flange alignment.",
+      "Use light oil in 6061 aluminum."
+    ],
+    "amazonSearchTerm": "M42 x 0.75 T-mount adapter"
+  },
+  {
+    "slug": "m42x1-0-camera-lens-tap-drill-size",
+    "threadSize": "M42 x 1.0 (Pentax Screw Mount)",
+    "system": "ISO Metric Optical",
+    "tapDrill": "41.0 mm Bore",
+    "tapDrillInches": "1.6142 in",
+    "tapDrillMm": "41.00 mm",
+    "clearanceDrillNormal": "42.5 mm (1.6732 in)",
+    "clearanceDrillClose": "42.2 mm (1.6614 in)",
+    "engagementTarget": "75% thread engagement (vintage camera lenses)",
+    "summary": "Classic M42 x 1.0 universal screw-mount thread used on vintage Pentax, Zeiss, and Praktica camera lenses and helicoids. Bore to 41.0 mm.",
+    "guideNotes": [
+      "Distinct from M42 x 0.75 T-Mount—never force an M42 x 0.75 adapter into M42 x 1.0.",
+      "Single-point turn on a lathe for smooth focus-helicoid fit.",
+      "Deburr thoroughly."
+    ],
+    "amazonSearchTerm": "M42 x 1.0 lens mount"
+  },
+  {
+    "slug": "m48x0-75-astronomy-filter-tap-drill-size",
+    "threadSize": "M48 x 0.75 (2-inch Astro Filter)",
+    "system": "ISO Metric Optical",
+    "tapDrill": "47.25 mm Bore",
+    "tapDrillInches": "1.8602 in",
+    "tapDrillMm": "47.25 mm",
+    "clearanceDrillNormal": "48.5 mm (1.9094 in)",
+    "clearanceDrillClose": "48.2 mm (1.8976 in)",
+    "engagementTarget": "75% thread engagement (telescopes / filters)",
+    "summary": "Standard M48 x 0.75 optical thread used on 2-inch astronomy eyepiece filters, field flatteners, and full-frame camera adapters. Bore to 47.25 mm.",
+    "guideNotes": [
+      "Standard thread for 2-inch telescope filters and wide-field astrophotography.",
+      "Single-point turn on a lathe with sharp carbide or HSS tooling.",
+      "Keep aluminum chips clear to avoid galling fine 0.75 mm threads."
+    ],
+    "amazonSearchTerm": "M48 x 0.75 telescope adapter"
+  },
+  {
+    "slug": "m52x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M52 x 0.75 (Camera Filter)",
+    "system": "ISO Metric Optical",
+    "tapDrill": "51.25 mm Bore",
+    "tapDrillInches": "2.0177 in",
+    "tapDrillMm": "51.25 mm",
+    "clearanceDrillNormal": "52.5 mm (2.0669 in)",
+    "clearanceDrillClose": "52.2 mm (2.0551 in)",
+    "engagementTarget": "75% thread engagement (camera lens filters)",
+    "summary": "Popular M52 x 0.75 camera lens filter thread used on 52 mm UV/polarizing filters, step-up rings, and optical hoods. Bore to 51.25 mm.",
+    "guideNotes": [
+      "Always single-point turn on a lathe for thin-walled filter rings.",
+      "Use light spring passes to achieve a silky-smooth thread fit.",
+      "Verify with an actual 52 mm camera filter."
+    ],
+    "amazonSearchTerm": "52mm M52x0.75 filter ring"
+  },
+  {
+    "slug": "m58x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M58 x 0.75 (Camera Filter)",
+    "system": "ISO Metric Optical",
+    "tapDrill": "57.25 mm Bore",
+    "tapDrillInches": "2.2539 in",
+    "tapDrillMm": "57.25 mm",
+    "clearanceDrillNormal": "58.5 mm (2.3031 in)",
+    "clearanceDrillClose": "58.2 mm (2.2913 in)",
+    "engagementTarget": "75% thread engagement (camera lens filters)",
+    "summary": "Common M58 x 0.75 camera lens filter thread used on 58 mm DSLR/mirrorless lenses, matte boxes, and optical adapters. Bore to 57.25 mm.",
+    "guideNotes": [
+      "Bore to 57.25 mm on a lathe before single-point threading.",
+      "Avoid excessive chuck jaw pressure so thin rings do not go out-of-round.",
+      "Deburr the lead thread cleanly."
+    ],
+    "amazonSearchTerm": "58mm M58x0.75 filter ring"
+  },
+  {
+    "slug": "1-2-36-uns-tap-drill-size",
+    "threadSize": "1/2-36 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "15/32 in Drill Bit",
+    "tapDrillInches": "0.4688 in",
+    "tapDrillMm": "11.91 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "75% thread engagement (firearms / 9mm AR-15)",
+    "summary": "Popular 1/2-36 UNS extra-fine thread used on 9mm AR-15 / PCC rifle muzzles and specialty flash hiders. A 15/32 in drill bit (11.91 mm) is standard.",
+    "guideNotes": [
+      "Specifically used on 9mm carbines so 5.56 (.223) 1/2-28 muzzle devices cannot be accidentally installed.",
+      "A 12.0 mm metric drill bit is very close (~70% thread).",
+      "Always thread concentric to the bore on a lathe."
+    ],
+    "amazonSearchTerm": "1/2-36 UNS tap"
+  },
+  {
+    "slug": "5-8-32-uns-tap-drill-size",
+    "threadSize": "5/8-32 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "19/32 in Drill Bit",
+    "tapDrillInches": "0.5938 in",
+    "tapDrillMm": "15.08 mm",
+    "clearanceDrillNormal": "21/32 in (0.6563 in)",
+    "clearanceDrillClose": "41/64 in (0.6406 in)",
+    "engagementTarget": "75% thread engagement (firearms / thin-wall)",
+    "summary": "Extra-fine 5/8-32 UNS thread used on large-bore rifle muzzles, optical housings, and thin-wall tubes. A 19/32 in drill bit (15.08 mm) is standard.",
+    "guideNotes": [
+      "A 15.1 mm metric drill bit is virtually identical to 19/32 in.",
+      "Do not confuse with 5/8-24 UNEF (.308 muzzle thread).",
+      "Use cutting oil and keep the tap perfectly square."
+    ],
+    "amazonSearchTerm": "5/8-32 UNS tap"
+  },
+  {
+    "slug": "3-4-24-uns-tap-drill-size",
+    "threadSize": "3/4-24 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "45/64 in Drill Bit",
+    "tapDrillInches": "0.7031 in",
+    "tapDrillMm": "17.86 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (heavy firearms / aerospace)",
+    "summary": "Specialty 3/4-24 UNS fine thread used on .338 Lapua / .416 / heavy magnum muzzle brakes and aerospace couplings. Drill or bore to 45/64 in (17.86 mm).",
+    "guideNotes": [
+      "A 17.9 mm or 18.0 mm bore is very close.",
+      "Single-point threading on a lathe guarantees muzzle brake concentricity.",
+      "Use heavy sulfurized oil in 4140/4150 barrel steel."
+    ],
+    "amazonSearchTerm": "3/4-24 UNS tap"
+  },
+  {
+    "slug": "3-4-28-uns-tap-drill-size",
+    "threadSize": "3/4-28 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "23/32 in Drill Bit",
+    "tapDrillInches": "0.7188 in",
+    "tapDrillMm": "18.26 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "75% thread engagement (aerospace / precision)",
+    "summary": "Extra-fine 3/4-28 UNS thread used in aerospace fittings, precision locknuts, and specialty muzzle devices. Drill or bore to 23/32 in (18.26 mm).",
+    "guideNotes": [
+      "An 18.25 mm metric bore is virtually identical to 23/32 in.",
+      "Verify 28 TPI pitch carefully against 3/4-24 and 3/4-20.",
+      "Deburr the lead thread cleanly."
+    ],
+    "amazonSearchTerm": "3/4-28 UNS tap"
+  },
+  {
+    "slug": "1-3-8-24-uns-hub-tap-drill-size",
+    "threadSize": "1-3/8-24 UNS (HUB / Bravo)",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "1-21/64 in Bore",
+    "tapDrillInches": "1.3281 in",
+    "tapDrillMm": "33.73 mm",
+    "clearanceDrillNormal": "1-13/32 in (1.4063 in)",
+    "clearanceDrillClose": "1-25/64 in (1.3906 in)",
+    "engagementTarget": "75% thread engagement (suppressor HUB mount)",
+    "summary": "Industry-standard 1-3/8-24 UNS (1.375-24 HUB / Bravo) thread used on modern modular rifle suppressors and quick-detach mounts. Bore to 1.330 in (1-21/64 in).",
+    "guideNotes": [
+      "The most widely adopted universal suppressor mount thread standard in the US.",
+      "Always bore and single-point thread on a lathe or CNC mill for concentricity.",
+      "Use anti-seize on titanium or stainless steel mating threads."
+    ],
+    "amazonSearchTerm": "1-3/8-24 UNS tap"
+  },
+  {
+    "slug": "5-16-36-uns-tap-drill-size",
+    "threadSize": "5/16-36 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "Letter L Drill Bit (0.2900 in)",
+    "tapDrillInches": "0.2900 in",
+    "tapDrillMm": "7.37 mm",
+    "clearanceDrillNormal": "21/64 in (0.3281 in)",
+    "clearanceDrillClose": "Letter O (0.3160 in)",
+    "engagementTarget": "75% thread engagement (precision / instrumentation)",
+    "summary": "Extra-fine 5/16-36 UNS thread used in precision adjusters, carburetors, and optical mounts. A Letter L drill bit (0.2900 in) is standard.",
+    "guideNotes": [
+      "A 7.4 mm metric drill bit is an almost exact match.",
+      "Shallow 36 TPI pitch requires a clean chamfer before tapping.",
+      "Use light tapping oil."
+    ],
+    "amazonSearchTerm": "5/16-36 UNS tap"
+  },
+  {
+    "slug": "3-8-36-uns-tap-drill-size",
+    "threadSize": "3/8-36 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "Letter S Drill Bit (0.3480 in)",
+    "tapDrillInches": "0.3480 in",
+    "tapDrillMm": "8.84 mm",
+    "clearanceDrillNormal": "25/64 in (0.3906 in)",
+    "clearanceDrillClose": "Letter V (0.3770 in)",
+    "engagementTarget": "75% thread engagement (optics / precision)",
+    "summary": "Extra-fine 3/8-36 UNS thread used in optical micrometers, specialty valves, and thin-wall housings. A Letter S drill bit (0.3480 in) is standard.",
+    "guideNotes": [
+      "An 8.8 mm or 8.9 mm metric drill bit works well.",
+      "Verify 36 TPI against 3/8-32 UNEF.",
+      "Back out every half turn to clear fine chips."
+    ],
+    "amazonSearchTerm": "3/8-36 UNS tap"
+  },
+  {
+    "slug": "10-40-uns-tap-drill-size",
+    "threadSize": "#10-40 UNS",
+    "system": "Unified National Special (UNS)",
+    "tapDrill": "#20 Drill Bit",
+    "tapDrillInches": "0.1610 in",
+    "tapDrillMm": "4.09 mm",
+    "clearanceDrillNormal": "#9 (0.1960 in)",
+    "clearanceDrillClose": "#10 (0.1935 in)",
+    "engagementTarget": "75% thread engagement (optics / firearms / precision)",
+    "summary": "Extra-fine #10-40 UNS machine screw used in firearm scope bases, micrometer spindles, and precision instruments. A #20 drill bit (0.1610 in) is standard.",
+    "guideNotes": [
+      "A 4.1 mm metric drill bit is virtually identical to #20.",
+      "Use a tap guide to avoid breaking the fine 40 TPI tap.",
+      "Apply light cutting oil."
+    ],
+    "amazonSearchTerm": "10-40 UNS tap and #20 drill bit"
+  },
+  {
+    "slug": "12-32-unef-tap-drill-size",
+    "threadSize": "#12-32 UNEF",
+    "system": "Unified National Extra Fine (UNEF)",
+    "tapDrill": "#13 Drill Bit",
+    "tapDrillInches": "0.1850 in",
+    "tapDrillMm": "4.70 mm",
+    "clearanceDrillNormal": "#1 (0.2280 in)",
+    "clearanceDrillClose": "#2 (0.2210 in)",
+    "engagementTarget": "75% thread engagement (aerospace / electronics)",
+    "summary": "Extra-fine #12-32 UNEF screw used in aerospace avionics, thin-wall housings, and precision instruments. A #13 drill bit (0.1850 in / 4.7 mm) is standard.",
+    "guideNotes": [
+      "A 4.7 mm metric drill bit is an exact match for #13.",
+      "Do not confuse with #12-24 UNC or #12-28 UNF.",
+      "Use a spiral point tap for through-holes."
+    ],
+    "amazonSearchTerm": "12-32 UNEF tap and #13 drill bit"
+  },
+  {
+    "slug": "1ba-british-association-tap-drill-size",
+    "threadSize": "1BA (5.3 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "4.5 mm Drill Bit",
+    "tapDrillInches": "0.1772 in",
+    "tapDrillMm": "4.50 mm",
+    "clearanceDrillNormal": "5.5 mm (0.2165 in)",
+    "clearanceDrillClose": "5.4 mm (0.2126 in)",
+    "engagementTarget": "75% thread engagement (vintage British instruments)",
+    "summary": "Classic 1BA thread (5.3 mm OD, 0.90 mm pitch, 47.5° angle) used in vintage British electrical equipment and heritage instruments. A 4.5 mm drill bit is standard.",
+    "guideNotes": [
+      "A #16 drill bit (0.1770 in) is an exact imperial match for 4.5 mm.",
+      "47.5-degree BA thread form is not interchangeable with metric.",
+      "Tap brass dry or with light kerosene."
+    ],
+    "amazonSearchTerm": "1BA tap and 4.5mm drill bit"
+  },
+  {
+    "slug": "3ba-british-association-tap-drill-size",
+    "threadSize": "3BA (4.1 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "3.4 mm Drill Bit",
+    "tapDrillInches": "0.1339 in",
+    "tapDrillMm": "3.40 mm",
+    "clearanceDrillNormal": "4.3 mm (0.1693 in)",
+    "clearanceDrillClose": "4.2 mm (0.1654 in)",
+    "engagementTarget": "75% thread engagement (British electrical / models)",
+    "summary": "Classic 3BA thread (4.1 mm OD, 0.73 mm pitch) used in vintage British radios, switchboards, and live-steam model engineering. A 3.4 mm drill bit is standard.",
+    "guideNotes": [
+      "A #29 drill bit (0.1360 in) is a close imperial substitute.",
+      "Use a small T-handle wrench and clear chips frequently.",
+      "Verify 47.5-degree BA profile."
+    ],
+    "amazonSearchTerm": "3BA tap and 3.4mm drill bit"
+  },
+  {
+    "slug": "5ba-british-association-tap-drill-size",
+    "threadSize": "5BA (3.2 mm)",
+    "system": "British Association (BA)",
+    "tapDrill": "2.65 mm Drill Bit",
+    "tapDrillInches": "0.1043 in",
+    "tapDrillMm": "2.65 mm",
+    "clearanceDrillNormal": "3.4 mm (0.1339 in)",
+    "clearanceDrillClose": "3.3 mm (0.1299 in)",
+    "engagementTarget": "75% thread engagement (model engineering / instruments)",
+    "summary": "Popular 5BA thread (3.2 mm OD, 0.59 mm pitch) used in scale model locomotives, vintage British meters, and precision instruments. A 2.65 mm drill bit is standard.",
+    "guideNotes": [
+      "A #37 drill bit (0.1040 in) is virtually identical to 2.65 mm.",
+      "Back out every quarter turn to prevent snapping the small tap.",
+      "Use light cutting oil in mild steel."
+    ],
+    "amazonSearchTerm": "5BA tap"
+  },
+  {
+    "slug": "1-2-10-acme-tap-drill-size",
+    "threadSize": "1/2-10 ACME",
+    "system": "ACME General Purpose (29-Degree Trapezoidal)",
+    "tapDrill": "13/32 in Drill Bit",
+    "tapDrillInches": "0.4063 in",
+    "tapDrillMm": "10.32 mm",
+    "clearanceDrillNormal": "17/32 in (0.5313 in)",
+    "clearanceDrillClose": "33/64 in (0.5156 in)",
+    "engagementTarget": "29-degree trapezoidal lead screw",
+    "summary": "Extremely popular 1/2-10 ACME trapezoidal lead screw thread used in CNC routers, 3D printers, vises, and linear actuators. Drill to 13/32 in (10.32 mm).",
+    "guideNotes": [
+      "ACME threads have a 29-degree trapezoidal profile—never use a 60-degree V-tap.",
+      "A 10.3 mm or 10.5 mm metric drill bit works well in Delrin/acetal or bronze nuts.",
+      "Use a tandem (rougher + finisher) ACME tap in steel or bronze."
+    ],
+    "amazonSearchTerm": "1/2-10 ACME tap"
+  },
+  {
+    "slug": "3-4-6-acme-tap-drill-size",
+    "threadSize": "3/4-6 ACME",
+    "system": "ACME General Purpose (29-Degree Trapezoidal)",
+    "tapDrill": "19/32 in Drill Bit",
+    "tapDrillInches": "0.5938 in",
+    "tapDrillMm": "15.08 mm",
+    "clearanceDrillNormal": "25/32 in (0.7813 in)",
+    "clearanceDrillClose": "49/64 in (0.7656 in)",
+    "engagementTarget": "29-degree trapezoidal lead screw",
+    "summary": "Heavy-duty 3/4-6 ACME lead screw thread used in milling machine tables, woodworking vises, and heavy linear jacks. Drill or bore to 19/32 in (15.08 mm).",
+    "guideNotes": [
+      "Bore to 0.594 in on a lathe before using a tandem ACME tap or single-point ACME tool.",
+      "Bronze (SAE 660) or acetal nuts run smoothest on steel ACME lead screws.",
+      "Use heavy cutting oil and take light passes."
+    ],
+    "amazonSearchTerm": "3/4-6 ACME tap"
+  }
+]
