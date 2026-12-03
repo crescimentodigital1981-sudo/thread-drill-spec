@@ -25,6 +25,18 @@ export default function RootLayout({
                 Tap Drill Finder
               </Link>
               <Link
+                href="/about"
+                className="hover:text-blue-700 hover:underline"
+              >
+                About
+              </Link>
+              <Link
+                href="/contact"
+                className="hover:text-blue-700 hover:underline"
+              >
+                Contact
+              </Link>
+              <Link
                 href="/privacy-policy"
                 className="hover:text-blue-700 hover:underline"
               >
