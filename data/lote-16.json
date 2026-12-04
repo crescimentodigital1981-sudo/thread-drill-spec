@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "7ba-british-association-tap-drill-size",
+    "threadSize": "7BA (2.5 mm x 0.48 mm)",
+    "system": "British Association (BA - BS 93)",
+    "tapDrill": "2.05 mm Drill Bit (#46)",
+    "tapDrillInches": "0.0807 in",
+    "tapDrillMm": "2.05 mm",
+    "clearanceDrillNormal": "2.70 mm (0.1063 in)",
+    "clearanceDrillClose": "2.60 mm (0.1024 in)",
+    "engagementTarget": "75% thread engagement (47.5-degree BA instrument thread)",
+    "summary": "Fine British Association 7BA miniature screw (2.5 mm OD, 0.48 mm pitch) found in vintage British scientific instruments, model locomotives, and classic radios. Drill with a 2.05 mm bit (#46 at 0.0810 in).",
+    "guideNotes": [
+      "A US #46 drill bit (0.0810 in / 2.06 mm) is virtually identical to 2.05 mm for brass and mild steel.",
+      "BA threads use a 47.5-degree flank angle and rounded crests, so never substitute M2.5 x 0.45 taps.",
+      "Turn miniature BA taps with a light finger pin vise and thin sewing-machine oil."
+    ],
+    "amazonSearchTerm": "7BA tap and 2.05mm drill bit"
+  },
+  {
+    "slug": "9ba-british-association-tap-drill-size",
+    "threadSize": "9BA (1.9 mm x 0.39 mm)",
+    "system": "British Association (BA - BS 93)",
+    "tapDrill": "1.55 mm Drill Bit (#53)",
+    "tapDrillInches": "0.0610 in",
+    "tapDrillMm": "1.55 mm",
+    "clearanceDrillNormal": "2.10 mm (0.0827 in)",
+    "clearanceDrillClose": "2.00 mm (0.0787 in)",
+    "engagementTarget": "75% thread engagement (47.5-degree BA micro-instrument)",
+    "summary": "Miniature 9BA British Association screw (1.9 mm OD, 0.39 mm pitch) used in horology, antique electrical meters, and live-steam model engineering. Use a 1.55 mm drill bit (closest US bit: #53 at 0.0595 in).",
+    "guideNotes": [
+      "In free-machining brass, a #53 drill (1.51 mm) cuts crisp 9BA threads; use 1.60 mm (#52) in stainless steel.",
+      "Always start 9BA taps using a vertical guide bushing to prevent snapping the tiny shank.",
+      "Clear fine brass dust every half turn with a gentle reverse motion."
+    ],
+    "amazonSearchTerm": "9BA tap and 1.55mm drill bit"
+  },
+  {
+    "slug": "11ba-british-association-tap-drill-size",
+    "threadSize": "11BA (1.5 mm x 0.31 mm)",
+    "system": "British Association (BA - BS 93)",
+    "tapDrill": "1.20 mm Drill Bit (#56)",
+    "tapDrillInches": "0.0472 in",
+    "tapDrillMm": "1.20 mm",
+    "clearanceDrillNormal": "1.70 mm (0.0669 in)",
+    "clearanceDrillClose": "1.60 mm (0.0630 in)",
+    "engagementTarget": "75% thread engagement (47.5-degree BA micro-precision)",
+    "summary": "Ultra-fine 11BA screw (1.5 mm OD, 0.31 mm pitch) encountered in British optical micrometers, vintage watchmaking, and miniature model valve gear. Use a 1.20 mm drill bit (#56 at 0.0465 in).",
+    "guideNotes": [
+      "Do not confuse 11BA (1.5 mm x 0.31 mm) with ISO M1.4 x 0.3 or M1.6 x 0.35 screws.",
+      "Drill at high spindle RPM with a sharp carbide micro-drill to keep the hole round and burr-free.",
+      "Use magnification to verify the tap enters squarely before applying torque."
+    ],
+    "amazonSearchTerm": "11BA tap and 1.2mm drill bit"
+  },
+  {
+    "slug": "12ba-british-association-tap-drill-size",
+    "threadSize": "12BA (1.3 mm x 0.28 mm)",
+    "system": "British Association (BA - BS 93)",
+    "tapDrill": "1.05 mm Drill Bit (#59)",
+    "tapDrillInches": "0.0413 in",
+    "tapDrillMm": "1.05 mm",
+    "clearanceDrillNormal": "1.50 mm (0.0591 in)",
+    "clearanceDrillClose": "1.40 mm (0.0551 in)",
+    "engagementTarget": "75% thread engagement (47.5-degree BA micro-precision)",
+    "summary": "Tiny 12BA British Association fastener (1.3 mm OD, 0.28 mm pitch) used in precision British galvanometers, watch bridges, and scale-model locomotives. Pre-drill with a 1.05 mm bit (#59 at 0.0410 in).",
+    "guideNotes": [
+      "A US #59 wire drill (1.04 mm) matches 1.05 mm cleanly in brass and nickel silver.",
+      "Keep blind hole depths shallow (under 2 mm) to minimize tap breakage risk.",
+      "Lubricate with a single drop of light clock oil and advance a quarter turn at a time."
+    ],
+    "amazonSearchTerm": "12BA tap and 1.05mm drill bit"
+  },
+  {
+    "slug": "14ba-british-association-tap-drill-size",
+    "threadSize": "14BA (1.0 mm x 0.23 mm)",
+    "system": "British Association (BA - BS 93)",
+    "tapDrill": "0.80 mm Drill Bit (#67)",
+    "tapDrillInches": "0.0315 in",
+    "tapDrillMm": "0.80 mm",
+    "clearanceDrillNormal": "1.20 mm (0.0472 in)",
+    "clearanceDrillClose": "1.10 mm (0.0433 in)",
+    "engagementTarget": "75% thread engagement (47.5-degree BA horological)",
+    "summary": "Horological 14BA miniature screw (1.0 mm OD, 0.23 mm pitch) used in antique British pocket watches, chronometers, and micro-optical assemblies. Drill with a 0.80 mm bit (#67 at 0.0320 in).",
+    "guideNotes": [
+      "A #67 wire drill (0.813 mm) is a direct shop match to 0.80 mm.",
+      "Hold the workpiece in a rigid micro-vise and rotate the tap purely by fingertips.",
+      "Verify pitch against ISO M1 x 0.25 before ordering replacement taps."
+    ],
+    "amazonSearchTerm": "14BA tap and 0.8mm drill bit"
+  },
+  {
+    "slug": "16ba-british-association-tap-drill-size",
+    "threadSize": "16BA (0.79 mm x 0.19 mm)",
+    "system": "British Association (BA - BS 93)",
+    "tapDrill": "0.60 mm Drill Bit (#73)",
+    "tapDrillInches": "0.0236 in",
+    "tapDrillMm": "0.60 mm",
+    "clearanceDrillNormal": "0.95 mm (0.0374 in)",
+    "clearanceDrillClose": "0.90 mm (0.0354 in)",
+    "engagementTarget": "75% thread engagement (47.5-degree BA micro-watchmaking)",
+    "summary": "Microscopic 16BA British Association screw (0.79 mm OD, 0.19 mm pitch) used in fine watch escapements and miniature optical instruments. Use a 0.60 mm drill bit (#73 at 0.0240 in).",
+    "guideNotes": [
+      "Zero spindle runout is mandatory when drilling 0.60 mm holes.",
+      "Use a jeweler's bench block and loupe to guide the 16BA tap dead vertical.",
+      "Step up to 0.65 mm (#72) if tapping tough beryllium-copper or stainless watch plates."
+    ],
+    "amazonSearchTerm": "16BA tap and 0.6mm drill bit"
+  },
+  {
+    "slug": "1-8-40-bsw-whitworth-tap-drill-size",
+    "threadSize": "1/8-40 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "#38 Drill Bit (0.1015 in)",
+    "tapDrillInches": "0.1015 in",
+    "tapDrillMm": "2.58 mm",
+    "clearanceDrillNormal": "0.1405 in (3.57 mm)",
+    "clearanceDrillClose": "0.1360 in (3.45 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth miniature)",
+    "summary": "Smallest standard Whitworth coarse thread (1/8-40 BSW, 55-degree flank angle) used on vintage British electrical gear, model steam engines, and classic instruments. Use a #38 drill (0.1015 in / 2.58 mm) or 2.55 mm bit.",
+    "guideNotes": [
+      "A 2.55 mm or 2.60 mm metric drill bit works cleanly in brass and cast iron.",
+      "Remember Whitworth uses a 55-degree thread profile with rounded roots/crests—never force 60-degree UN screws.",
+      "Use a spiral-point tap for clean chip ejection in through-holes."
+    ],
+    "amazonSearchTerm": "1/8-40 BSW Whitworth tap and #38 drill"
+  },
+  {
+    "slug": "5-32-32-bsw-whitworth-tap-drill-size",
+    "threadSize": "5/32-32 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "#30 Drill Bit (0.1285 in)",
+    "tapDrillInches": "0.1285 in",
+    "tapDrillMm": "3.26 mm",
+    "clearanceDrillNormal": "0.1719 in (4.37 mm)",
+    "clearanceDrillClose": "0.1660 in (4.22 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth small)",
+    "summary": "Small Whitworth fastener (5/32-32 BSW) found in classic British carburetors, Lucas electrical housings, and vintage machinery. Drill with a #30 bit (0.1285 in / 3.26 mm) or 3.25 mm bit.",
+    "guideNotes": [
+      "A 3.25 mm or 3.30 mm metric bit is an easy shop substitute in steel.",
+      "Verify 32 TPI and 55-degree profile against US #8-32 UNC (0.164 in OD) before tapping.",
+      "Apply light cutting oil and break chips every half turn."
+    ],
+    "amazonSearchTerm": "5/32-32 BSW Whitworth tap"
+  },
+  {
+    "slug": "7-32-24-bsw-whitworth-tap-drill-size",
+    "threadSize": "7/32-24 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "#16 Drill Bit (0.1770 in)",
+    "tapDrillInches": "0.1770 in",
+    "tapDrillMm": "4.50 mm",
+    "clearanceDrillNormal": "0.2344 in (5.95 mm)",
+    "clearanceDrillClose": "0.2280 in (5.79 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth vintage)",
+    "summary": "Legacy 7/32-24 BSW Whitworth screw encountered in pre-war British motorcycles, antique lathes, and classic camera hardware. Use a #16 drill bit (0.1770 in / 4.50 mm).",
+    "guideNotes": [
+      "A 4.50 mm drill bit matches #16 (0.1770 in) to within 0.0002 in.",
+      "Measure OD carefully with calipers because 7/32 in (0.2188 in) sits right next to #12-24 UNC (0.216 in).",
+      "Use a taper tap first when cutting Whitworth threads in cast iron."
+    ],
+    "amazonSearchTerm": "7/32-24 BSW Whitworth tap"
+  },
+  {
+    "slug": "9-16-12-bsw-whitworth-tap-drill-size",
+    "threadSize": "9/16-12 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "31/64 in Drill Bit (0.4844 in)",
+    "tapDrillInches": "0.4844 in",
+    "tapDrillMm": "12.30 mm",
+    "clearanceDrillNormal": "0.5938 in (15.08 mm)",
+    "clearanceDrillClose": "0.5781 in (14.68 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth medium-heavy)",
+    "summary": "Mid-size Whitworth bolt (9/16-12 BSW) found on vintage British tractors, Land Rover chassis, and classic English machine tools. Drill with a 31/64 in bit (0.4844 in / 12.30 mm) or 12.2 mm bit.",
+    "guideNotes": [
+      "Although 9/16-12 BSW shares 12 TPI with US 9/16-12 UNC, the 55-degree Whitworth flank angle will bind if mixed.",
+      "A 12.2 mm or 12.3 mm metric drill bit works cleanly in mild steel.",
+      "Use sulfurized tapping oil and a rigid two-handed tap wrench."
+    ],
+    "amazonSearchTerm": "9/16-12 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-1-8-7-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-1/8-7 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "63/64 in Drill Bit (0.9844 in)",
+    "tapDrillInches": "0.9844 in",
+    "tapDrillMm": "25.00 mm",
+    "clearanceDrillNormal": "1.1562 in (29.37 mm)",
+    "clearanceDrillClose": "1.1406 in (28.97 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth heavy)",
+    "summary": "Heavy structural 1-1/8-7 BSW Whitworth bolt used on heritage steam locomotives, British industrial presses, and marine boilers. Drill or bore to 63/64 in (0.9844 in / 25.00 mm).",
+    "guideNotes": [
+      "A 25.0 mm drill bit is virtually identical to 63/64 in (25.003 mm).",
+      "Step-drill with a 12 mm pilot before opening to 25.0 mm on a radial drill press.",
+      "Use a 3-piece serial tap set (taper, second, plug) in thick steel plates."
+    ],
+    "amazonSearchTerm": "1-1/8-7 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-1-4-7-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-1/4-7 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "1-7/64 in Drill / Bore",
+    "tapDrillInches": "1.1094 in",
+    "tapDrillMm": "28.18 mm",
+    "clearanceDrillNormal": "1.2812 in (32.54 mm)",
+    "clearanceDrillClose": "1.2656 in (32.15 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth heavy)",
+    "summary": "Large 1-1/4-7 BSW Whitworth fastener used in historic British railway rolling stock, heavy cranes, and vintage shipyard machinery. Pre-drill or bore to 1-7/64 in (1.1094 in / 28.18 mm).",
+    "guideNotes": [
+      "A 28.0 mm bore (1.1024 in) is the standard British workshop drill for 1-1/4-7 BSW.",
+      "Confirm 55-degree Whitworth profile against US 1-1/4-7 UNC before cutting replacement studs.",
+      "Use heavy cutting oil and back off every quarter turn to break thick chips."
+    ],
+    "amazonSearchTerm": "1-1/4-7 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-3-8-6-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-3/8-6 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "1-13/64 in Bore / Drill",
+    "tapDrillInches": "1.2031 in",
+    "tapDrillMm": "30.56 mm",
+    "clearanceDrillNormal": "1.4062 in (35.72 mm)",
+    "clearanceDrillClose": "1.3906 in (35.32 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth heavy)",
+    "summary": "Heavy 1-3/8-6 BSW Whitworth bolt found in heritage British bridges, steam traction engines, and heavy industrial presses. Bore to 1-13/64 in (1.2031 in / 30.56 mm) or 30.5 mm.",
+    "guideNotes": [
+      "At 6 TPI, single-point threading with a 55-degree Whitworth insert on a lathe is cleaner than hand tapping.",
+      "Chamfer the entrance at 45 degrees so the lead threads start without rolling.",
+      "Verify flank contact with a 55-degree Whitworth thread pitch gauge."
+    ],
+    "amazonSearchTerm": "1-3/8-6 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-1-2-6-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-1/2-6 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "1-21/64 in Bore / Drill",
+    "tapDrillInches": "1.3281 in",
+    "tapDrillMm": "33.73 mm",
+    "clearanceDrillNormal": "1.5312 in (38.89 mm)",
+    "clearanceDrillClose": "1.5156 in (38.50 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth heavy)",
+    "summary": "Large 1-1/2-6 BSW Whitworth structural thread used in classic marine engine foundations, heavy rolling mills, and heritage civil structures. Bore to 1-21/64 in (1.3281 in / 33.73 mm) or 33.5 mm.",
+    "guideNotes": [
+      "Bore on a rigid lathe or mill to guarantee roundness across the 1.328 in minor diameter.",
+      "Do not substitute 60-degree 1-1/2-6 UNC taps when restoring historic British equipment.",
+      "Apply heavy sulfurized oil throughout serial tapping or lathe threading."
+    ],
+    "amazonSearchTerm": "1-1/2-6 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-3-4-5-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-3/4-5 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "1-35/64 in Bore",
+    "tapDrillInches": "1.5469 in",
+    "tapDrillMm": "39.29 mm",
+    "clearanceDrillNormal": "1.7812 in (45.24 mm)",
+    "clearanceDrillClose": "1.7656 in (44.85 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth extra-heavy)",
+    "summary": "Extra-heavy 1-3/4-5 BSW Whitworth bolt used in vintage British ship-propulsion shafts, dockyard cranes, and heavy presses. Bore to 1-35/64 in (1.5469 in / 39.29 mm) or 39.0 mm.",
+    "guideNotes": [
+      "Single-point threading with a full-profile 55-degree 5 TPI Whitworth insert ensures proper root radius.",
+      "Take progressive radial passes with flood coolant to prevent insert chatter.",
+      "Check fit with a master 1-3/4-5 BSW bolt before removing from the chuck."
+    ],
+    "amazonSearchTerm": "1-3/4-5 BSW Whitworth tap"
+  },
+  {
+    "slug": "2-4-5-bsw-whitworth-tap-drill-size",
+    "threadSize": "2-4.5 BSW",
+    "system": "British Standard Whitworth (BS 84)",
+    "tapDrill": "1-49/64 in Bore",
+    "tapDrillInches": "1.7656 in",
+    "tapDrillMm": "44.85 mm",
+    "clearanceDrillNormal": "2.0312 in (51.59 mm)",
+    "clearanceDrillClose": "2.0156 in (51.20 mm)",
+    "engagementTarget": "75% thread engagement (55-degree Whitworth extra-heavy)",
+    "summary": "Massive 2-4.5 BSW Whitworth structural tie-rod and press-column thread found on heritage British engineering machinery. Bore to 1-49/64 in (1.7656 in / 44.85 mm) or 44.5 mm.",
+    "guideNotes": [
+      "Machine on a lathe or CNC mill with a 55-degree Whitworth threading bar rather than hand tapping.",
+      "Confirm 4.5 TPI carefully and inspect crest rounding to BS 84 tolerances.",
+      "De-burr lead threads thoroughly so heavy nuts start cleanly without galling."
+    ],
+    "amazonSearchTerm": "2-4.5 BSW Whitworth thread gauge"
+  },
+  {
+    "slug": "3-16-32-bsf-tap-drill-size",
+    "threadSize": "3/16-32 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "#22 Drill Bit (0.1570 in)",
+    "tapDrillInches": "0.1570 in",
+    "tapDrillMm": "3.99 mm",
+    "clearanceDrillNormal": "0.2031 in (5.16 mm)",
+    "clearanceDrillClose": "0.1960 in (4.98 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF precision)",
+    "summary": "Smallest standard British Standard Fine thread (3/16-32 BSF) used in vintage British motorcycles, classic MG/Triumph dashboards, and precision instruments. Drill with a #22 bit (0.1570 in / 3.99 mm) or 4.0 mm bit.",
+    "guideNotes": [
+      "A 4.0 mm drill bit (0.1575 in) is an exact shop match to #22 (0.1570 in).",
+      "Verify 32 TPI and 55-degree profile against coarse 3/16-24 BSW before tapping.",
+      "Use a spiral-flute tap in blind aluminum castings to evacuate chips cleanly."
+    ],
+    "amazonSearchTerm": "3/16-32 BSF tap and 4mm drill bit"
+  },
+  {
+    "slug": "7-32-28-bsf-tap-drill-size",
+    "threadSize": "7/32-28 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "#14 Drill Bit (0.1820 in)",
+    "tapDrillInches": "0.1820 in",
+    "tapDrillMm": "4.62 mm",
+    "clearanceDrillNormal": "0.2344 in (5.95 mm)",
+    "clearanceDrillClose": "0.2280 in (5.79 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF classic automotive)",
+    "summary": "Vintage 7/32-28 BSF fine fastener seen in pre-war British aircraft fittings, classic motorcycles, and antique precision gearboxes. Use a #14 drill bit (0.1820 in / 4.62 mm) or 4.6 mm bit.",
+    "guideNotes": [
+      "A 4.6 mm metric drill bit (0.1811 in) matches #14 cleanly in brass and steel.",
+      "Do not confuse 7/32-28 BSF with 7/32-24 BSW or 1/4-26 BSF.",
+      "Guide the tap vertically to preserve the fine 28 TPI 55-degree flanks."
+    ],
+    "amazonSearchTerm": "7/32-28 BSF tap"
+  },
+  {
+    "slug": "11-16-14-bsf-tap-drill-size",
+    "threadSize": "11/16-14 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "39/64 in Drill Bit (0.6094 in)",
+    "tapDrillInches": "0.6094 in",
+    "tapDrillMm": "15.48 mm",
+    "clearanceDrillNormal": "0.7188 in (18.26 mm)",
+    "clearanceDrillClose": "0.7031 in (17.86 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF automotive / machinery)",
+    "summary": "Intermediate 11/16-14 BSF British fine thread encountered on classic Rolls-Royce/Bentley chassis, British lathes, and heavy gearbox shafts. Drill with a 39/64 in bit (0.6094 in / 15.48 mm) or 15.5 mm bit.",
+    "guideNotes": [
+      "A 15.5 mm drill bit (0.6102 in) matches 39/64 in within 0.0008 in.",
+      "Step-drill with an 8 mm pilot hole before opening to 15.5 mm in tough alloy steel.",
+      "Use heavy sulfur cutting oil and reverse every half turn."
+    ],
+    "amazonSearchTerm": "11/16-14 BSF tap"
+  },
+  {
+    "slug": "7-8-11-bsf-tap-drill-size",
+    "threadSize": "7/8-11 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "25/32 in Drill Bit (0.7812 in)",
+    "tapDrillInches": "0.7812 in",
+    "tapDrillMm": "19.84 mm",
+    "clearanceDrillNormal": "0.9062 in (23.02 mm)",
+    "clearanceDrillClose": "0.8906 in (22.62 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF heavy automotive)",
+    "summary": "Heavy 7/8-11 BSF British fine bolt used on vintage British truck axles, industrial machine spindles, and classic tractor hubs. Drill with a 25/32 in bit (0.7812 in / 19.84 mm) or 19.75 mm bit.",
+    "guideNotes": [
+      "Verify 11 TPI carefully so 7/8-11 BSF is not mistaken for 7/8-9 BSW or US 7/8-14 UNF.",
+      "A 19.75 mm or 20.0 mm drill works cleanly in tough 4140 or EN24 axle steel.",
+      "Use a taper tap followed by a plug tap when threading deep hubs."
+    ],
+    "amazonSearchTerm": "7/8-11 BSF tap"
+  },
+  {
+    "slug": "1-10-bsf-tap-drill-size",
+    "threadSize": "1-10 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "57/64 in Drill Bit (0.8906 in)",
+    "tapDrillInches": "0.8906 in",
+    "tapDrillMm": "22.62 mm",
+    "clearanceDrillNormal": "1.0312 in (26.19 mm)",
+    "clearanceDrillClose": "1.0156 in (25.80 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF heavy machinery)",
+    "summary": "Standard 1-10 BSF fine fastener found on classic British lathes (Colchester, Myford), marine shafts, and heavy agricultural equipment. Drill or bore to 57/64 in (0.8906 in / 22.62 mm) or 22.5 mm.",
+    "guideNotes": [
+      "A 22.5 mm drill bit (0.8858 in) is the traditional British shop drill for 1-10 BSF.",
+      "Do not confuse 1-10 BSF with US 1-12 UNF or 1-8 BSW.",
+      "Use extreme-pressure oil and clamp the workpiece securely to handle tapping torque."
+    ],
+    "amazonSearchTerm": "1-10 BSF tap"
+  },
+  {
+    "slug": "1-1-8-9-bsf-tap-drill-size",
+    "threadSize": "1-1/8-9 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "1 in Drill / Bore (1.0000 in)",
+    "tapDrillInches": "1.0000 in",
+    "tapDrillMm": "25.40 mm",
+    "clearanceDrillNormal": "1.1562 in (29.37 mm)",
+    "clearanceDrillClose": "1.1406 in (28.97 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF heavy)",
+    "summary": "Heavy 1-1/8-9 BSF British fine thread used on vintage industrial gearboxes, ship-steering linkages, and classic machine tool arbors. Bore or drill to 1.000 in (25.40 mm) or 25.5 mm.",
+    "guideNotes": [
+      "Bore to 1.000 in on a lathe for optimal concentricity before threading.",
+      "Use a 55-degree 9 TPI Whitworth/BSF threading insert or 3-piece serial tap set.",
+      "Break chips frequently and lubricate flutes generously."
+    ],
+    "amazonSearchTerm": "1-1/8-9 BSF tap"
+  },
+  {
+    "slug": "1-1-4-9-bsf-tap-drill-size",
+    "threadSize": "1-1/4-9 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "1-1/8 in Bore / Drill (1.1250 in)",
+    "tapDrillInches": "1.1250 in",
+    "tapDrillMm": "28.58 mm",
+    "clearanceDrillNormal": "1.2812 in (32.54 mm)",
+    "clearanceDrillClose": "1.2656 in (32.15 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF heavy)",
+    "summary": "Large 1-1/4-9 BSF British fine fastener used in heavy locomotive motion work, classic British presses, and marine valves. Bore to 1-1/8 in (1.1250 in / 28.58 mm).",
+    "guideNotes": [
+      "A 28.5 mm bore (1.1220 in) matches 1-1/8 in closely for BS 84 tolerances.",
+      "Confirm 9 TPI against 1-1/4-7 BSW coarse before cutting.",
+      "Single-point threading on a lathe yields clean 55-degree crests without excessive torque."
+    ],
+    "amazonSearchTerm": "1-1/4-9 BSF tap"
+  },
+  {
+    "slug": "1-3-8-8-bsf-tap-drill-size",
+    "threadSize": "1-3/8-8 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "1-15/64 in Bore (1.2344 in)",
+    "tapDrillInches": "1.2344 in",
+    "tapDrillMm": "31.35 mm",
+    "clearanceDrillNormal": "1.4062 in (35.72 mm)",
+    "clearanceDrillClose": "1.3906 in (35.32 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF heavy)",
+    "summary": "Heavy 1-3/8-8 BSF fine thread found on classic British machine-tool spindles, heavy hydraulic rams, and industrial couplings. Bore to 1-15/64 in (1.2344 in / 31.35 mm) or 31.25 mm.",
+    "guideNotes": [
+      "Do not confuse 55-degree 1-3/8-8 BSF with 60-degree US 1-3/8-8 UN.",
+      "Bore accurately on a lathe and single-point thread with a 55-degree 8 TPI insert.",
+      "Test-fit with the mating spindle or BSF plug gauge before unclamping."
+    ],
+    "amazonSearchTerm": "1-3/8-8 BSF tap"
+  },
+  {
+    "slug": "1-1-2-8-bsf-tap-drill-size",
+    "threadSize": "1-1/2-8 BSF",
+    "system": "British Standard Fine (BS 84)",
+    "tapDrill": "1-23/64 in Bore (1.3594 in)",
+    "tapDrillInches": "1.3594 in",
+    "tapDrillMm": "34.53 mm",
+    "clearanceDrillNormal": "1.5312 in (38.89 mm)",
+    "clearanceDrillClose": "1.5156 in (38.50 mm)",
+    "engagementTarget": "75% thread engagement (55-degree BSF heavy)",
+    "summary": "Large 1-1/2-8 BSF British fine fastener used on heavy press columns, marine shaft couplings, and vintage lathe noses. Bore to 1-23/64 in (1.3594 in / 34.53 mm) or 34.5 mm.",
+    "guideNotes": [
+      "Use a 55-degree full-profile threading insert on a lathe for accurate crest and root radii.",
+      "Verify 8 TPI BSF against 1-1/2-6 BSW and US 1-1/2-8 UN.",
+      "Chamfer the entrance at 45 degrees to protect the lead thread."
+    ],
+    "amazonSearchTerm": "1-1/2-8 BSF tap"
+  },
+  {
+    "slug": "g-1-16-28-bspp-tap-drill-size",
+    "threadSize": "G 1/16-28 BSPP",
+    "system": "British Standard Pipe Parallel (ISO 228)",
+    "tapDrill": "6.8 mm Drill Bit (17/64 in)",
+    "tapDrillInches": "0.2677 in",
+    "tapDrillMm": "6.80 mm",
+    "clearanceDrillNormal": "8.0 mm (0.3150 in)",
+    "clearanceDrillClose": "7.8 mm (0.3071 in)",
+    "engagementTarget": "75% thread engagement (55-degree parallel pipe port)",
+    "summary": "Smallest ISO 228 parallel pipe port (G 1/16-28 BSPP, 7.723 mm major OD) used on miniature pneumatic valves, lubrication manifolds, and pressure gauges. Drill with a 6.8 mm bit (17/64 in is 6.75 mm).",
+    "guideNotes": [
+      "BSPP ports seal via a bonded Dowty washer or O-ring on a flat spotface—machine the port face square.",
+      "Do not confuse G 1/16-28 (28 TPI, 55 deg) with US 1/16-27 NPT (27 TPI, 60 deg tapered).",
+      "Use a Letter H bit (6.76 mm) or 6.8 mm metric bit for clean threads in brass or aluminum."
+    ],
+    "amazonSearchTerm": "G 1/16-28 BSPP tap and 6.8mm drill"
+  },
+  {
+    "slug": "g-2-1-2-11-bspp-tap-drill-size",
+    "threadSize": "G 2-1/2-11 BSPP",
+    "system": "British Standard Pipe Parallel (ISO 228)",
+    "tapDrill": "72.5 mm Bore (2-27/32 in)",
+    "tapDrillInches": "2.8543 in",
+    "tapDrillMm": "72.50 mm",
+    "clearanceDrillNormal": "76.5 mm (3.0118 in)",
+    "clearanceDrillClose": "75.5 mm (2.9724 in)",
+    "engagementTarget": "75% thread engagement (55-degree heavy parallel pipe)",
+    "summary": "Large 2-1/2 inch ISO 228 parallel pipe thread (75.184 mm major OD, 11 TPI) used on industrial water pumps, fire-main manifolds, and marine heat exchangers. Bore to 72.5 mm (2.8543 in).",
+    "guideNotes": [
+      "Machine the bore to 72.5 mm on a CNC mill or lathe and thread-mill with an 11 TPI 55-degree cutter.",
+      "Spotface the port entrance smoothly so the bonded sealing washer seats without leakage.",
+      "Never mix 11 TPI G 2-1/2 BSPP with 8 TPI US 2-1/2 NPT."
+    ],
+    "amazonSearchTerm": "G 2-1/2 BSPP thread gauge"
+  },
+  {
+    "slug": "g-3-11-bspp-tap-drill-size",
+    "threadSize": "G 3-11 BSPP",
+    "system": "British Standard Pipe Parallel (ISO 228)",
+    "tapDrill": "85.0 mm Bore (3-11/32 in)",
+    "tapDrillInches": "3.3465 in",
+    "tapDrillMm": "85.00 mm",
+    "clearanceDrillNormal": "89.0 mm (3.5039 in)",
+    "clearanceDrillClose": "88.2 mm (3.4724 in)",
+    "engagementTarget": "75% thread engagement (55-degree heavy parallel pipe)",
+    "summary": "Heavy 3-inch ISO 228 parallel pipe port (87.884 mm major OD, 11 TPI) used on large industrial pump casings, hydraulic reservoir suction ports, and marine piping. Bore to 85.0 mm (3.3465 in).",
+    "guideNotes": [
+      "Helical CNC thread milling with a 55-degree 11 TPI carbide mill gives crisp, burr-free threads.",
+      "Verify parallel (straight) G 3 specification against tapered R 3 BSPT before machining.",
+      "Use an elastomer-bonded seal or O-ring face groove rather than PTFE tape."
+    ],
+    "amazonSearchTerm": "G 3 BSPP thread gauge"
+  },
+  {
+    "slug": "r-3-11-bspt-tap-drill-size",
+    "threadSize": "R 3-11 BSPT (Rc 3)",
+    "system": "British Standard Pipe Taper (ISO 7-1)",
+    "tapDrill": "84.0 mm Bore (Taper Reamed)",
+    "tapDrillInches": "3.3071 in",
+    "tapDrillMm": "84.00 mm",
+    "clearanceDrillNormal": "89.0 mm (3.5039 in)",
+    "clearanceDrillClose": "88.2 mm (3.4724 in)",
+    "engagementTarget": "1:16 tapered pressure-tight pipe thread",
+    "summary": "Heavy 3-inch British Standard Pipe Taper thread (ISO 7-1, 11 TPI, 55-degree angle, 1:16 taper) used in European/Asian industrial steam, water, and process piping. Bore to 84.0 mm (3.3071 in) and taper-bore 1:16.",
+    "guideNotes": [
+      "CNC single-point taper threading or tapered thread milling is required at 3-inch pipe size.",
+      "Check gauging depth with an ISO 7-1 Rc 3 taper plug gauge so fittings achieve proper wrench makeup.",
+      "Seal assembled BSPT joints with PTFE tape or anaerobic pipe sealant rated for the media."
+    ],
+    "amazonSearchTerm": "R 3 BSPT thread gauge"
+  },
+  {
+    "slug": "r-4-11-bspt-tap-drill-size",
+    "threadSize": "R 4-11 BSPT (Rc 4)",
+    "system": "British Standard Pipe Taper (ISO 7-1)",
+    "tapDrill": "109.0 mm Bore (Taper Reamed)",
+    "tapDrillInches": "4.2913 in",
+    "tapDrillMm": "109.00 mm",
+    "clearanceDrillNormal": "114.5 mm (4.5079 in)",
+    "clearanceDrillClose": "113.5 mm (4.4685 in)",
+    "engagementTarget": "1:16 tapered pressure-tight pipe thread",
+    "summary": "Large 4-inch ISO 7-1 tapered pipe thread (113.030 mm gauge OD, 11 TPI, 1:16 taper) used in heavy municipal waterworks, oilfield manifolds, and marine ballast piping. Bore to 109.0 mm (4.2913 in) with 1:16 taper.",
+    "guideNotes": [
+      "Do not confuse 11 TPI R 4 BSPT with 8 TPI US 4-inch NPT—pitch and thread angle are incompatible.",
+      "Machine on a heavy lathe or CNC horizontal boring mill with a 55-degree 11 TPI insert.",
+      "Verify standoff with a calibrated Rc 4 ring/plug gauge before hydrotesting."
+    ],
+    "amazonSearchTerm": "R 4 BSPT thread gauge"
+  }
+]
