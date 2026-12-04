@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "1-4-16-acme-tap-drill-size",
+    "threadSize": "1/4-16 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "#13 Drill Bit (0.1850 in)",
+    "tapDrillInches": "0.1850 in",
+    "tapDrillMm": "4.70 mm",
+    "clearanceDrillNormal": "0.2812 in (7.14 mm)",
+    "clearanceDrillClose": "0.2656 in (6.75 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 1/4-16 ACME ACME power-transmission thread used in compact 3D printer Z-axis leadscrews, optical stage adjusters, and miniature linear actuators. Use a #13 Drill Bit (0.1850 in) (0.1850 in / 4.70 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.1875 in).",
+    "guideNotes": [
+      "Use a tandem ACME tap (roughing + finishing sections on one shank) to avoid snapping the 1/4 in body.",
+      "In bronze or acetal (Delrin) leadscrew nuts, a #12 drill (0.1890 in) lowers flank friction cleanly.",
+      "Apply high-viscosity molybdenum or PTFE tapping grease when threading alloy steel nuts."
+    ],
+    "amazonSearchTerm": "1/4-16 ACME tandem tap"
+  },
+  {
+    "slug": "5-16-14-acme-tap-drill-size",
+    "threadSize": "5/16-14 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "15/64 in Drill Bit",
+    "tapDrillInches": "0.2344 in",
+    "tapDrillMm": "5.95 mm",
+    "clearanceDrillNormal": "0.3438 in (8.73 mm)",
+    "clearanceDrillClose": "0.3281 in (8.33 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 5/16-14 ACME ACME power-transmission thread used in desktop CNC routers, precision laboratory jacks, and small valve stems. Use a 15/64 in Drill Bit (0.2344 in / 5.95 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.2411 in).",
+    "guideNotes": [
+      "A 6.0 mm drill (0.2362 in) is an effective metric substitute when tapping tough 304 stainless steel.",
+      "Always guide the tap in a drill press chuck or lathe tailstock so the 29-degree flanks track true.",
+      "Check nut fit with a calibrated 5/16-14 ACME screw before removing the part from the fixture."
+    ],
+    "amazonSearchTerm": "5/16-14 ACME tap"
+  },
+  {
+    "slug": "3-8-12-acme-tap-drill-size",
+    "threadSize": "3/8-12 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "19/64 in Drill Bit",
+    "tapDrillInches": "0.2969 in",
+    "tapDrillMm": "7.54 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 3/8-12 ACME ACME power-transmission thread used in bench vise screws, woodworking clamp spindles, and small linear positioning slides. Use a 19/64 in Drill Bit (0.2969 in / 7.54 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.2917 in).",
+    "guideNotes": [
+      "A 7.5 mm drill (0.2953 in) matches the 0.2917 in nominal minor diameter within 0.004 in.",
+      "Use a 2-stage serial ACME tap set in steel nuts deeper than 1.5x diameter.",
+      "Chamfer the entry hole at 30 degrees to help the wide flat crest of the ACME tap start squarely."
+    ],
+    "amazonSearchTerm": "3/8-12 ACME tap"
+  },
+  {
+    "slug": "3-8-10-acme-tap-drill-size",
+    "threadSize": "3/8-10 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "9/32 in Drill Bit",
+    "tapDrillInches": "0.2812 in",
+    "tapDrillMm": "7.14 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 3/8-10 ACME ACME power-transmission thread used in heavy-duty C-clamps, gate valve stems, and custom leadscrew drive nuts. Use a 9/32 in Drill Bit (0.2812 in / 7.14 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.2750 in).",
+    "guideNotes": [
+      "Do not confuse 3/8-10 ACME with the finer 3/8-12 ACME pitch; verify TPI with a pitch gauge.",
+      "In bearing bronze (SAE 660), drill 9/32 in (0.2812 in) and use straight cutting oil.",
+      "Back the tap out every half turn to shear thick trapezoidal chips."
+    ],
+    "amazonSearchTerm": "3/8-10 ACME tap"
+  },
+  {
+    "slug": "7-16-12-acme-tap-drill-size",
+    "threadSize": "7/16-12 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "23/64 in Drill Bit",
+    "tapDrillInches": "0.3594 in",
+    "tapDrillMm": "9.13 mm",
+    "clearanceDrillNormal": "0.4688 in (11.91 mm)",
+    "clearanceDrillClose": "0.4531 in (11.51 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 7/16-12 ACME ACME power-transmission thread used in machine tool compound slides, precision arbor adjusters, and actuator nuts. Use a 23/64 in Drill Bit (0.3594 in / 9.13 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.3542 in).",
+    "guideNotes": [
+      "A 9.1 mm or 9.2 mm metric bit works cleanly if 23/64 in (0.3594 in) is unavailable.",
+      "Ensure at least 0.010 in radial clearance at the minor diameter so the screw root never binds.",
+      "Use a tandem rough-and-finish ACME tap for single-pass threading in brass or bronze."
+    ],
+    "amazonSearchTerm": "7/16-12 ACME tap"
+  },
+  {
+    "slug": "5-8-8-acme-tap-drill-size",
+    "threadSize": "5/8-8 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "33/64 in Drill Bit",
+    "tapDrillInches": "0.5156 in",
+    "tapDrillMm": "13.10 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 5/8-8 ACME ACME power-transmission thread used in milling machine table feed screws, heavy vises, and scissor-jack drive nuts. Use a 33/64 in Drill Bit (0.5156 in / 13.10 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.5000 in).",
+    "guideNotes": [
+      "Note that 1/2-10 ACME and 3/4-6 ACME are already covered separately; 5/8-8 ACME bridges mid-load drives.",
+      "Pre-drill with a 1/4 in pilot hole before opening to 33/64 in (0.5156 in) on a rigid drill press.",
+      "Use extreme-pressure sulfurized tapping oil when threading 1018 or 4140 steel nuts."
+    ],
+    "amazonSearchTerm": "5/8-8 ACME tap"
+  },
+  {
+    "slug": "7-8-6-acme-tap-drill-size",
+    "threadSize": "7/8-6 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "23/32 in Drill Bit",
+    "tapDrillInches": "0.7188 in",
+    "tapDrillMm": "18.26 mm",
+    "clearanceDrillNormal": "0.9062 in (23.02 mm)",
+    "clearanceDrillClose": "0.8906 in (22.62 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 7/8-6 ACME ACME power-transmission thread used in industrial screw jacks, heavy press rams, and large gate-valve yokes. Use a 23/32 in Drill Bit (0.7188 in / 18.26 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.7083 in).",
+    "guideNotes": [
+      "Bore to 0.719 in on a lathe for superior concentricity over twist drilling at 7/8 in size.",
+      "At 6 TPI, use a dedicated 2-tap or 3-tap serial set rather than forcing a single tap.",
+      "Verify pitch diameter with ACME thread wires or a master screw before assembly."
+    ],
+    "amazonSearchTerm": "7/8-6 ACME tap"
+  },
+  {
+    "slug": "1-5-acme-tap-drill-size",
+    "threadSize": "1-5 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "53/64 in Drill Bit",
+    "tapDrillInches": "0.8281 in",
+    "tapDrillMm": "21.03 mm",
+    "clearanceDrillNormal": "1.0312 in (26.19 mm)",
+    "clearanceDrillClose": "1.0156 in (25.80 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 1-5 ACME ACME power-transmission thread used in machine tool leadscrews, heavy lifting jacks, and industrial platen presses. Use a 53/64 in Drill Bit (0.8281 in / 21.03 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.8000 in).",
+    "guideNotes": [
+      "A 21.0 mm drill (0.8268 in) is nearly identical to 53/64 in (0.8281 in) for steel or bronze nuts.",
+      "Single-point internal threading on a lathe is recommended for nut lengths exceeding 2 inches.",
+      "Keep generous flood coolant or heavy cutting paste on all flutes during the roughing pass."
+    ],
+    "amazonSearchTerm": "1-5 ACME tap"
+  },
+  {
+    "slug": "1-1-8-5-acme-tap-drill-size",
+    "threadSize": "1-1/8-5 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "61/64 in Drill / Bore",
+    "tapDrillInches": "0.9531 in",
+    "tapDrillMm": "24.21 mm",
+    "clearanceDrillNormal": "1.1562 in (29.37 mm)",
+    "clearanceDrillClose": "1.1406 in (28.97 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 1-1/8-5 ACME ACME power-transmission thread used in heavy-duty bench vises, structural jackscrews, and stamping press adjusters. Use a 61/64 in Drill / Bore (0.9531 in / 24.21 mm) to maintain proper minor-diameter clearance (nominal minor diameter 0.9250 in).",
+    "guideNotes": [
+      "Bore the nut blank to 0.953 in (24.2 mm) in a 4-jaw or collet chuck for zero runout.",
+      "Break the sharp entry edge with a 45-degree chamfer deeper than the 0.100 in thread depth.",
+      "Pair steel screws with SAE 660 cast bronze nuts to prevent galling under high axial loads."
+    ],
+    "amazonSearchTerm": "1-1/8-5 ACME tap"
+  },
+  {
+    "slug": "1-1-4-5-acme-tap-drill-size",
+    "threadSize": "1-1/4-5 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "1-5/64 in Drill / Bore",
+    "tapDrillInches": "1.0781 in",
+    "tapDrillMm": "27.38 mm",
+    "clearanceDrillNormal": "1.2812 in (32.54 mm)",
+    "clearanceDrillClose": "1.2656 in (32.15 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 1-1/4-5 ACME ACME power-transmission thread used in industrial screw-driven lifts, heavy valve actuators, and mill cross-feed nuts. Use a 1-5/64 in Drill / Bore (1.0781 in / 27.38 mm) to maintain proper minor-diameter clearance (nominal minor diameter 1.0500 in).",
+    "guideNotes": [
+      "A 27.4 mm or 27.5 mm bore provides safe root clearance for 1-1/4-5 ACME screws.",
+      "Use a multi-pass serial tap set or carbide internal ACME threading bar on a lathe.",
+      "De-burr internal thread crests with a wire wheel or deburring tool after cutting."
+    ],
+    "amazonSearchTerm": "1-1/4-5 ACME tap"
+  },
+  {
+    "slug": "1-3-8-4-acme-tap-drill-size",
+    "threadSize": "1-3/8-4 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "1-5/32 in Bore / Drill",
+    "tapDrillInches": "1.1562 in",
+    "tapDrillMm": "29.37 mm",
+    "clearanceDrillNormal": "1.4062 in (35.72 mm)",
+    "clearanceDrillClose": "1.3906 in (35.32 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 1-3/8-4 ACME ACME power-transmission thread used in heavy industrial jacks, foundry flask clamps, and large linear actuators. Use a 1-5/32 in Bore / Drill (1.1562 in / 29.37 mm) to maintain proper minor-diameter clearance (nominal minor diameter 1.1250 in).",
+    "guideNotes": [
+      "At 4 TPI (0.125 in thread height), bore to 1.156 in (29.4 mm) and thread on a lathe.",
+      "Maintain steady chip evacuation so coarse steel curls do not jam the 29-degree flanks.",
+      "Inspect flank surface finish carefully because rough flanks accelerate bronze nut wear."
+    ],
+    "amazonSearchTerm": "1-3/8-4 ACME tap"
+  },
+  {
+    "slug": "1-1-2-4-acme-tap-drill-size",
+    "threadSize": "1-1/2-4 ACME",
+    "system": "ACME General Purpose (ANSI B1.5)",
+    "tapDrill": "1-9/32 in Bore / Drill",
+    "tapDrillInches": "1.2812 in",
+    "tapDrillMm": "32.54 mm",
+    "clearanceDrillNormal": "1.5312 in (38.89 mm)",
+    "clearanceDrillClose": "1.5156 in (38.50 mm)",
+    "engagementTarget": "75% - 85% ACME thread height (power transmission / leadscrew)",
+    "summary": "Trapezoidal 29-degree 1-1/2-4 ACME ACME power-transmission thread used in heavy press rams, sluice-gate lifting stems, and rail-car repair jacks. Use a 1-9/32 in Bore / Drill (1.2812 in / 32.54 mm) to maintain proper minor-diameter clearance (nominal minor diameter 1.2500 in).",
+    "guideNotes": [
+      "Bore to 1.281 in (32.5 mm) prior to threading; never attempt freehand tapping at 1-1/2 in.",
+      "Use a 29-degree ACME insert with positive rake when cutting tough alloy steel nuts.",
+      "Lubricate finished assemblies with extreme-pressure grease rated for sliding contact."
+    ],
+    "amazonSearchTerm": "1-1/2-4 ACME tap"
+  },
+  {
+    "slug": "tr8x1-5-trapezoidal-tap-drill-size",
+    "threadSize": "Tr8 x 1.5",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "6.5 mm Drill / Bore",
+    "tapDrillInches": "0.2559 in",
+    "tapDrillMm": "6.50 mm",
+    "clearanceDrillNormal": "9.0 mm (0.3543 in)",
+    "clearanceDrillClose": "8.5 mm (0.3346 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr8 x 1.5 trapezoidal leadscrew thread per DIN 103, commonly specified for precision 3D printer Z-screws, compact linear stages, and laboratory dosing pumps. Pre-drill or bore to 6.5 mm (0.2559 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Do not confuse Tr8 x 1.5 single-start with Tr8 x 2 or 8 mm multi-start (8 mm lead) screws.",
+      "In brass or POM (acetal) nuts, a 6.5 mm drill bit yields smooth, low-backlash flank contact.",
+      "Guide the DIN 103 tap vertically using a drill press chuck turned by hand."
+    ],
+    "amazonSearchTerm": "Tr8 x 1.5 trapezoidal tap"
+  },
+  {
+    "slug": "tr8x2-trapezoidal-tap-drill-size",
+    "threadSize": "Tr8 x 2",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "6.0 mm Drill / Bore",
+    "tapDrillInches": "0.2362 in",
+    "tapDrillMm": "6.00 mm",
+    "clearanceDrillNormal": "9.0 mm (0.3543 in)",
+    "clearanceDrillClose": "8.5 mm (0.3346 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr8 x 2 trapezoidal leadscrew thread per DIN 103, commonly specified for 3D printer leadscrews, miniature CNC axes, and camera slider drives. Pre-drill or bore to 6.0 mm (0.2362 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Verify whether your screw is single-start (2 mm lead) or 4-start (8 mm lead) before tapping.",
+      "A 6.0 mm drill bit matches the 6.0 mm nominal minor diameter of DIN 103 Tr8 x 2.",
+      "Use light cutting oil in bronze and dry compressed air when tapping engineering plastics."
+    ],
+    "amazonSearchTerm": "Tr8 x 2 trapezoidal tap"
+  },
+  {
+    "slug": "tr10x2-trapezoidal-tap-drill-size",
+    "threadSize": "Tr10 x 2",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "8.0 mm Drill / Bore",
+    "tapDrillInches": "0.3150 in",
+    "tapDrillMm": "8.00 mm",
+    "clearanceDrillNormal": "11.0 mm (0.4331 in)",
+    "clearanceDrillClose": "10.5 mm (0.4134 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr10 x 2 trapezoidal leadscrew thread per DIN 103, commonly specified for router lift mechanisms, small vise spindles, and linear positioning tables. Pre-drill or bore to 8.0 mm (0.3150 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "An 8.0 mm drill (5/16 in is 7.94 mm) provides exact minor-diameter sizing for Tr10 x 2.",
+      "Chamfer the entrance at 30 degrees so the 2 mm trapezoidal pitch engages without burring.",
+      "Reverse every half turn to break chips cleanly in 1045 steel or C93200 bronze."
+    ],
+    "amazonSearchTerm": "Tr10 x 2 trapezoidal tap"
+  },
+  {
+    "slug": "tr10x3-trapezoidal-tap-drill-size",
+    "threadSize": "Tr10 x 3",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "7.0 mm Drill / Bore",
+    "tapDrillInches": "0.2756 in",
+    "tapDrillMm": "7.00 mm",
+    "clearanceDrillNormal": "11.0 mm (0.4331 in)",
+    "clearanceDrillClose": "10.5 mm (0.4134 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr10 x 3 trapezoidal leadscrew thread per DIN 103, commonly specified for fast-traverse linear actuators, packaging machinery adjusters, and clamp screws. Pre-drill or bore to 7.0 mm (0.2756 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Confirm 3.0 mm pitch carefully so Tr10 x 3 is not confused with standard Tr10 x 2.",
+      "Use a 7.0 mm drill bit (closest US bit: Letter J at 7.04 mm) in steel or bronze.",
+      "Apply thick extreme-pressure tapping paste to handle the deeper 1.5 mm flank height."
+    ],
+    "amazonSearchTerm": "Tr10 x 3 trapezoidal tap"
+  },
+  {
+    "slug": "tr12x3-trapezoidal-tap-drill-size",
+    "threadSize": "Tr12 x 3",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "9.0 mm Drill / Bore",
+    "tapDrillInches": "0.3543 in",
+    "tapDrillMm": "9.00 mm",
+    "clearanceDrillNormal": "13.0 mm (0.5118 in)",
+    "clearanceDrillClose": "12.5 mm (0.4921 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr12 x 3 trapezoidal leadscrew thread per DIN 103, commonly specified for woodworking router lifts, benchtop mill feed screws, and linear slides. Pre-drill or bore to 9.0 mm (0.3543 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "A 9.0 mm drill bit (closest US bit: 23/64 in at 9.13 mm) is the DIN 103 standard for Tr12 x 3.",
+      "Use a roughing/finishing tandem tap in steel nuts to keep cutting torque manageable.",
+      "Check nut smoothness along the full length of the spindle before final installation."
+    ],
+    "amazonSearchTerm": "Tr12 x 3 trapezoidal tap"
+  },
+  {
+    "slug": "tr14x3-trapezoidal-tap-drill-size",
+    "threadSize": "Tr14 x 3",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "11.0 mm Drill / Bore",
+    "tapDrillInches": "0.4331 in",
+    "tapDrillMm": "11.00 mm",
+    "clearanceDrillNormal": "15.0 mm (0.5906 in)",
+    "clearanceDrillClose": "14.5 mm (0.5709 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr14 x 3 trapezoidal leadscrew thread per DIN 103, commonly specified for small lathe cross-slides, height-adjustable workbenches, and actuator nuts. Pre-drill or bore to 11.0 mm (0.4331 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "An 11.0 mm drill bit (7/16 in is 11.11 mm) matches DIN 103 Tr14 x 3 cleanly.",
+      "In bronze nuts, a 7/16 in US bit (11.11 mm) works well and prevents minor-diameter binding.",
+      "Keep the tap strictly coaxial with the bore using a tailstock center or tapping block."
+    ],
+    "amazonSearchTerm": "Tr14 x 3 trapezoidal tap"
+  },
+  {
+    "slug": "tr16x4-trapezoidal-tap-drill-size",
+    "threadSize": "Tr16 x 4",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "12.0 mm Drill / Bore",
+    "tapDrillInches": "0.4724 in",
+    "tapDrillMm": "12.00 mm",
+    "clearanceDrillNormal": "17.0 mm (0.6693 in)",
+    "clearanceDrillClose": "16.5 mm (0.6496 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr16 x 4 trapezoidal leadscrew thread per DIN 103, commonly specified for lathe leadscrews, milling table drives, and heavy-duty clamp spindles. Pre-drill or bore to 12.0 mm (0.4724 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "A 12.0 mm drill bit (15/32 in is 11.91 mm) is the standard DIN 103 tap drill for Tr16 x 4.",
+      "Use a 2-piece serial tap set (rougher + finisher) when threading steel nuts.",
+      "Verify pitch against fine Tr16 x 2 before starting the cut."
+    ],
+    "amazonSearchTerm": "Tr16 x 4 trapezoidal tap"
+  },
+  {
+    "slug": "tr18x4-trapezoidal-tap-drill-size",
+    "threadSize": "Tr18 x 4",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "14.0 mm Drill / Bore",
+    "tapDrillInches": "0.5512 in",
+    "tapDrillMm": "14.00 mm",
+    "clearanceDrillNormal": "19.0 mm (0.7480 in)",
+    "clearanceDrillClose": "18.5 mm (0.7283 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr18 x 4 trapezoidal leadscrew thread per DIN 103, commonly specified for industrial machine vises, scissor lifts, and conveyor tensioning screws. Pre-drill or bore to 14.0 mm (0.5512 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Pre-drill with a 7.0 mm pilot before opening to 14.0 mm (35/64 in is 13.89 mm) in steel.",
+      "Use heavy sulfurized cutting oil and back off every quarter turn at 4 mm pitch.",
+      "Pair hardened steel spindles with phosphor-bronze nuts for long service life."
+    ],
+    "amazonSearchTerm": "Tr18 x 4 trapezoidal tap"
+  },
+  {
+    "slug": "tr20x4-trapezoidal-tap-drill-size",
+    "threadSize": "Tr20 x 4",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "16.0 mm Drill / Bore",
+    "tapDrillInches": "0.6299 in",
+    "tapDrillMm": "16.00 mm",
+    "clearanceDrillNormal": "21.0 mm (0.8268 in)",
+    "clearanceDrillClose": "20.5 mm (0.8071 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr20 x 4 trapezoidal leadscrew thread per DIN 103, commonly specified for milling machine knee screws, heavy bench vises, and industrial jacking nuts. Pre-drill or bore to 16.0 mm (0.6299 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "A 16.0 mm drill bit (5/8 in is 15.88 mm) is the standard DIN 103 tap drill for Tr20 x 4.",
+      "Bore to 16.0 mm on a lathe when concentricity between nut OD and thread is critical.",
+      "Remove all sharp burrs from the lead-in thread to avoid scoring the mating spindle."
+    ],
+    "amazonSearchTerm": "Tr20 x 4 trapezoidal tap"
+  },
+  {
+    "slug": "tr22x5-trapezoidal-tap-drill-size",
+    "threadSize": "Tr22 x 5",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "17.0 mm Drill / Bore",
+    "tapDrillInches": "0.6693 in",
+    "tapDrillMm": "17.00 mm",
+    "clearanceDrillNormal": "23.0 mm (0.9055 in)",
+    "clearanceDrillClose": "22.5 mm (0.8858 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr22 x 5 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy-duty C-clamps, press adjusters, and agricultural implement jacks. Pre-drill or bore to 17.0 mm (0.6693 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore or drill to 17.0 mm (43/64 in is 17.07 mm) prior to threading Tr22 x 5.",
+      "At 5.0 mm pitch, use a serial tap set or single-point thread on a lathe.",
+      "Apply extreme-pressure grease during final assembly to prevent flank galling."
+    ],
+    "amazonSearchTerm": "Tr22 x 5 trapezoidal tap"
+  },
+  {
+    "slug": "tr24x5-trapezoidal-tap-drill-size",
+    "threadSize": "Tr24 x 5",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "19.0 mm Drill / Bore",
+    "tapDrillInches": "0.7480 in",
+    "tapDrillMm": "19.00 mm",
+    "clearanceDrillNormal": "25.0 mm (0.9843 in)",
+    "clearanceDrillClose": "24.5 mm (0.9646 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr24 x 5 trapezoidal leadscrew thread per DIN 103, commonly specified for industrial screw jacks, heavy machine slides, and structural tensioners. Pre-drill or bore to 19.0 mm (0.7480 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "A 19.0 mm bore or drill (3/4 in is 19.05 mm) matches DIN 103 Tr24 x 5 accurately.",
+      "Use a 3/4 in US drill bit (19.05 mm) as a direct shop equivalent in bronze or steel.",
+      "Break chips every quarter turn and flood flutes with straight mineral cutting oil."
+    ],
+    "amazonSearchTerm": "Tr24 x 5 trapezoidal tap"
+  },
+  {
+    "slug": "tr26x5-trapezoidal-tap-drill-size",
+    "threadSize": "Tr26 x 5",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "21.0 mm Drill / Bore",
+    "tapDrillInches": "0.8268 in",
+    "tapDrillMm": "21.00 mm",
+    "clearanceDrillNormal": "27.0 mm (1.0630 in)",
+    "clearanceDrillClose": "26.5 mm (1.0433 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr26 x 5 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy woodworking vises, stamping press rams, and industrial valve actuators. Pre-drill or bore to 21.0 mm (0.8268 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 21.0 mm (53/64 in is 21.03 mm) on a lathe or rigid mill for Tr26 x 5.",
+      "Confirm 5.0 mm pitch carefully against Tr26 x 3 fine trapezoidal screws.",
+      "Chamfer both ends of through-nuts at 30 degrees to protect the lead threads."
+    ],
+    "amazonSearchTerm": "Tr26 x 5 trapezoidal tap"
+  },
+  {
+    "slug": "tr28x5-trapezoidal-tap-drill-size",
+    "threadSize": "Tr28 x 5",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "23.0 mm Drill / Bore",
+    "tapDrillInches": "0.9055 in",
+    "tapDrillMm": "23.00 mm",
+    "clearanceDrillNormal": "29.0 mm (1.1417 in)",
+    "clearanceDrillClose": "28.5 mm (1.1220 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr28 x 5 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy press screws, large gate valves, and industrial lifting columns. Pre-drill or bore to 23.0 mm (0.9055 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 23.0 mm (29/32 in is 23.02 mm) before cutting DIN 103 Tr28 x 5 internal threads.",
+      "Single-point threading with a 30-degree DIN 103 carbide insert gives superior finish at 28 mm.",
+      "Check flank fit with the mating spindle before unclamping the nut from the chuck."
+    ],
+    "amazonSearchTerm": "Tr28 x 5 trapezoidal tap"
+  },
+  {
+    "slug": "tr30x6-trapezoidal-tap-drill-size",
+    "threadSize": "Tr30 x 6",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "24.0 mm Drill / Bore",
+    "tapDrillInches": "0.9449 in",
+    "tapDrillMm": "24.00 mm",
+    "clearanceDrillNormal": "31.0 mm (1.2205 in)",
+    "clearanceDrillClose": "30.5 mm (1.2008 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr30 x 6 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy industrial jacks, foundry clamps, and large machine-tool feed drives. Pre-drill or bore to 24.0 mm (0.9449 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 24.0 mm (15/16 in is 23.81 mm) prior to threading DIN 103 Tr30 x 6.",
+      "At 6.0 mm pitch (3.0 mm thread height), take light spring passes on a lathe to avoid chatter.",
+      "Ensure adequate radial root clearance so the screw crest never bottoms out in the nut."
+    ],
+    "amazonSearchTerm": "Tr30 x 6 trapezoidal tap"
+  },
+  {
+    "slug": "tr32x6-trapezoidal-tap-drill-size",
+    "threadSize": "Tr32 x 6",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "26.0 mm Drill / Bore",
+    "tapDrillInches": "1.0236 in",
+    "tapDrillMm": "26.00 mm",
+    "clearanceDrillNormal": "33.0 mm (1.2992 in)",
+    "clearanceDrillClose": "32.5 mm (1.2795 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr32 x 6 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy press columns, sluice gates, and industrial platen adjusters. Pre-drill or bore to 26.0 mm (1.0236 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 26.0 mm (1-1/32 in is 26.19 mm) for DIN 103 Tr32 x 6 trapezoidal nuts.",
+      "Use a rigid boring bar and 30-degree trapezoidal insert rather than hand tapping at 32 mm.",
+      "Lubricate bronze-on-steel drives with lithium-complex EP2 grease."
+    ],
+    "amazonSearchTerm": "Tr32 x 6 trapezoidal tap"
+  },
+  {
+    "slug": "tr36x6-trapezoidal-tap-drill-size",
+    "threadSize": "Tr36 x 6",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "30.0 mm Drill / Bore",
+    "tapDrillInches": "1.1811 in",
+    "tapDrillMm": "30.00 mm",
+    "clearanceDrillNormal": "37.0 mm (1.4567 in)",
+    "clearanceDrillClose": "36.5 mm (1.4370 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr36 x 6 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy bridge jacks, industrial forging presses, and marine hatch actuators. Pre-drill or bore to 30.0 mm (1.1811 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 30.0 mm (1-3/16 in is 30.16 mm) prior to cutting DIN 103 Tr36 x 6.",
+      "Confirm 6.0 mm pitch against Tr36 x 3 fine pitch before machining.",
+      "De-burr internal thread start with a 30-degree chamfer tool to prevent thread rolling."
+    ],
+    "amazonSearchTerm": "Tr36 x 6 trapezoidal tap"
+  },
+  {
+    "slug": "tr40x7-trapezoidal-tap-drill-size",
+    "threadSize": "Tr40 x 7",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "33.0 mm Drill / Bore",
+    "tapDrillInches": "1.2992 in",
+    "tapDrillMm": "33.00 mm",
+    "clearanceDrillNormal": "41.0 mm (1.6142 in)",
+    "clearanceDrillClose": "40.5 mm (1.5945 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr40 x 7 trapezoidal leadscrew thread per DIN 103, commonly specified for heavy steel-mill screwdowns, large sluice valves, and hydraulic-press lock nuts. Pre-drill or bore to 33.0 mm (1.2992 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 33.0 mm (1-19/64 in is 32.94 mm) for DIN 103 Tr40 x 7.",
+      "At 7.0 mm pitch, alternate flank infeed (modified flank method) prevents insert chipping.",
+      "Verify pitch diameter with a master Tr40 x 7 screw gauge before assembly."
+    ],
+    "amazonSearchTerm": "Tr40 x 7 trapezoidal tap"
+  },
+  {
+    "slug": "tr50x8-trapezoidal-tap-drill-size",
+    "threadSize": "Tr50 x 8",
+    "system": "ISO Metric Trapezoidal (DIN 103)",
+    "tapDrill": "42.0 mm Drill / Bore",
+    "tapDrillInches": "1.6535 in",
+    "tapDrillMm": "42.00 mm",
+    "clearanceDrillNormal": "51.0 mm (2.0079 in)",
+    "clearanceDrillClose": "50.5 mm (1.9882 in)",
+    "engagementTarget": "80% trapezoidal flank engagement (metric leadscrew / vise)",
+    "summary": "Metric 30-degree Tr50 x 8 trapezoidal leadscrew thread per DIN 103, commonly specified for massive industrial screw jacks, dam-gate hoists, and heavy forging machinery. Pre-drill or bore to 42.0 mm (1.6535 in) prior to tapping or single-point threading.",
+    "guideNotes": [
+      "Bore to 42.0 mm (1-21/32 in is 42.07 mm) prior to single-point threading Tr50 x 8.",
+      "Take multiple light passes with heavy flood coolant to control heat on the 4.0 mm deep flanks.",
+      "Pair hardened 42CrMo4 spindles with aluminum-bronze nuts for maximum load capacity."
+    ],
+    "amazonSearchTerm": "Tr50 x 8 trapezoidal tap"
+  }
+]

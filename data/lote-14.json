@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "5-16-24-sae-an2-hydraulic-tap-drill-size",
+    "threadSize": "5/16-24 SAE ORB (-2)",
+    "system": "SAE J1926 O-Ring Boss (Dash -2)",
+    "tapDrill": "I Drill Bit (0.2720 in)",
+    "tapDrillInches": "0.2720 in",
+    "tapDrillMm": "6.91 mm",
+    "clearanceDrillNormal": "0.3438 in (8.73 mm)",
+    "clearanceDrillClose": "0.3281 in (8.33 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 5/16-24 SAE ORB (-2) (Dash -2) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in compact aerospace hydraulic actuators, brake manifolds, and pressure-transducer ports. Drill with a I Drill Bit (0.2720 in) (0.2720 in / 6.91 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Machine the SAE J1926-1 O-ring spotface and 12-degree sealing chamfer at the port entrance.",
+      "A 6.9 mm drill bit (0.2717 in) is a close metric match to Letter I (0.2720 in).",
+      "Keep all aluminum or steel burrs out of the angled O-ring sealing seat."
+    ],
+    "amazonSearchTerm": "5/16-24 SAE O-Ring Boss port tap and counterbore"
+  },
+  {
+    "slug": "3-8-24-sae-an3-hydraulic-tap-drill-size",
+    "threadSize": "3/8-24 SAE ORB (-3)",
+    "system": "SAE J1926 O-Ring Boss (Dash -3)",
+    "tapDrill": "Q Drill Bit (0.3320 in)",
+    "tapDrillInches": "0.3320 in",
+    "tapDrillMm": "8.43 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 3/8-24 SAE ORB (-3) (Dash -3) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in racing brake calipers, hydraulic clutch cylinders, and compact fluid manifolds. Drill with a Q Drill Bit (0.3320 in) (0.3320 in / 8.43 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Do not confuse SAE J1926 straight-thread O-ring ports with tapered 1/8 NPT pipe fittings.",
+      "Use an SAE -3 port form cutter to machine the minor bore, O-ring gland, and spotface in one pass.",
+      "Lubricate the Viton or Buna-N O-ring lightly with system fluid before installing the fitting."
+    ],
+    "amazonSearchTerm": "3/8-24 SAE O-Ring Boss port tool"
+  },
+  {
+    "slug": "1-2-20-sae-an5-hydraulic-tap-drill-size",
+    "threadSize": "1/2-20 SAE ORB (-5)",
+    "system": "SAE J1926 O-Ring Boss (Dash -5)",
+    "tapDrill": "29/64 in Drill Bit",
+    "tapDrillInches": "0.4531 in",
+    "tapDrillMm": "11.51 mm",
+    "clearanceDrillNormal": "0.5312 in (13.49 mm)",
+    "clearanceDrillClose": "0.5156 in (13.10 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 1/2-20 SAE ORB (-5) (Dash -5) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in aerospace fuel systems, power-steering valves, and compact mobile hydraulics. Drill with a 29/64 in Drill Bit (0.4531 in / 11.51 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Note that -4, -6, -8, -10, and -12 SAE ports are listed separately; -5 uses 1/2-20 UNF threads.",
+      "An 11.5 mm drill (0.4528 in) matches 29/64 in (0.4531 in) within 0.0003 in.",
+      "Deburr the port mouth carefully so the O-ring is not sliced during fitting installation."
+    ],
+    "amazonSearchTerm": "1/2-20 SAE O-Ring Boss port tool"
+  },
+  {
+    "slug": "1-3-16-12-sae-an14-hydraulic-tap-drill-size",
+    "threadSize": "1-3/16-12 SAE ORB (-14)",
+    "system": "SAE J1926 O-Ring Boss (Dash -14)",
+    "tapDrill": "1-7/64 in Drill / Bore",
+    "tapDrillInches": "1.1094 in",
+    "tapDrillMm": "28.18 mm",
+    "clearanceDrillNormal": "1.2188 in (30.96 mm)",
+    "clearanceDrillClose": "1.2031 in (30.56 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 1-3/16-12 SAE ORB (-14) (Dash -14) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in heavy excavator valve banks, hydrostatic transmissions, and industrial hydraulic power units. Drill with a 1-7/64 in Drill / Bore (1.1094 in / 28.18 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Bore to 1.109 in (28.18 mm) and cut the SAE J1926 -14 O-ring chamfer squarely to the spotface.",
+      "Use a bottoming tap or CNC thread mill so the fitting threads in without bottoming on incomplete threads.",
+      "Flush hydraulic manifold passages thoroughly after tapping to prevent valve spool contamination."
+    ],
+    "amazonSearchTerm": "1-3/16-12 SAE O-Ring Boss tap"
+  },
+  {
+    "slug": "1-5-16-12-sae-an16-hydraulic-tap-drill-size",
+    "threadSize": "1-5/16-12 SAE ORB (-16)",
+    "system": "SAE J1926 O-Ring Boss (Dash -16)",
+    "tapDrill": "1-15/64 in Drill / Bore",
+    "tapDrillInches": "1.2344 in",
+    "tapDrillMm": "31.35 mm",
+    "clearanceDrillNormal": "1.3438 in (34.13 mm)",
+    "clearanceDrillClose": "1.3281 in (33.73 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 1-5/16-12 SAE ORB (-16) (Dash -16) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in high-flow hydraulic pumps, loader cylinders, and industrial manifold blocks. Drill with a 1-15/64 in Drill / Bore (1.2344 in / 31.35 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Bore to 1.234 in (31.35 mm) on a milling machine to ensure perpendicularity to the O-ring spotface.",
+      "Thread milling is strongly preferred over hand tapping at 1-5/16 in diameter.",
+      "Verify O-ring gland angle (15 degrees per SAE J1926-1) with a port contour gauge."
+    ],
+    "amazonSearchTerm": "1-5/16-12 SAE O-Ring Boss port tool"
+  },
+  {
+    "slug": "1-5-8-12-sae-an20-hydraulic-tap-drill-size",
+    "threadSize": "1-5/8-12 SAE ORB (-20)",
+    "system": "SAE J1926 O-Ring Boss (Dash -20)",
+    "tapDrill": "1-35/64 in Bore / Drill",
+    "tapDrillInches": "1.5469 in",
+    "tapDrillMm": "39.29 mm",
+    "clearanceDrillNormal": "1.6562 in (42.07 mm)",
+    "clearanceDrillClose": "1.6406 in (41.67 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 1-5/8-12 SAE ORB (-20) (Dash -20) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in large hydraulic suction/return manifolds, mining equipment, and marine thrusters. Drill with a 1-35/64 in Bore / Drill (1.5469 in / 39.29 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Bore to 1.547 in (39.29 mm) and machine the spotface flat within 0.002 in TIR for leak-free sealing.",
+      "Use a carbide thread mill with flood coolant in 6061-T6 aluminum or ductile iron manifolds.",
+      "Inspect the O-ring bevel for chatter marks that could cause high-pressure weeping."
+    ],
+    "amazonSearchTerm": "1-5/8-12 SAE O-Ring Boss port tool"
+  },
+  {
+    "slug": "1-7-8-12-sae-an24-hydraulic-tap-drill-size",
+    "threadSize": "1-7/8-12 SAE ORB (-24)",
+    "system": "SAE J1926 O-Ring Boss (Dash -24)",
+    "tapDrill": "1-51/64 in Bore / Drill",
+    "tapDrillInches": "1.7969 in",
+    "tapDrillMm": "45.64 mm",
+    "clearanceDrillNormal": "1.9062 in (48.42 mm)",
+    "clearanceDrillClose": "1.8906 in (48.02 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 1-7/8-12 SAE ORB (-24) (Dash -24) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in heavy earthmoving hydraulic reservoirs, press cylinders, and offshore winches. Drill with a 1-51/64 in Bore / Drill (1.7969 in / 45.64 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Bore to 1.797 in (45.64 mm) prior to CNC thread milling or single-point lathe threading.",
+      "Never use pipe tape or thread sealant on SAE J1926 O-ring boss ports; the O-ring provides 100% of the seal.",
+      "Torque locknut adjustable fittings to SAE J1926 specifications to avoid extruding the O-ring."
+    ],
+    "amazonSearchTerm": "1-7/8-12 SAE O-Ring Boss port tool"
+  },
+  {
+    "slug": "2-1-2-12-sae-an32-hydraulic-tap-drill-size",
+    "threadSize": "2-1/2-12 SAE ORB (-32)",
+    "system": "SAE J1926 O-Ring Boss (Dash -32)",
+    "tapDrill": "2-27/64 in Bore",
+    "tapDrillInches": "2.4219 in",
+    "tapDrillMm": "61.52 mm",
+    "clearanceDrillNormal": "2.5312 in (64.29 mm)",
+    "clearanceDrillClose": "2.5156 in (63.90 mm)",
+    "engagementTarget": "75% thread engagement (high-pressure hydraulic O-ring port)",
+    "summary": "High-pressure 2-1/2-12 SAE ORB (-32) (Dash -32) SAE J1926 / ISO 11926 straight-thread O-ring boss port used in extra-large hydraulic manifolds, steel-mill cylinders, and heavy marine hydraulic blocks. Drill with a 2-27/64 in Bore (2.4219 in / 61.52 mm) and counterbore the O-ring gland seat.",
+    "guideNotes": [
+      "Bore to 2.422 in (61.52 mm) on a CNC machining center or horizontal boring mill.",
+      "Use a multi-tooth 12 TPI carbide thread mill for accurate pitch diameter and burr-free crests.",
+      "Protect the machined O-ring chamfer with a plastic port plug immediately after inspection."
+    ],
+    "amazonSearchTerm": "2-1/2-12 SAE O-Ring Boss port tool"
+  },
+  {
+    "slug": "4-40-unjc-aerospace-tap-drill-size",
+    "threadSize": "#4-40 UNJC",
+    "system": "Aerospace UNJC (AS8879)",
+    "tapDrill": "#42 Drill Bit (0.0935 in)",
+    "tapDrillInches": "0.0935 in",
+    "tapDrillMm": "2.37 mm",
+    "clearanceDrillNormal": "0.1276 in (3.24 mm)",
+    "clearanceDrillClose": "0.1200 in (3.05 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision #4-40 UNJC (Aerospace UNJC (AS8879)) fastener thread utilized in aerospace avionics chassis, flight-control brackets, and high-fatigue defense hardware. The recommended tap drill is a #42 Drill Bit (0.0935 in) (0.0935 in / 2.37 mm).",
+    "guideNotes": [
+      "UNJC internal threads have a larger minimum minor diameter than standard #4-40 UNC to clear the external screw's controlled root radius.",
+      "Using a standard #43 drill (0.0890 in) can cause root interference with UNJC bolts; step up to #42 (0.0935 in).",
+      "Inspect with calibrated UNJC GO/NO-GO thread plug gauges per SAE AS8879."
+    ],
+    "amazonSearchTerm": "4-40 UNJC tap and #42 drill bit"
+  },
+  {
+    "slug": "6-32-unjc-aerospace-tap-drill-size",
+    "threadSize": "#6-32 UNJC",
+    "system": "Aerospace UNJC (AS8879)",
+    "tapDrill": "#34 Drill Bit (0.1110 in)",
+    "tapDrillInches": "0.1110 in",
+    "tapDrillMm": "2.82 mm",
+    "clearanceDrillNormal": "0.1536 in (3.90 mm)",
+    "clearanceDrillClose": "0.1460 in (3.71 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision #6-32 UNJC (Aerospace UNJC (AS8879)) fastener thread utilized in aircraft instrument panels, satellite structures, and vibration-critical aerospace mounts. The recommended tap drill is a #34 Drill Bit (0.1110 in) (0.1110 in / 2.82 mm).",
+    "guideNotes": [
+      "Step up from standard #36 (0.1065 in) to #34 (0.1110 in) to accommodate the larger UNJ root radius.",
+      "In titanium (Ti-6Al-4V) or Inconel, use a #33 drill (0.1130 in) and high-sulfur extreme-pressure oil.",
+      "Run spiral-flute carbide or cobalt taps in blind aerospace holes to prevent chip packing."
+    ],
+    "amazonSearchTerm": "6-32 UNJC tap and #34 drill bit"
+  },
+  {
+    "slug": "8-32-unjc-aerospace-tap-drill-size",
+    "threadSize": "#8-32 UNJC",
+    "system": "Aerospace UNJC (AS8879)",
+    "tapDrill": "#28 Drill Bit (0.1405 in)",
+    "tapDrillInches": "0.1405 in",
+    "tapDrillMm": "3.57 mm",
+    "clearanceDrillNormal": "0.1796 in (4.56 mm)",
+    "clearanceDrillClose": "0.1720 in (4.37 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision #8-32 UNJC (Aerospace UNJC (AS8879)) fastener thread utilized in airframe secondary structures, defense electronics enclosures, and turbine accessories. The recommended tap drill is a #28 Drill Bit (0.1405 in) (0.1405 in / 3.57 mm).",
+    "guideNotes": [
+      "Use a #28 drill (0.1405 in) instead of standard #29 (0.1360 in) to maintain full AS8879 minor-diameter clearance.",
+      "Verify minor diameter with a plain cylindrical pin gauge before tapping.",
+      "Use rigid synchronous tapping on CNC mills to protect thread flanks in aerospace aluminum."
+    ],
+    "amazonSearchTerm": "8-32 UNJC tap and #28 drill bit"
+  },
+  {
+    "slug": "10-32-unjf-aerospace-tap-drill-size",
+    "threadSize": "#10-32 UNJF",
+    "system": "Aerospace UNJF (AS8879)",
+    "tapDrill": "#20 Drill Bit (0.1610 in)",
+    "tapDrillInches": "0.1610 in",
+    "tapDrillMm": "4.09 mm",
+    "clearanceDrillNormal": "0.2056 in (5.22 mm)",
+    "clearanceDrillClose": "0.1980 in (5.03 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision #10-32 UNJF (Aerospace UNJF (AS8879)) fastener thread utilized in primary airframe structural joints, jet-engine brackets, and motorsport suspension rod ends. The recommended tap drill is a #20 Drill Bit (0.1610 in) (0.1610 in / 4.09 mm).",
+    "guideNotes": [
+      "UNJF is the flagship aerospace fine thread; use a #20 drill (0.1610 in) rather than standard #21 (0.1590 in).",
+      "In 4130 chromoly or 17-4PH stainless steel, a #19 drill (0.1660 in) prevents tap galling while staying within AS8879 limits.",
+      "Never substitute standard #10-32 UNF taps when AS8879 UNJF class 3B is specified on the blueprint."
+    ],
+    "amazonSearchTerm": "10-32 UNJF tap and #20 drill bit"
+  },
+  {
+    "slug": "1-4-28-unjf-aerospace-tap-drill-size",
+    "threadSize": "1/4-28 UNJF",
+    "system": "Aerospace UNJF (AS8879)",
+    "tapDrill": "#2 Drill Bit (0.2210 in)",
+    "tapDrillInches": "0.2210 in",
+    "tapDrillMm": "5.61 mm",
+    "clearanceDrillNormal": "0.2812 in (7.14 mm)",
+    "clearanceDrillClose": "0.2656 in (6.75 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 1/4-28 UNJF (Aerospace UNJF (AS8879)) fastener thread utilized in aircraft structural fittings, helicopter rotor linkages, and race-car suspension clevises. The recommended tap drill is a #2 Drill Bit (0.2210 in) (0.2210 in / 5.61 mm).",
+    "guideNotes": [
+      "Step up from standard #3 (0.2130 in) to #2 (0.2210 in) so the controlled UNJF bolt root never binds.",
+      "A 5.6 mm drill (0.2205 in) is a virtually exact metric equivalent to #2 (0.2210 in).",
+      "Check class 3B pitch diameter with certified UNJF thread plug gauges."
+    ],
+    "amazonSearchTerm": "1/4-28 UNJF tap and #2 drill bit"
+  },
+  {
+    "slug": "5-16-24-unjf-aerospace-tap-drill-size",
+    "threadSize": "5/16-24 UNJF",
+    "system": "Aerospace UNJF (AS8879)",
+    "tapDrill": "J Drill Bit (0.2770 in)",
+    "tapDrillInches": "0.2770 in",
+    "tapDrillMm": "7.04 mm",
+    "clearanceDrillNormal": "0.3438 in (8.73 mm)",
+    "clearanceDrillClose": "0.3281 in (8.33 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 5/16-24 UNJF (Aerospace UNJF (AS8879)) fastener thread utilized in aerospace landing-gear brackets, turbine mounts, and high-stress racing chassis joints. The recommended tap drill is a J Drill Bit (0.2770 in) (0.2770 in / 7.04 mm).",
+    "guideNotes": [
+      "Use Letter J (0.2770 in) instead of standard Letter I (0.2720 in) to meet AS8879 minor-diameter tolerances.",
+      "In Inconel 718 or A286 superalloys, use Letter K (0.2810 in) and heavy chlorinated/sulfur cutting fluid.",
+      "Chamfer the entrance at 45 degrees to avoid raising a burr on the first thread."
+    ],
+    "amazonSearchTerm": "5/16-24 UNJF tap and Letter J drill bit"
+  },
+  {
+    "slug": "3-8-24-unjf-aerospace-tap-drill-size",
+    "threadSize": "3/8-24 UNJF",
+    "system": "Aerospace UNJF (AS8879)",
+    "tapDrill": "R Drill Bit (0.3390 in)",
+    "tapDrillInches": "0.3390 in",
+    "tapDrillMm": "8.61 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 3/8-24 UNJF (Aerospace UNJF (AS8879)) fastener thread utilized in aircraft engine mounts, flight-control bellcranks, and high-fatigue structural assemblies. The recommended tap drill is a R Drill Bit (0.3390 in) (0.3390 in / 8.61 mm).",
+    "guideNotes": [
+      "Step up from standard Letter Q (0.3320 in) to Letter R (0.3390 in) for AS8879 UNJF root clearance.",
+      "An 8.6 mm drill bit (0.3386 in) matches Letter R within 0.0004 in.",
+      "Use a rigid tapping head or CNC thread mill to guarantee perpendicularity."
+    ],
+    "amazonSearchTerm": "3/8-24 UNJF tap and Letter R drill bit"
+  },
+  {
+    "slug": "7-16-20-unjf-aerospace-tap-drill-size",
+    "threadSize": "7/16-20 UNJF",
+    "system": "Aerospace UNJF (AS8879)",
+    "tapDrill": "25/64 in Drill Bit",
+    "tapDrillInches": "0.3906 in",
+    "tapDrillMm": "9.92 mm",
+    "clearanceDrillNormal": "0.4688 in (11.91 mm)",
+    "clearanceDrillClose": "0.4531 in (11.51 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 7/16-20 UNJF (Aerospace UNJF (AS8879)) fastener thread utilized in airframe wing-attach fittings, aerospace actuators, and high-load motorsport uprights. The recommended tap drill is a 25/64 in Drill Bit (0.3906 in / 9.92 mm).",
+    "guideNotes": [
+      "Use 25/64 in (0.3906 in) or Letter X (0.3970 in) rather than standard W (0.3860 in) to clear the UNJF root radius.",
+      "A 10.0 mm drill bit (0.3937 in) sits squarely in the middle of the AS8879 minor-diameter tolerance band.",
+      "Lubricate heavily when tapping titanium or precipitation-hardened stainless steels."
+    ],
+    "amazonSearchTerm": "7/16-20 UNJF tap and 25/64 drill bit"
+  },
+  {
+    "slug": "1-2-20-unjf-aerospace-tap-drill-size",
+    "threadSize": "1/2-20 UNJF",
+    "system": "Aerospace UNJF (AS8879)",
+    "tapDrill": "29/64 in Drill Bit",
+    "tapDrillInches": "0.4531 in",
+    "tapDrillMm": "11.51 mm",
+    "clearanceDrillNormal": "0.5312 in (13.49 mm)",
+    "clearanceDrillClose": "0.5156 in (13.10 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 1/2-20 UNJF (Aerospace UNJF (AS8879)) fastener thread utilized in aerospace primary structural joints, missile airframes, and heavy racing suspension links. The recommended tap drill is a 29/64 in Drill Bit (0.4531 in / 11.51 mm).",
+    "guideNotes": [
+      "Use 29/64 in (0.4531 in / 11.51 mm) or 11.6 mm (0.4567 in) to ensure full AS8879 minor-diameter clearance.",
+      "Standard 29/64 in sits near the minimum minor diameter for UNJF; reaming to 0.456 in reduces tap wear in tough alloys.",
+      "Verify class 3B fit with calibrated UNJF GO/NO-GO gauges."
+    ],
+    "amazonSearchTerm": "1/2-20 UNJF tap and 29/64 drill bit"
+  },
+  {
+    "slug": "2-3-4-4-unc-tap-drill-size",
+    "threadSize": "2-3/4-4 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "2-1/2 in Bore",
+    "tapDrillInches": "2.5000 in",
+    "tapDrillMm": "63.50 mm",
+    "clearanceDrillNormal": "2.7812 in (70.64 mm)",
+    "clearanceDrillClose": "2.7656 in (70.25 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-3/4-4 UNC (Unified National Coarse (UNC)) fastener thread utilized in heavy structural anchor bolts, wind-turbine foundations, and large marine propulsion mounts. The recommended tap drill is a 2-1/2 in Bore (2.5000 in / 63.50 mm).",
+    "guideNotes": [
+      "At 2-3/4 in diameter and 4 TPI, bore to 2.500 in (63.50 mm) and single-point thread on a lathe or CNC mill.",
+      "Take progressive infeed passes with a 60-degree carbide threading insert to avoid tool deflection.",
+      "Check pitch diameter with thread wires or a calibrated 2-3/4-4 UNC plug gauge."
+    ],
+    "amazonSearchTerm": "2-3/4-4 UNC thread gauge"
+  },
+  {
+    "slug": "3-4-unc-tap-drill-size",
+    "threadSize": "3-4 UNC",
+    "system": "Unified National Coarse (UNC)",
+    "tapDrill": "2-3/4 in Bore",
+    "tapDrillInches": "2.7500 in",
+    "tapDrillMm": "69.85 mm",
+    "clearanceDrillNormal": "3.0312 in (76.99 mm)",
+    "clearanceDrillClose": "3.0156 in (76.60 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 3-4 UNC (Unified National Coarse (UNC)) fastener thread utilized in massive civil engineering anchorages, bridge bearings, and heavy forging press tie-rods. The recommended tap drill is a 2-3/4 in Bore (2.7500 in / 69.85 mm).",
+    "guideNotes": [
+      "Bore to 2.750 in (69.85 mm) prior to CNC thread milling or single-point lathe cutting.",
+      "Use heavy flood coolant and positive-rake carbide inserts to manage high cutting forces at 4 TPI.",
+      "Chamfer the entrance at 45 degrees deeper than 0.160 in to prevent thread-start burrs."
+    ],
+    "amazonSearchTerm": "3-4 UNC thread plug gauge"
+  },
+  {
+    "slug": "2-1-4-8-un-tap-drill-size",
+    "threadSize": "2-1/4-8 UN",
+    "system": "Unified Constant-Pitch (8-UN)",
+    "tapDrill": "2-1/8 in Bore",
+    "tapDrillInches": "2.1250 in",
+    "tapDrillMm": "53.97 mm",
+    "clearanceDrillNormal": "2.2812 in (57.94 mm)",
+    "clearanceDrillClose": "2.2656 in (57.55 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-1/4-8 UN (Unified Constant-Pitch (8-UN)) fastener thread utilized in high-pressure ASME pressure-vessel studs, refinery flange bolts, and steam-turbine casings. The recommended tap drill is a 2-1/8 in Bore (2.1250 in / 53.97 mm).",
+    "guideNotes": [
+      "The 8-UN constant-pitch series is standard across ASME B16.5 flanges above 1 in diameter.",
+      "Bore to 2.125 in (53.98 mm) and thread mill with an 8 TPI multi-form carbide cutter.",
+      "Use high-temperature anti-seize on alloy B7/B16 studs during final flange assembly."
+    ],
+    "amazonSearchTerm": "2-1/4-8 UN tap or thread mill"
+  },
+  {
+    "slug": "2-1-2-8-un-tap-drill-size",
+    "threadSize": "2-1/2-8 UN",
+    "system": "Unified Constant-Pitch (8-UN)",
+    "tapDrill": "2-3/8 in Bore",
+    "tapDrillInches": "2.3750 in",
+    "tapDrillMm": "60.32 mm",
+    "clearanceDrillNormal": "2.5312 in (64.29 mm)",
+    "clearanceDrillClose": "2.5156 in (63.90 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-1/2-8 UN (Unified Constant-Pitch (8-UN)) fastener thread utilized in petrochemical heat-exchanger flanges, high-pressure boiler heads, and heavy valve bonnets. The recommended tap drill is a 2-3/8 in Bore (2.3750 in / 60.32 mm).",
+    "guideNotes": [
+      "Bore to 2.375 in (60.33 mm) on a horizontal boring mill or CNC machining center.",
+      "Constant 8 TPI pitch maintains high clamping preload without excessive wrench torque.",
+      "Verify class 2B or 3B fit with calibrated 2-1/2-8 UN gauges before hydrotesting."
+    ],
+    "amazonSearchTerm": "2-1/2-8 UN thread mill"
+  },
+  {
+    "slug": "2-3-4-8-un-tap-drill-size",
+    "threadSize": "2-3/4-8 UN",
+    "system": "Unified Constant-Pitch (8-UN)",
+    "tapDrill": "2-5/8 in Bore",
+    "tapDrillInches": "2.6250 in",
+    "tapDrillMm": "66.67 mm",
+    "clearanceDrillNormal": "2.7812 in (70.64 mm)",
+    "clearanceDrillClose": "2.7656 in (70.25 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-3/4-8 UN (Unified Constant-Pitch (8-UN)) fastener thread utilized in large refinery reactor closures, subsea wellhead flanges, and power-plant turbine joints. The recommended tap drill is a 2-5/8 in Bore (2.6250 in / 66.67 mm).",
+    "guideNotes": [
+      "Bore to 2.625 in (66.68 mm) prior to single-point or thread-milling 8 TPI threads.",
+      "Keep radial runout under 0.001 in so large-diameter 8-UN studs start smoothly without cross-threading.",
+      "Deburr the top thread crest cleanly to protect stud coatings (PTFE or zinc-nickel)."
+    ],
+    "amazonSearchTerm": "2-3/4-8 UN thread gauge"
+  },
+  {
+    "slug": "3-8-un-tap-drill-size",
+    "threadSize": "3-8 UN",
+    "system": "Unified Constant-Pitch (8-UN)",
+    "tapDrill": "2-7/8 in Bore",
+    "tapDrillInches": "2.8750 in",
+    "tapDrillMm": "73.02 mm",
+    "clearanceDrillNormal": "3.0312 in (76.99 mm)",
+    "clearanceDrillClose": "3.0156 in (76.60 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 3-8 UN (Unified Constant-Pitch (8-UN)) fastener thread utilized in heavy pipeline blind flanges, nuclear containment fasteners, and large hydraulic cylinders. The recommended tap drill is a 2-7/8 in Bore (2.8750 in / 73.02 mm).",
+    "guideNotes": [
+      "Bore to 2.875 in (73.03 mm) before cutting 3-8 UN internal threads.",
+      "Single-point threading or helical CNC thread milling eliminates the huge torque of solid taps.",
+      "Confirm pitch carefully against coarse 3-4 UNC before machining."
+    ],
+    "amazonSearchTerm": "3-8 UN thread plug gauge"
+  },
+  {
+    "slug": "2-1-4-12-un-tap-drill-size",
+    "threadSize": "2-1/4-12 UN",
+    "system": "Unified Constant-Pitch (12-UN)",
+    "tapDrill": "2-11/64 in Bore",
+    "tapDrillInches": "2.1719 in",
+    "tapDrillMm": "55.17 mm",
+    "clearanceDrillNormal": "2.2812 in (57.94 mm)",
+    "clearanceDrillClose": "2.2656 in (57.55 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-1/4-12 UN (Unified Constant-Pitch (12-UN)) fastener thread utilized in heavy bearing locknuts, hydraulic cylinder gland caps, and aerospace actuator housings. The recommended tap drill is a 2-11/64 in Bore (2.1719 in / 55.17 mm).",
+    "guideNotes": [
+      "Bore to 2.172 in (55.17 mm) for 75% engagement in 2-1/4-12 UN.",
+      "Fine 12 TPI threads on a 2.25 in diameter resist vibration loosening without requiring large thread depth.",
+      "Use a multi-tooth 12 TPI thread mill for fast, burr-free production in alloy steel."
+    ],
+    "amazonSearchTerm": "2-1/4-12 UN thread mill"
+  },
+  {
+    "slug": "2-1-2-12-un-tap-drill-size",
+    "threadSize": "2-1/2-12 UN",
+    "system": "Unified Constant-Pitch (12-UN)",
+    "tapDrill": "2-27/64 in Bore",
+    "tapDrillInches": "2.4219 in",
+    "tapDrillMm": "61.52 mm",
+    "clearanceDrillNormal": "2.5312 in (64.29 mm)",
+    "clearanceDrillClose": "2.5156 in (63.90 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-1/2-12 UN (Unified Constant-Pitch (12-UN)) fastener thread utilized in hydraulic cylinder head glands, heavy spindle collars, and precision optical barrels. The recommended tap drill is a 2-27/64 in Bore (2.4219 in / 61.52 mm).",
+    "guideNotes": [
+      "Bore to 2.422 in (61.52 mm) on a lathe or CNC mill before threading 2-1/2-12 UN.",
+      "Maintain sharp insert edges to avoid work-hardening 4140 pre-hardened steel cylinder caps.",
+      "Apply molybdenum anti-seize on steel-to-steel gland threads to prevent galling."
+    ],
+    "amazonSearchTerm": "2-1/2-12 UN thread gauge"
+  },
+  {
+    "slug": "2-1-4-16-un-tap-drill-size",
+    "threadSize": "2-1/4-16 UN",
+    "system": "Unified Constant-Pitch (16-UN)",
+    "tapDrill": "2-3/16 in Bore",
+    "tapDrillInches": "2.1875 in",
+    "tapDrillMm": "55.56 mm",
+    "clearanceDrillNormal": "2.2812 in (57.94 mm)",
+    "clearanceDrillClose": "2.2656 in (57.55 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-1/4-16 UN (Unified Constant-Pitch (16-UN)) fastener thread utilized in precision adjusting collars, large optical lens mounts, and thin-wall hydraulic sleeves. The recommended tap drill is a 2-3/16 in Bore (2.1875 in / 55.56 mm).",
+    "guideNotes": [
+      "Bore to 2.188 in (55.56 mm) prior to cutting 16 TPI constant-pitch threads.",
+      "The shallow 16 TPI thread height preserves wall thickness on thin tubular housings.",
+      "Support thin-walled parts with a soft-jaw collet or expanding mandrel to prevent out-of-round distortion."
+    ],
+    "amazonSearchTerm": "2-1/4-16 UN thread gauge"
+  },
+  {
+    "slug": "2-1-2-16-un-tap-drill-size",
+    "threadSize": "2-1/2-16 UN",
+    "system": "Unified Constant-Pitch (16-UN)",
+    "tapDrill": "2-7/16 in Bore",
+    "tapDrillInches": "2.4375 in",
+    "tapDrillMm": "61.91 mm",
+    "clearanceDrillNormal": "2.5312 in (64.29 mm)",
+    "clearanceDrillClose": "2.5156 in (63.90 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 2-1/2-16 UN (Unified Constant-Pitch (16-UN)) fastener thread utilized in telescoping instrument tubes, large filter housings, and precision bearing retainers. The recommended tap drill is a 2-7/16 in Bore (2.4375 in / 61.91 mm).",
+    "guideNotes": [
+      "Bore to 2.438 in (61.91 mm) for clean 16 TPI thread engagement.",
+      "Take a light spring pass at the end of single-point threading to eliminate deflection taper.",
+      "Verify thread fit with a calibrated 2-1/2-16 UN ring or plug gauge."
+    ],
+    "amazonSearchTerm": "2-1/2-16 UN thread gauge"
+  },
+  {
+    "slug": "1-4-40-uns-tap-drill-size",
+    "threadSize": "1/4-40 UNS",
+    "system": "Unified Special (UNS)",
+    "tapDrill": "#16 Drill Bit (0.1770 in) / 7/32 in",
+    "tapDrillInches": "0.2188 in",
+    "tapDrillMm": "5.56 mm",
+    "clearanceDrillNormal": "0.2812 in (7.14 mm)",
+    "clearanceDrillClose": "0.2656 in (6.75 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 1/4-40 UNS (Unified Special (UNS)) fastener thread utilized in model steam engine fittings, precision micrometer barrels, and optical collimator tubes. The recommended tap drill is a #16 Drill Bit (0.1770 in) / 7/32 in (0.2188 in / 5.56 mm).",
+    "guideNotes": [
+      "Check carefully: 1/4-40 UNS uses a 7/32 in (0.2188 in / 5.56 mm) tap drill (not #16; 0.250 - 0.032 = 0.218 in).",
+      "A 5.6 mm drill bit (0.2205 in) works smoothly in brass and 303 stainless optical components.",
+      "Use a tailstock die/tap holder on a lathe so the ultra-fine 40 TPI lead starts without cross-threading."
+    ],
+    "amazonSearchTerm": "1/4-40 UNS tap and 7/32 drill bit"
+  },
+  {
+    "slug": "3-8-40-uns-tap-drill-size",
+    "threadSize": "3/8-40 UNS",
+    "system": "Unified Special (UNS)",
+    "tapDrill": "11/32 in Drill Bit",
+    "tapDrillInches": "0.3438 in",
+    "tapDrillMm": "8.73 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 3/8-40 UNS (Unified Special (UNS)) fastener thread utilized in laser-diode mounts, coaxial RF connector bulkheads, and fine-pitch optical adjusters. The recommended tap drill is a 11/32 in Drill Bit (0.3438 in / 8.73 mm).",
+    "guideNotes": [
+      "An 11/32 in drill bit (0.3438 in / 8.73 mm) yields ~75% engagement for 40 TPI on a 3/8 in diameter.",
+      "An 8.8 mm drill (0.3465 in) is an ideal alternative in tough stainless steel RF housings.",
+      "Start with a plug tap guided by a precision bushing to protect the delicate 0.025 in pitch."
+    ],
+    "amazonSearchTerm": "3/8-40 UNS tap and 11/32 drill bit"
+  },
+  {
+    "slug": "1-2-40-uns-tap-drill-size",
+    "threadSize": "1/2-40 UNS",
+    "system": "Unified Special (UNS)",
+    "tapDrill": "15/32 in Drill Bit",
+    "tapDrillInches": "0.4688 in",
+    "tapDrillMm": "11.91 mm",
+    "clearanceDrillNormal": "0.5312 in (13.49 mm)",
+    "clearanceDrillClose": "0.5156 in (13.10 mm)",
+    "engagementTarget": "75% thread engagement (precision / aerospace / specialty)",
+    "summary": "Precision 1/2-40 UNS (Unified Special (UNS)) fastener thread utilized in optical lens cells, precision microscope focus sleeves, and RF waveguide adapters. The recommended tap drill is a 15/32 in Drill Bit (0.4688 in / 11.91 mm).",
+    "guideNotes": [
+      "A 15/32 in drill bit (0.4688 in / 11.91 mm) matches the 0.4675 in ideal tap drill for 1/2-40 UNS.",
+      "A 12.0 mm drill bit (0.4724 in) provides slightly lower torque in 304 stainless steel.",
+      "Keep cutting oil clean and avoid any lateral pressure on the tap wrench."
+    ],
+    "amazonSearchTerm": "1/2-40 UNS tap and 15/32 drill bit"
+  }
+]

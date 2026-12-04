@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "m10x1-0-spark-plug-tap-drill-size",
+    "threadSize": "M10 x 1.0 Spark Plug",
+    "system": "Automotive Spark Plug (ISO 28741)",
+    "tapDrill": "9 mm Drill / Bore",
+    "tapDrillInches": "0.3543 in",
+    "tapDrillMm": "9.00 mm",
+    "clearanceDrillNormal": "11.5 mm (0.4528 in)",
+    "clearanceDrillClose": "10.8 mm (0.4252 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M10 x 1.0 Spark Plug (Automotive Spark Plug (ISO 28741)) metric thread engineered for modern small-displacement motorcycle engines, chainsaws, trimmers, and compact 4-stroke cylinder heads. Pre-drill or bore to 9 mm (0.3543 in) before cutting threads.",
+    "guideNotes": [
+      "Use a 9.0 mm drill bit (closest US bit: 23/64 in at 9.13 mm) when threading new cylinder heads or installing M10 x 1.0 thread inserts.",
+      "Pack tap flutes with heavy wheel-bearing grease when chasing threads on an assembled engine to trap aluminum shavings.",
+      "Spotface the gasket seat flat and perpendicular to the bore so the spark plug crush washer seals compression."
+    ],
+    "amazonSearchTerm": "M10 x 1.0 spark plug thread chaser tap"
+  },
+  {
+    "slug": "m12x1-25-spark-plug-tap-drill-size",
+    "threadSize": "M12 x 1.25 Spark Plug",
+    "system": "Automotive Spark Plug (ISO 28741)",
+    "tapDrill": "10.8 mm Drill / Bore",
+    "tapDrillInches": "0.4252 in",
+    "tapDrillMm": "10.80 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "12.8 mm (0.5039 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M12 x 1.25 Spark Plug (Automotive Spark Plug (ISO 28741)) metric thread engineered for modern automotive DOHC cylinder heads, sportbikes, ATVs, and marine outboard engines. Pre-drill or bore to 10.8 mm (0.4252 in) before cutting threads.",
+    "guideNotes": [
+      "A 10.8 mm drill bit (27/64 in is 10.72 mm) is the standard tap drill for M12 x 1.25 spark plug ports.",
+      "For repairing stripped M12 x 1.25 heads with solid inserts (Time-Sert / Helicoil), use the kit's dedicated step drill instead.",
+      "Apply a tiny amount of nickel anti-seize only if permitted by the plug manufacturer, as plating affects torque."
+    ],
+    "amazonSearchTerm": "M12 x 1.25 spark plug thread repair kit"
+  },
+  {
+    "slug": "m14x1-25-spark-plug-tap-drill-size",
+    "threadSize": "M14 x 1.25 Spark Plug",
+    "system": "Automotive Spark Plug (ISO 1919)",
+    "tapDrill": "12.8 mm Drill / Bore",
+    "tapDrillInches": "0.5039 in",
+    "tapDrillMm": "12.80 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "14.8 mm (0.5827 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M14 x 1.25 Spark Plug (Automotive Spark Plug (ISO 1919)) metric thread engineered for classic and modern V8/V6 automotive cylinder heads, lawn mowers, and generator engines. Pre-drill or bore to 12.8 mm (0.5039 in) before cutting threads.",
+    "guideNotes": [
+      "A 12.8 mm drill bit (1/2 in is 12.70 mm) is the standard pre-tap hole for M14 x 1.25 spark plug ports.",
+      "Use a piloted back-tap thread chaser when cleaning carbon-fouled threads in cast-iron or aluminum heads.",
+      "Verify whether the head uses a flat gasket seat or a 60-degree conical taper seat before machining."
+    ],
+    "amazonSearchTerm": "M14 x 1.25 spark plug back tap chaser"
+  },
+  {
+    "slug": "m18x1-5-o2-sensor-spark-plug-tap-drill-size",
+    "threadSize": "M18 x 1.5 O2 Sensor / Spark Plug",
+    "system": "Automotive Exhaust & Plug (ISO 8434)",
+    "tapDrill": "16.5 mm Drill / Bore",
+    "tapDrillInches": "0.6496 in",
+    "tapDrillMm": "16.50 mm",
+    "clearanceDrillNormal": "19.5 mm (0.7677 in)",
+    "clearanceDrillClose": "18.8 mm (0.7402 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M18 x 1.5 O2 Sensor / Spark Plug (Automotive Exhaust & Plug (ISO 8434)) metric thread engineered for exhaust oxygen (lambda) sensor bungs, wideband AFR weld bungs, and heavy industrial spark plugs. Pre-drill or bore to 16.5 mm (0.6496 in) before cutting threads.",
+    "guideNotes": [
+      "Drill or bore to 16.5 mm (21/32 in is 16.67 mm) when tapping custom exhaust collector bungs for M18 x 1.5 O2 sensors.",
+      "High exhaust heat causes stainless O2 sensors to gall; always chase bung threads with an M18 x 1.5 chaser before installing a new sensor.",
+      "Apply copper or nickel high-temp anti-seize sparingly to the sensor threads, keeping it away from the sensor tip."
+    ],
+    "amazonSearchTerm": "M18 x 1.5 O2 sensor thread chaser"
+  },
+  {
+    "slug": "m12x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M12 x 1.5 Conduit",
+    "system": "Metric Electrical Conduit (EN 60423)",
+    "tapDrill": "10.5 mm Drill / Bore",
+    "tapDrillInches": "0.4134 in",
+    "tapDrillMm": "10.50 mm",
+    "clearanceDrillNormal": "13.5 mm (0.5315 in)",
+    "clearanceDrillClose": "12.8 mm (0.5039 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M12 x 1.5 Conduit (Metric Electrical Conduit (EN 60423)) metric thread engineered for compact sensor cable glands, miniature junction boxes, and industrial automation enclosures. Pre-drill or bore to 10.5 mm (0.4134 in) before cutting threads.",
+    "guideNotes": [
+      "For direct tapping into thick cast-aluminum housings, drill 10.5 mm (27/64 in is 10.72 mm); for locknut knockouts, punch 12.2 mm.",
+      "EN 60423 conduit threads standardize on a 1.5 mm pitch across all diameters from M12 to M63.",
+      "Deburr enclosure entry holes to protect cable jackets from chafing."
+    ],
+    "amazonSearchTerm": "M12 x 1.5 cable gland tap"
+  },
+  {
+    "slug": "m16x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M16 x 1.5 Conduit",
+    "system": "Metric Electrical Conduit (EN 60423)",
+    "tapDrill": "14.5 mm Drill / Bore",
+    "tapDrillInches": "0.5709 in",
+    "tapDrillMm": "14.50 mm",
+    "clearanceDrillNormal": "17.5 mm (0.6890 in)",
+    "clearanceDrillClose": "16.8 mm (0.6614 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M16 x 1.5 Conduit (Metric Electrical Conduit (EN 60423)) metric thread engineered for standard M16 industrial cable glands, proximity-switch housings, and control-panel entries. Pre-drill or bore to 14.5 mm (0.5709 in) before cutting threads.",
+    "guideNotes": [
+      "Drill 14.5 mm (37/64 in is 14.68 mm) when tapping direct entry ports; punch 16.2 mm clearance holes when using locknuts.",
+      "Verify 1.5 mm conduit pitch carefully against coarse M16 x 2.0 mechanical fasteners.",
+      "Use a spiral-point tap in aluminum enclosures for clean, burr-free threads."
+    ],
+    "amazonSearchTerm": "M16 x 1.5 conduit tap and 14.5mm drill"
+  },
+  {
+    "slug": "m20x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M20 x 1.5 Conduit",
+    "system": "Metric Electrical Conduit (EN 60423)",
+    "tapDrill": "18.5 mm Drill / Bore",
+    "tapDrillInches": "0.7283 in",
+    "tapDrillMm": "18.50 mm",
+    "clearanceDrillNormal": "21.5 mm (0.8465 in)",
+    "clearanceDrillClose": "20.8 mm (0.8189 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M20 x 1.5 Conduit (Metric Electrical Conduit (EN 60423)) metric thread engineered for the most common European/IEC electrical junction-box gland size, motor terminal boxes, and explosion-proof enclosures. Pre-drill or bore to 18.5 mm (0.7283 in) before cutting threads.",
+    "guideNotes": [
+      "Drill 18.5 mm (47/64 in is 18.65 mm) for direct M20 x 1.5 tapping, or punch 20.2 mm for through-hole locknut glands.",
+      "M20 x 1.5 is the metric successor to PG13.5 and 1/2 in NPT in modern IEC electrical panels.",
+      "Ensure at least 5 full threads of engagement on flameproof/Ex-d enclosures."
+    ],
+    "amazonSearchTerm": "M20 x 1.5 conduit tap and 18.5mm drill"
+  },
+  {
+    "slug": "m75x1-5-metric-conduit-tap-drill-size",
+    "threadSize": "M75 x 1.5 Conduit",
+    "system": "Metric Electrical Conduit (EN 60423)",
+    "tapDrill": "73.5 mm Drill / Bore",
+    "tapDrillInches": "2.8937 in",
+    "tapDrillMm": "73.50 mm",
+    "clearanceDrillNormal": "76.5 mm (3.0118 in)",
+    "clearanceDrillClose": "75.8 mm (2.9843 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M75 x 1.5 Conduit (Metric Electrical Conduit (EN 60423)) metric thread engineered for heavy industrial switchgear cabinets, large VFD power-cable glands, and marine bulkheads. Pre-drill or bore to 73.5 mm (2.8937 in) before cutting threads.",
+    "guideNotes": [
+      "Note that M25, M32, M40, M50, and M63 are listed separately; M75 x 1.5 is the largest standard EN 60423 size.",
+      "Bore to 73.5 mm (2.8937 in) for direct tapping or punch 75.3 mm for locknut mounting.",
+      "Use CNC thread milling with a 1.5 mm pitch cutter for thick cast enclosures."
+    ],
+    "amazonSearchTerm": "M75 cable gland"
+  },
+  {
+    "slug": "1-2-28-unef-muzzle-tap-drill-size",
+    "threadSize": "1/2-28 UNEF (9mm / .223 Muzzle)",
+    "system": "Gunsmithing Muzzle Thread (SAAMI)",
+    "tapDrill": "15/32 in Drill Bit (0.4688 in)",
+    "tapDrillInches": "0.4688 in",
+    "tapDrillMm": "11.91 mm",
+    "clearanceDrillNormal": "0.5312 in (13.49 mm)",
+    "clearanceDrillClose": "0.5156 in (13.10 mm)",
+    "engagementTarget": "75% thread engagement (concentric firearm muzzle device)",
+    "summary": "Industry-standard muzzle thread for .22 LR, .223 Rem / 5.56 NATO, and 9mm Luger barrels and compensators. Drill with a 15/32 in bit (0.4688 in / 11.91 mm) and ream to 0.471 in for concentric muzzle devices.",
+    "guideNotes": [
+      "Always indicate off the rifle bore with a precision range rod rather than the outer barrel contour to prevent baffle strikes.",
+      "Machine a clean 90-degree shoulder behind the threads so flash hiders and suppressors square up reliably.",
+      "Use a piloted 1/2-28 alignment starter (TAT) if threading manually with a die."
+    ],
+    "amazonSearchTerm": "1/2-28 UNEF tap and 15/32 drill bit"
+  },
+  {
+    "slug": "5-8-24-unef-muzzle-tap-drill-size",
+    "threadSize": "5/8-24 UNEF (.308 / 6.5 Muzzle)",
+    "system": "Gunsmithing Muzzle Thread (SAAMI)",
+    "tapDrill": "37/64 in Drill Bit (0.5781 in)",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "75% thread engagement (.30 caliber / 7.62mm muzzle device)",
+    "summary": "Standard muzzle thread for .308 Win / 7.62 NATO, .300 Blackout, and 6.5 Creedmoor barrels and suppressor mounts. Use a 37/64 in drill bit (0.5781 in / 14.68 mm) or 14.7 mm bit.",
+    "guideNotes": [
+      "Single-point threading between centers on a lathe guarantees true bore-to-thread concentricity.",
+      "Include a small thread-relief undercut at the shoulder so muzzle brakes seat flush without binding.",
+      "Verify pitch diameter with a calibrated 5/8-24 UNEF Class 3A/3B gauge."
+    ],
+    "amazonSearchTerm": "5/8-24 UNEF tap and 37/64 drill bit"
+  },
+  {
+    "slug": "11-16-24-unef-muzzle-tap-drill-size",
+    "threadSize": "11/16-24 UNEF (.450 / Big-Bore Muzzle)",
+    "system": "Gunsmithing Muzzle Thread (SAAMI)",
+    "tapDrill": "41/64 in Drill Bit (0.6406 in)",
+    "tapDrillInches": "0.6406 in",
+    "tapDrillMm": "16.27 mm",
+    "clearanceDrillNormal": "0.7188 in (18.26 mm)",
+    "clearanceDrillClose": "0.7031 in (17.86 mm)",
+    "engagementTarget": "75% thread engagement (big-bore rifle muzzle brake)",
+    "summary": "Big-bore muzzle thread used on .450 Bushmaster, .458 SOCOM, and .45-70 Government barrels where 5/8-24 leaves walls too thin. Drill with a 41/64 in bit (0.6406 in / 16.27 mm).",
+    "guideNotes": [
+      "Confirm at least 0.080 in radial barrel wall thickness between the bore groove diameter and the 0.641 in minor diameter.",
+      "Machine a square shoulder at least 0.750 in OD for proper muzzle brake indexing.",
+      "Apply high-temp nickel anti-seize on stainless barrel threads."
+    ],
+    "amazonSearchTerm": "11/16-24 UNEF tap and 41/64 drill bit"
+  },
+  {
+    "slug": "9-16-24-unef-muzzle-tap-drill-size",
+    "threadSize": "9/16-24 UNEF (FAL / .40 Muzzle)",
+    "system": "Gunsmithing Muzzle Thread (SAAMI)",
+    "tapDrill": "33/64 in Drill Bit (0.5156 in)",
+    "tapDrillInches": "0.5156 in",
+    "tapDrillMm": "13.10 mm",
+    "clearanceDrillNormal": "0.5938 in (15.08 mm)",
+    "clearanceDrillClose": "0.5781 in (14.68 mm)",
+    "engagementTarget": "75% thread engagement (medium-contour rifle / .40 cal muzzle)",
+    "summary": "Specialty muzzle thread found on FN FAL rifles, .40 S&W pistol-caliber carbines, and medium-contour barrels too thin for 5/8-24. Use a 33/64 in drill bit (0.5156 in / 13.10 mm).",
+    "guideNotes": [
+      "Check whether the host rifle requires right-hand (RH) or left-hand (LH) 9/16-24 threads before cutting.",
+      "A 13.2 mm drill bit (0.5197 in) works smoothly in 4140 and 416R barrel steels.",
+      "Deburr the crown carefully after threading so accuracy is unaffected."
+    ],
+    "amazonSearchTerm": "9/16-24 UNEF tap and 33/64 drill bit"
+  },
+  {
+    "slug": "m14x1-0-lh-ak47-muzzle-tap-drill-size",
+    "threadSize": "M14 x 1.0 LH (AK-47 Muzzle)",
+    "system": "Metric Left-Hand Muzzle Thread",
+    "tapDrill": "13 mm Drill / Bore",
+    "tapDrillInches": "0.5118 in",
+    "tapDrillMm": "13.00 mm",
+    "clearanceDrillNormal": "15.5 mm (0.6102 in)",
+    "clearanceDrillClose": "14.8 mm (0.5827 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M14 x 1.0 LH (AK-47 Muzzle) (Metric Left-Hand Muzzle Thread) metric thread engineered for AK-47 / AKM 7.62x39mm rifle barrels and slant-brake muzzle attachments. Pre-drill or bore to 13 mm (0.5118 in) before cutting threads.",
+    "guideNotes": [
+      "This is a LEFT-HAND (reverse) thread: turn the tap counter-clockwise to advance into the brake or adapter.",
+      "Use a 13.0 mm drill bit (33/64 in is 13.10 mm) prior to cutting M14 x 1.0 LH threads.",
+      "Machine the front detent notch on the brake collar so the spring-loaded front-sight pin locks it in place."
+    ],
+    "amazonSearchTerm": "M14 x 1.0 LH left hand tap and 13mm drill"
+  },
+  {
+    "slug": "m13-5x1-0-lh-pistol-muzzle-tap-drill-size",
+    "threadSize": "M13.5 x 1.0 LH (9mm Metric Muzzle)",
+    "system": "Metric Left-Hand Pistol Thread",
+    "tapDrill": "12.5 mm Drill / Bore",
+    "tapDrillInches": "0.4921 in",
+    "tapDrillMm": "12.50 mm",
+    "clearanceDrillNormal": "15 mm (0.5906 in)",
+    "clearanceDrillClose": "14.3 mm (0.5630 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M13.5 x 1.0 LH (9mm Metric Muzzle) (Metric Left-Hand Pistol Thread) metric thread engineered for European 9mm pistol barrels (SIG Sauer, HK, Glock metric) and suppressor pistons. Pre-drill or bore to 12.5 mm (0.4921 in) before cutting threads.",
+    "guideNotes": [
+      "Turn counter-clockwise to cut: M13.5 x 1.0 LH is left-hand threaded so recoil impulses tighten the suppressor.",
+      "Use a 12.5 mm drill bit (31/64 in is 12.30 mm) and include an internal O-ring counterbore at the thread entrance.",
+      "Verify piston thread pitch carefully so M13.5 x 1.0 LH is not forced onto 1/2-28 RH barrels."
+    ],
+    "amazonSearchTerm": "M13.5 x 1.0 LH tap and 12.5mm drill"
+  },
+  {
+    "slug": "1-2-20-sae-45-flare-tap-drill-size",
+    "threadSize": "1/2-20 SAE 45-Deg Flare (1/4 Tube)",
+    "system": "SAE J512 Refrigeration Flare",
+    "tapDrill": "29/64 in Drill Bit (0.4531 in)",
+    "tapDrillInches": "0.4531 in",
+    "tapDrillMm": "11.51 mm",
+    "clearanceDrillNormal": "0.5312 in (13.49 mm)",
+    "clearanceDrillClose": "0.5156 in (13.10 mm)",
+    "engagementTarget": "75% thread engagement (HVAC / automotive fuel & brake flare)",
+    "summary": "Used on 1/4 in OD copper/steel tubing 45-degree SAE flare nuts and manifold blocks (note: male fittings carry the thread, while female flare nuts use 29/64 in / 11.5 mm).",
+    "guideNotes": [
+      "Do not confuse 45-degree SAE refrigeration flares with 37-degree AN/JIC hydraulic flares.",
+      "Use brass or plated-steel flare nuts in HVAC applications to resist moisture corrosion.",
+      "Apply refrigerant-compatible thread lubricant only to the back of the flare and nut threads, never the sealing cone."
+    ],
+    "amazonSearchTerm": "1/2-20 UNF tap and 29/64 drill bit"
+  },
+  {
+    "slug": "5-8-18-sae-45-flare-tap-drill-size",
+    "threadSize": "5/8-18 SAE 45-Deg Flare (3/8 Tube)",
+    "system": "SAE J512 Refrigeration Flare",
+    "tapDrill": "37/64 in Drill Bit (0.5781 in)",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "75% thread engagement (HVAC mini-split / LP gas flare)",
+    "summary": "Standard 3/8 in OD tubing SAE 45-degree flare nut thread widely used on mini-split air conditioners, propane lines, and fuel blocks. Drill with a 37/64 in bit (0.5781 in / 14.68 mm).",
+    "guideNotes": [
+      "Mini-split HVAC lines use thick-wall refrigeration 45-degree flare nuts; confirm wall thickness before flaring.",
+      "A 14.5 mm or 14.7 mm metric drill matches 37/64 in cleanly in brass manifold bodies.",
+      "Torque with a digital flare-nut crowfoot wrench to prevent cracking brass nuts."
+    ],
+    "amazonSearchTerm": "5/8-18 UNF tap and 37/64 drill bit"
+  },
+  {
+    "slug": "3-4-16-sae-45-flare-tap-drill-size",
+    "threadSize": "3/4-16 SAE 45-Deg Flare (1/2 Tube)",
+    "system": "SAE J512 Refrigeration Flare",
+    "tapDrill": "11/16 in Drill Bit (0.6875 in)",
+    "tapDrillInches": "0.6875 in",
+    "tapDrillMm": "17.46 mm",
+    "clearanceDrillNormal": "0.7812 in (19.84 mm)",
+    "clearanceDrillClose": "0.7656 in (19.45 mm)",
+    "engagementTarget": "75% thread engagement (HVAC suction/liquid line & LP gas)",
+    "summary": "Standard 1/2 in OD tubing SAE 45-degree flare nut thread for commercial refrigeration, residential heat pumps, and propane regulators. Drill with an 11/16 in bit (0.6875 in / 17.46 mm).",
+    "guideNotes": [
+      "A 17.5 mm drill bit (0.6890 in) is an exact metric equivalent to 11/16 in.",
+      "Never mix 3/4-16 45-degree SAE fittings with 3/4-16 37-degree JIC fittings; their cone angles differ and will leak.",
+      "Pressure-test completed refrigeration joints with dry nitrogen before evacuating."
+    ],
+    "amazonSearchTerm": "3/4-16 UNF tap and 11/16 drill bit"
+  },
+  {
+    "slug": "7-8-14-sae-45-flare-tap-drill-size",
+    "threadSize": "7/8-14 SAE 45-Deg Flare (5/8 Tube)",
+    "system": "SAE J512 Refrigeration Flare",
+    "tapDrill": "13/16 in Drill Bit (0.8125 in)",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "0.9062 in (23.02 mm)",
+    "clearanceDrillClose": "0.8906 in (22.62 mm)",
+    "engagementTarget": "75% thread engagement (HVAC 5/8 suction line flare)",
+    "summary": "Standard 5/8 in OD tubing SAE 45-degree flare nut thread used on 3-ton to 5-ton split-system air conditioners and chillers. Use a 13/16 in drill bit (0.8125 in / 20.64 mm).",
+    "guideNotes": [
+      "A 20.5 mm drill bit (0.8071 in) or 20.6 mm bit matches 13/16 in cleanly.",
+      "Use a forged heavy-duty refrigeration flare nut rather than thin automotive fuel nuts.",
+      "Check the 45-degree sealing cone for scratches before tightening."
+    ],
+    "amazonSearchTerm": "7/8-14 UNF tap and 13/16 drill bit"
+  },
+  {
+    "slug": "1-1-16-14-uns-sae-45-flare-tap-drill-size",
+    "threadSize": "1-1/16-14 UNS SAE Flare (3/4 Tube)",
+    "system": "SAE J512 Refrigeration Flare",
+    "tapDrill": "1 in Drill Bit (1.0000 in)",
+    "tapDrillInches": "1.0000 in",
+    "tapDrillMm": "25.40 mm",
+    "clearanceDrillNormal": "1.0938 in (27.78 mm)",
+    "clearanceDrillClose": "1.0781 in (27.38 mm)",
+    "engagementTarget": "75% thread engagement (3/4 in HVAC suction flare)",
+    "summary": "Standard 3/4 in OD tubing SAE 45-degree flare nut thread (note: 14 TPI, unlike 3/4 JIC which uses 1-1/16-12). Use a 1.000 in (25.40 mm) drill bit.",
+    "guideNotes": [
+      "Double-check 14 TPI vs 12 TPI: 3/4 in 45-degree SAE flare is 1-1/16-14 UNS, whereas 3/4 in 37-degree JIC is 1-1/16-12 UN.",
+      "Use a 25.4 mm or 25.5 mm bore when machining custom brass refrigeration manifolds.",
+      "Back-wrench the manifold body to avoid twisting copper suction lines."
+    ],
+    "amazonSearchTerm": "1-1/16-14 UNS tap"
+  },
+  {
+    "slug": "7-16-20-schrader-valve-tap-drill-size",
+    "threadSize": "7/16-20 Schrader Service Port",
+    "system": "HVAC / Tire Access Valve (SAE J512)",
+    "tapDrill": "25/64 in Drill Bit (0.3906 in)",
+    "tapDrillInches": "0.3906 in",
+    "tapDrillMm": "9.92 mm",
+    "clearanceDrillNormal": "0.4688 in (11.91 mm)",
+    "clearanceDrillClose": "0.4531 in (11.51 mm)",
+    "engagementTarget": "75% thread engagement (HVAC gauge manifold / tire chuck)",
+    "summary": "External thread on standard 1/4 in SAE refrigeration service ports, A/C charging valves, and automotive tire stems; female manifold couplers use a 25/64 in (0.3906 in / 9.92 mm) tap drill.",
+    "guideNotes": [
+      "Note that the internal valve-core thread inside a Schrader stem is the tiny 0.210-36 UNS (5V1) thread.",
+      "A 10.0 mm drill bit (0.3937 in) works well when tapping brass A/C manifold gauge blocks.",
+      "Include a flat gasket recess inside female couplers so the core depressor seals against the rim."
+    ],
+    "amazonSearchTerm": "7/16-20 UNF tap and 25/64 drill bit"
+  },
+  {
+    "slug": "0-210-36-uns-schrader-core-tap-drill-size",
+    "threadSize": ".210-36 UNS (5V1 Valve Core)",
+    "system": "Tire & HVAC Valve Core (TRA 5V1)",
+    "tapDrill": "#12 Drill Bit (0.1890 in)",
+    "tapDrillInches": "0.1890 in",
+    "tapDrillMm": "4.80 mm",
+    "clearanceDrillNormal": "0.2280 in (5.79 mm)",
+    "clearanceDrillClose": "0.2210 in (5.61 mm)",
+    "engagementTarget": "75% thread engagement (Schrader valve core housing)",
+    "summary": "Specialized 5V1 internal thread (.210-36 UNS) found inside tire valve stems, bicycle Presta/Schrader adapters, and HVAC service ports. Use a #12 drill bit (0.1890 in / 4.80 mm).",
+    "guideNotes": [
+      "A 4.8 mm metric drill bit (0.1890 in) is an exact match for #12.",
+      "Counterbore the top of the stem to 0.213 in so the valve core seal ring seats cleanly.",
+      "Use a dedicated 4-way tire valve tap/chaser tool to clean damaged stem threads."
+    ],
+    "amazonSearchTerm": "tire valve core tap 5V1"
+  },
+  {
+    "slug": "0-885-14-ngo-cga540-oxygen-tap-drill-size",
+    "threadSize": ".885-14 NGO RH (CGA 540 Oxygen)",
+    "system": "Compressed Gas Cylinder (CGA V-1)",
+    "tapDrill": "13/16 in Drill Bit (0.8125 in)",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "0.9219 in (23.42 mm)",
+    "clearanceDrillClose": "0.9062 in (23.02 mm)",
+    "engagementTarget": "75% thread engagement (medical & industrial oxygen regulator)",
+    "summary": "Standard CGA 540 right-hand outlet thread (.885-14 NGO-RH-EXT) on industrial and medical oxygen cylinder valves. Female regulator nuts use a 13/16 in (0.8125 in / 20.64 mm) bore.",
+    "guideNotes": [
+      "NEVER apply oil, grease, or PTFE tape to CGA 540 oxygen threads—hydrocarbons can ignite spontaneously in high-pressure oxygen.",
+      "Verify the spherical brass nipple seat is completely free of nicks before tightening.",
+      "Confirm right-hand thread direction against left-hand fuel-gas fittings."
+    ],
+    "amazonSearchTerm": "CGA 540 oxygen nut and nipple"
+  },
+  {
+    "slug": "0-885-14-ngo-lh-cga510-acetylene-tap-drill-size",
+    "threadSize": ".885-14 NGO LH (CGA 510 Acetylene / LP)",
+    "system": "Compressed Gas Cylinder (CGA V-1)",
+    "tapDrill": "13/16 in Drill Bit (0.8125 in)",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "0.9219 in (23.42 mm)",
+    "clearanceDrillClose": "0.9062 in (23.02 mm)",
+    "engagementTarget": "75% thread engagement (POL propane / acetylene cylinder)",
+    "summary": "Left-hand internal POL thread (.885-14 NGO-LH-INT) inside standard BBQ propane tanks and industrial acetylene cylinders; male POL nuts thread counter-clockwise.",
+    "guideNotes": [
+      "Identified by the V-notch cut around the hex corners of the brass nut to signify left-hand fuel-gas threads.",
+      "Clean brass threads with a dry wire brush only; never use oil-based lubricants.",
+      "Leak-test every completed joint with approved bubble solution."
+    ],
+    "amazonSearchTerm": "CGA 510 POL propane fitting"
+  },
+  {
+    "slug": "0-965-14-ngo-rh-cga580-inert-tap-drill-size",
+    "threadSize": ".965-14 NGO RH (CGA 580 Argon / Nitrogen)",
+    "system": "Compressed Gas Cylinder (CGA V-1)",
+    "tapDrill": "57/64 in Drill Bit (0.8906 in)",
+    "tapDrillInches": "0.8906 in",
+    "tapDrillMm": "22.62 mm",
+    "clearanceDrillNormal": "1.0000 in (25.40 mm)",
+    "clearanceDrillClose": "0.9844 in (25.00 mm)",
+    "engagementTarget": "75% thread engagement (TIG/MIG shielding gas regulator)",
+    "summary": "Internal cylinder-valve outlet thread (.965-14 NGO-RH-INT) used on Argon, Helium, and Nitrogen tanks for TIG/MIG welding and HVAC purging. Tap drill is 57/64 in (0.8906 in / 22.62 mm).",
+    "guideNotes": [
+      "Unlike CGA 540 oxygen (male valve), CGA 580 inert gas valves have internal female threads in the valve body.",
+      "Inspect the brass bullet-nose sealing surface on the regulator stem before installing.",
+      "Do not use PTFE tape on CGA metal-to-metal cone seats."
+    ],
+    "amazonSearchTerm": "CGA 580 argon regulator nut"
+  },
+  {
+    "slug": "0-825-14-ngo-rh-cga320-co2-tap-drill-size",
+    "threadSize": ".825-14 NGO RH (CGA 320 CO2)",
+    "system": "Compressed Gas Cylinder (CGA V-1)",
+    "tapDrill": "3/4 in Drill Bit (0.7500 in)",
+    "tapDrillInches": "0.7500 in",
+    "tapDrillMm": "19.05 mm",
+    "clearanceDrillNormal": "0.8594 in (21.83 mm)",
+    "clearanceDrillClose": "0.8438 in (21.43 mm)",
+    "engagementTarget": "75% thread engagement (beverage & welding CO2 regulator)",
+    "summary": "Standard CGA 320 right-hand outlet thread (.825-14 NGO-RH-EXT) on carbon dioxide cylinders for draft-beer kegerators, aquariums, and MIG welding. Female nut bore is 3/4 in (0.7500 in / 19.05 mm).",
+    "guideNotes": [
+      "CGA 320 relies on a flat fiber or nylon washer between the flat valve face and regulator nut—always install a fresh washer.",
+      "A 19.0 mm bore (0.7480 in) matches 3/4 in closely in brass nuts.",
+      "Keep CO2 cylinders upright during operation so liquid CO2 does not enter the regulator."
+    ],
+    "amazonSearchTerm": "CGA 320 CO2 regulator nut and washer"
+  },
+  {
+    "slug": "3-8-16-camera-tripod-tap-drill-size",
+    "threadSize": "3/8-16 Camera Tripod Mount",
+    "system": "Photography & Cinema Rig (ISO 1222)",
+    "tapDrill": "5/16 in Drill Bit (0.3125 in)",
+    "tapDrillInches": "0.3125 in",
+    "tapDrillMm": "7.94 mm",
+    "clearanceDrillNormal": "0.4062 in (10.32 mm)",
+    "clearanceDrillClose": "0.3906 in (9.92 mm)",
+    "engagementTarget": "75% thread engagement (heavy tripod head / cinema cage)",
+    "summary": "Heavy-duty photography and cinema tripod mount thread (ISO 1222) used on fluid heads, quick-release plates, and microphone boom poles. Drill with a 5/16 in bit (0.3125 in / 7.94 mm).",
+    "guideNotes": [
+      "Note that 1/4-20 UNC is the standard small camera thread, while 3/8-16 UNC is the heavy studio mount size.",
+      "In 6061-T6 aluminum camera cages, pair 3/8-16 threads with stainless Helicoil inserts to prevent stripping.",
+      "Limit blind hole depth to 0.35 in on thin camera plates so the mounting screw does not bottom out."
+    ],
+    "amazonSearchTerm": "3/8-16 camera tripod tap and 5/16 drill bit"
+  },
+  {
+    "slug": "m39x0-75-leica-l39-lens-tap-drill-size",
+    "threadSize": "M39 x 0.75 (Leica / Enlarger Lens)",
+    "system": "Optical Lens Mount (L39 / Enlarger)",
+    "tapDrill": "38.2 mm Drill / Bore",
+    "tapDrillInches": "1.5039 in",
+    "tapDrillMm": "38.20 mm",
+    "clearanceDrillNormal": "40.5 mm (1.5945 in)",
+    "clearanceDrillClose": "39.8 mm (1.5669 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M39 x 0.75 (Leica / Enlarger Lens) (Optical Lens Mount (L39 / Enlarger)) metric thread engineered for Leica L39 rangefinder screw-mount lenses, darkroom enlarger boards, and RMS microscope adapters. Pre-drill or bore to 38.2 mm (1.5039 in) before cutting threads.",
+    "guideNotes": [
+      "Bore to 38.2 mm (1.5039 in) on a lathe before single-point threading M39 x 0.75.",
+      "Note that classic Leica thread mount is 39 mm x 26 TPI (~0.977 mm pitch), whereas enlarger lenses use M39 x 0.75—verify pitch carefully.",
+      "Anodize or paint internal aluminum lens threads matte black to eliminate internal light reflections."
+    ],
+    "amazonSearchTerm": "M39 lens mount adapter"
+  },
+  {
+    "slug": "m46x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M46 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "45.2 mm Drill / Bore",
+    "tapDrillInches": "1.7795 in",
+    "tapDrillMm": "45.20 mm",
+    "clearanceDrillNormal": "47.5 mm (1.8701 in)",
+    "clearanceDrillClose": "46.8 mm (1.8425 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M46 x 0.75 Camera Filter (Optical Filter Thread (ISO)) metric thread engineered for compact mirrorless camera lens filter rings, step-up rings, and IR optical filters. Pre-drill or bore to 45.2 mm (1.7795 in) before cutting threads.",
+    "guideNotes": [
+      "Bore to 45.2 mm (1.7795 in) on a precision lathe; never attempt to hand-tap a 46 mm thin-wall bezel.",
+      "All standard camera lens filter rings from M37 to M82 use a constant 0.75 mm fine pitch.",
+      "Use a 60-degree full-profile carbide threading insert to keep the shallow 0.45 mm thread height clean."
+    ],
+    "amazonSearchTerm": "M46 camera filter step up ring"
+  },
+  {
+    "slug": "m49x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M49 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "48.2 mm Drill / Bore",
+    "tapDrillInches": "1.8976 in",
+    "tapDrillMm": "48.20 mm",
+    "clearanceDrillNormal": "50.5 mm (1.9882 in)",
+    "clearanceDrillClose": "49.8 mm (1.9606 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M49 x 0.75 Camera Filter (Optical Filter Thread (ISO)) metric thread engineered for prime camera lenses (Sony, Pentax, Fujifilm), UV/CPL filters, and lens hoods. Pre-drill or bore to 48.2 mm (1.8976 in) before cutting threads.",
+    "guideNotes": [
+      "Bore to 48.2 mm (1.8976 in) prior to single-point internal threading at 0.75 mm pitch.",
+      "Hold thin aluminum filter rings in a custom collet chuck to prevent triangular distortion.",
+      "Test-fit a standard M49 x 0.75 filter before removing the part from the lathe."
+    ],
+    "amazonSearchTerm": "M49 camera filter ring"
+  },
+  {
+    "slug": "m67x0-75-camera-filter-tap-drill-size",
+    "threadSize": "M67 x 0.75 Camera Filter",
+    "system": "Optical Filter Thread (ISO)",
+    "tapDrill": "66.2 mm Drill / Bore",
+    "tapDrillInches": "2.6063 in",
+    "tapDrillMm": "66.20 mm",
+    "clearanceDrillNormal": "68.5 mm (2.6969 in)",
+    "clearanceDrillClose": "67.8 mm (2.6693 in)",
+    "engagementTarget": "75% thread engagement (precision metric / specialty)",
+    "summary": "Specialized M67 x 0.75 Camera Filter (Optical Filter Thread (ISO)) metric thread engineered for professional telephoto/zoom lenses, variable ND filters, and underwater camera housings. Pre-drill or bore to 66.2 mm (2.6063 in) before cutting threads.",
+    "guideNotes": [
+      "Note that M48, M52, and M58 are listed separately; M67 x 0.75 requires a 66.2 mm (2.6063 in) minor bore.",
+      "Take light 0.05 mm radial passes on a lathe with sharp high-speed steel or polished carbide for aluminum.",
+      "Clean all cutting oil completely with isopropyl alcohol before installing optical glass elements."
+    ],
+    "amazonSearchTerm": "M67 camera filter ring"
+  }
+]
