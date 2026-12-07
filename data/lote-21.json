@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "m24x2-0-metric-tap-drill-size-fine",
+    "threadSize": "M24 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "22.00 mm Drill Bit (0.8661 in)",
+    "tapDrillInches": "0.8661 in",
+    "tapDrillMm": "22.00 mm",
+    "clearanceDrillNormal": "26.00 mm (1.0236 in)",
+    "clearanceDrillClose": "25.00 mm (0.9843 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (heavy machinery / press)",
+    "summary": "Fine-pitch 24 mm metric thread (M24 x 2.0 mm) used on heavy presses, industrial equipment, large shafts, and structural assemblies. Drill with a 22.00 mm bit (0.8661 in) or 55/64 in bit (0.8594 in).",
+    "guideNotes": [
+      "22.00 mm (24.0 - 2.0 = 22.0 mm) is the standard tap drill size for M24 x 2.0.",
+      "Pre-drill with a pilot drill and step up to 22.00 mm in thick steel for straight alignment.",
+      "Confirm 2.0 mm pitch against M24 x 3.0 coarse and M24 x 1.5 fine."
+    ],
+    "amazonSearchTerm": "M24 x 2.0 fine metric tap"
+  },
+  {
+    "slug": "m27x2-0-metric-tap-drill-size-fine",
+    "threadSize": "M27 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "25.00 mm Drill Bit (0.9843 in)",
+    "tapDrillInches": "0.9843 in",
+    "tapDrillMm": "25.00 mm",
+    "clearanceDrillNormal": "30.00 mm (1.1811 in)",
+    "clearanceDrillClose": "28.50 mm (1.1220 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (heavy equipment / axles)",
+    "summary": "Large fine-pitch 27 mm metric thread (M27 x 2.0 mm) used in heavy machinery, axle/spindle hardware, and industrial fixtures. Drill with a 25.00 mm bit (0.9843 in) or 63/64 in bit (0.9844 in).",
+    "guideNotes": [
+      "25.00 mm (27.0 - 2.0 = 25.0 mm) is the standard tap drill for M27 x 2.0.",
+      "A 63/64 in drill bit (0.9844 in / 24.99 mm) is virtually identical to 25.00 mm.",
+      "Use plenty of cutting lubricant and maintain steady spindle alignment."
+    ],
+    "amazonSearchTerm": "M27 x 2.0 fine metric tap"
+  },
+  {
+    "slug": "m30x2-0-metric-tap-drill-size-fine",
+    "threadSize": "M30 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "28.00 mm Drill Bit (1.1024 in)",
+    "tapDrillInches": "1.1024 in",
+    "tapDrillMm": "28.00 mm",
+    "clearanceDrillNormal": "33.00 mm (1.2992 in)",
+    "clearanceDrillClose": "31.50 mm (1.2402 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (heavy industrial / presses)",
+    "summary": "Heavy 30 mm metric fine thread (M30 x 2.0 mm) used on industrial presses, heavy machinery bases, and large structural components. Drill or bore to 28.00 mm (1.1024 in) or 1-7/64 in (1.1094 in).",
+    "guideNotes": [
+      "28.00 mm (30.0 - 2.0 = 28.0 mm) is the standard minor-diameter drill or bore size for M30 x 2.0.",
+      "At 30 mm diameter, boring on a lathe or milling machine often gives cleaner circularity than twist drilling alone.",
+      "Apply heavy-duty cutting oil and clear chips frequently."
+    ],
+    "amazonSearchTerm": "M30 x 2.0 fine metric tap"
+  },
+  {
+    "slug": "m36x3-0-metric-tap-drill-size-fine",
+    "threadSize": "M36 x 3.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "33.00 mm Drill Bit / Bore (1.2992 in)",
+    "tapDrillInches": "1.2992 in",
+    "tapDrillMm": "33.00 mm",
+    "clearanceDrillNormal": "39.00 mm (1.5354 in)",
+    "clearanceDrillClose": "37.50 mm (1.4764 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (heavy industrial / tooling)",
+    "summary": "Large 36 mm metric fine thread (M36 x 3.0 mm) used on heavy industrial equipment, large fixtures, and structural assemblies. Drill or bore to 33.00 mm (1.2992 in).",
+    "guideNotes": [
+      "33.00 mm (36.0 - 3.0 = 33.0 mm) is the standard tap drill or bore size for M36 x 3.0.",
+      "Use a rigid setup and generous cutting fluid when tapping large 36 mm threads.",
+      "Verify 3.0 mm pitch before cutting."
+    ],
+    "amazonSearchTerm": "M36 x 3.0 fine metric tap"
+  },
+  {
+    "slug": "1-1-8-7-unc-tap-drill-size-coarse",
+    "threadSize": "1-1/8-7 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "63/64 in Drill / Bore (0.9844 in)",
+    "tapDrillInches": "0.9844 in",
+    "tapDrillMm": "25.00 mm",
+    "clearanceDrillNormal": "1.1875 in (30.16 mm)",
+    "clearanceDrillClose": "1.1562 in (29.37 mm)",
+    "engagementTarget": "75% UNC thread engagement (heavy structural / industrial)",
+    "summary": "Heavy 1-1/8 inch US coarse fastener thread (1-1/8-7 UNC) used in structural steel, heavy machinery, and industrial equipment. Drill or bore to 63/64 in (0.9844 in / 25.00 mm).",
+    "guideNotes": [
+      "63/64 in (0.9844 in) and 25.00 mm (0.9843 in) are virtually identical for 1-1/8-7 UNC.",
+      "7 TPI cuts coarse, deep threads—use heavy-duty tapping fluid and back off regularly to break chips.",
+      "Use 1-3/16 in (1.1875 in) for normal bolt clearance or 1-5/32 in (1.1562 in) for close fit."
+    ],
+    "amazonSearchTerm": "1-1/8-7 UNC tap"
+  },
+  {
+    "slug": "1-1-4-7-unc-tap-drill-size-coarse",
+    "threadSize": "1-1/4-7 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-7/64 in Drill / Bore (1.1094 in)",
+    "tapDrillInches": "1.1094 in",
+    "tapDrillMm": "28.18 mm",
+    "clearanceDrillNormal": "1.3125 in (33.34 mm)",
+    "clearanceDrillClose": "1.2812 in (32.54 mm)",
+    "engagementTarget": "75% UNC thread engagement (heavy industrial / structural)",
+    "summary": "Heavy-duty 1-1/4 inch US coarse thread (1-1/4-7 UNC) used on large structural joints, heavy presses, and industrial machinery. Drill or bore to 1-7/64 in (1.1094 in / 28.18 mm).",
+    "guideNotes": [
+      "1-7/64 in (1.1094 in / 28.18 mm) is the standard tap drill size for 1-1/4-7 UNC.",
+      "Step-drill or bore large holes in thick steel to keep diameter accurate and reduce cutting load.",
+      "Confirm 7 TPI against 1-1/4-12 UNF fine thread before threading."
+    ],
+    "amazonSearchTerm": "1-1/4-7 UNC tap"
+  },
+  {
+    "slug": "1-1-2-6-unc-tap-drill-size-coarse",
+    "threadSize": "1-1/2-6 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-11/32 in Bore (1.3438 in)",
+    "tapDrillInches": "1.3438 in",
+    "tapDrillMm": "34.13 mm",
+    "clearanceDrillNormal": "1.5625 in (39.69 mm)",
+    "clearanceDrillClose": "1.5312 in (38.89 mm)",
+    "engagementTarget": "75% UNC thread engagement (heavy machinery / structural)",
+    "summary": "Large 1-1/2 inch US coarse thread (1-1/2-6 UNC) used on heavy industrial machinery, structural steel connections, and large fixtures. Bore to 1-11/32 in (1.3438 in / 34.13 mm).",
+    "guideNotes": [
+      "At 1-1/2-6 UNC, boring on a lathe or mill is common for accurate minor-diameter control.",
+      "Use generous cutting oil and steady feed to handle the coarse 6 TPI pitch.",
+      "Verify thread count (6 TPI) before ordering a tap or single-point threading insert."
+    ],
+    "amazonSearchTerm": "1-1/2-6 UNC tap"
+  },
+  {
+    "slug": "3-4-16-unf-tap-drill-size-fine",
+    "threadSize": "3/4-16 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "11/16 in Drill Bit (0.6875 in)",
+    "tapDrillInches": "0.6875 in",
+    "tapDrillMm": "17.46 mm",
+    "clearanceDrillNormal": "0.7812 in (19.84 mm)",
+    "clearanceDrillClose": "0.7656 in (19.45 mm)",
+    "engagementTarget": "75% UNF thread engagement (automotive / heavy machinery)",
+    "summary": "Common 3/4-inch fine fastener thread (3/4-16 UNF) used in automotive axles/hubs, heavy machinery, and precision hardware. Drill with an 11/16 in bit (0.6875 in / 17.46 mm) or 17.5 mm bit.",
+    "guideNotes": [
+      "11/16 in (0.6875 in / 17.46 mm) is the standard tap drill size for 3/4-16 UNF.",
+      "A 17.5 mm drill bit (0.6890 in) is nearly identical to 11/16 in.",
+      "Use plenty of cutting lubricant and keep the tap aligned squarely."
+    ],
+    "amazonSearchTerm": "3/4-16 UNF tap and 11/16 drill bit"
+  },
+  {
+    "slug": "7-8-14-unf-tap-drill-size-fine",
+    "threadSize": "7/8-14 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "13/16 in Drill Bit (0.8125 in)",
+    "tapDrillInches": "0.8125 in",
+    "tapDrillMm": "20.64 mm",
+    "clearanceDrillNormal": "0.9062 in (23.02 mm)",
+    "clearanceDrillClose": "0.8906 in (22.62 mm)",
+    "engagementTarget": "75% UNF thread engagement (heavy equipment / automotive)",
+    "summary": "Fine-pitch 7/8-inch US fastener thread (7/8-14 UNF) used on heavy equipment, suspension/steering hardware, and industrial machinery. Drill with a 13/16 in bit (0.8125 in / 20.64 mm) or 20.5 mm bit.",
+    "guideNotes": [
+      "13/16 in (0.8125 in / 20.64 mm) is the standard tap drill for 7/8-14 UNF.",
+      "Use heavy-duty cutting oil and back off periodically to clear chips in the 14 TPI flutes.",
+      "Confirm 14 TPI before cutting."
+    ],
+    "amazonSearchTerm": "7/8-14 UNF tap and 13/16 drill bit"
+  },
+  {
+    "slug": "1-12-unf-tap-drill-size-fine",
+    "threadSize": "1-12 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "59/64 in Drill Bit (0.9219 in)",
+    "tapDrillInches": "0.9219 in",
+    "tapDrillMm": "23.42 mm",
+    "clearanceDrillNormal": "1.0312 in (26.19 mm)",
+    "clearanceDrillClose": "1.0156 in (25.79 mm)",
+    "engagementTarget": "75% UNF thread engagement (heavy machinery / automotive)",
+    "summary": "Standard 1-inch fine fastener thread (1-12 UNF) used on heavy machinery, industrial equipment, and high-load assemblies. Drill with a 59/64 in bit (0.9219 in / 23.42 mm).",
+    "guideNotes": [
+      "59/64 in (0.9219 in / 23.42 mm) is the standard tap drill size for 1-12 UNF.",
+      "Apply abundant cutting fluid and maintain rigid alignment during tapping.",
+      "Do not confuse 1-12 UNF fine thread with 1-8 UNC coarse thread."
+    ],
+    "amazonSearchTerm": "1-12 UNF tap and 59/64 drill bit"
+  },
+  {
+    "slug": "1-1-8-12-unf-tap-drill-size-fine",
+    "threadSize": "1-1/8-12 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-3/64 in Drill / Bore (1.0469 in)",
+    "tapDrillInches": "1.0469 in",
+    "tapDrillMm": "26.59 mm",
+    "clearanceDrillNormal": "1.1875 in (30.16 mm)",
+    "clearanceDrillClose": "1.1562 in (29.37 mm)",
+    "engagementTarget": "75% UNF thread engagement (heavy equipment / industrial)",
+    "summary": "Fine-pitch 1-1/8 inch US fastener thread (1-1/8-12 UNF) used on heavy industrial machinery and high-strength mechanical joints. Drill or bore to 1-3/64 in (1.0469 in / 26.59 mm).",
+    "guideNotes": [
+      "1-3/64 in (1.0469 in / 26.59 mm) is the standard tap drill size for 1-1/8-12 UNF.",
+      "Use steady torque control and generous cutting lubricant.",
+      "Check 12 TPI thread pitch before starting."
+    ],
+    "amazonSearchTerm": "1-1/8-12 UNF tap"
+  },
+  {
+    "slug": "1-1-4-12-unf-tap-drill-size-fine",
+    "threadSize": "1-1/4-12 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-11/64 in Drill / Bore (1.1719 in)",
+    "tapDrillInches": "1.1719 in",
+    "tapDrillMm": "29.77 mm",
+    "clearanceDrillNormal": "1.3125 in (33.34 mm)",
+    "clearanceDrillClose": "1.2812 in (32.54 mm)",
+    "engagementTarget": "75% UNF thread engagement (heavy machinery / presses)",
+    "summary": "Fine-pitch 1-1/4 inch US fastener thread (1-1/4-12 UNF) used on heavy equipment, large spindles, and structural assemblies. Drill or bore to 1-11/64 in (1.1719 in / 29.77 mm).",
+    "guideNotes": [
+      "1-11/64 in (1.1719 in / 29.77 mm) is the standard tap drill size for 1-1/4-12 UNF.",
+      "Use rigid fixturing and heavy cutting oil for smooth threading.",
+      "Verify 12 TPI pitch prior to tapping."
+    ],
+    "amazonSearchTerm": "1-1/4-12 UNF tap"
+  },
+  {
+    "slug": "1-1-2-12-unf-tap-drill-size-fine",
+    "threadSize": "1-1/2-12 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-27/64 in Bore (1.4219 in)",
+    "tapDrillInches": "1.4219 in",
+    "tapDrillMm": "36.12 mm",
+    "clearanceDrillNormal": "1.5625 in (39.69 mm)",
+    "clearanceDrillClose": "1.5312 in (38.89 mm)",
+    "engagementTarget": "75% UNF thread engagement (heavy industrial / machinery)",
+    "summary": "Large fine-pitch 1-1/2 inch US fastener thread (1-1/2-12 UNF) used in heavy machinery, industrial fixtures, and large assemblies. Bore to 1-27/64 in (1.4219 in / 36.12 mm).",
+    "guideNotes": [
+      "1-27/64 in (1.4219 in / 36.12 mm) provides proper minor-diameter relief for 1-1/2-12 UNF.",
+      "Lathe boring and single-point threading or heavy tap driving are standard at this size.",
+      "Apply abundant cutting fluid and clear chips regularly."
+    ],
+    "amazonSearchTerm": "1-1/2-12 UNF tap"
+  },
+  {
+    "slug": "2-1-2-8-npt-tap-drill-size-pipe",
+    "threadSize": "2-1/2-8 NPT",
+    "system": "National Pipe Taper (ANSI/ASME B1.20.1)",
+    "tapDrill": "2-5/8 in Bore (2.6250 in)",
+    "tapDrillInches": "2.6250 in",
+    "tapDrillMm": "66.68 mm",
+    "clearanceDrillNormal": "2.9375 in (74.61 mm)",
+    "clearanceDrillClose": "2.9062 in (73.82 mm)",
+    "engagementTarget": "Tapered pipe thread seal with sealant / PTFE tape",
+    "summary": "Large 2-1/2 inch National Pipe Taper (NPT) thread used on commercial plumbing, industrial air/water headers, and large pipe fittings. Bore to 2-5/8 in (2.6250 in / 66.68 mm).",
+    "guideNotes": [
+      "Bore to 2-5/8 in (2.6250 in / 66.68 mm) on a lathe or mill before cutting 2-1/2-8 NPT threads.",
+      "8 TPI on a 2-1/2 inch nominal taper requires sturdy tooling and steady feed control.",
+      "Use PTFE tape or pipe sealant and verify L1 gauge depth."
+    ],
+    "amazonSearchTerm": "2-1/2-8 NPT pipe tap"
+  },
+  {
+    "slug": "3-8-npt-tap-drill-size-pipe",
+    "threadSize": "3-8 NPT",
+    "system": "National Pipe Taper (ANSI/ASME B1.20.1)",
+    "tapDrill": "3-1/4 in Bore (3.2500 in)",
+    "tapDrillInches": "3.2500 in",
+    "tapDrillMm": "82.55 mm",
+    "clearanceDrillNormal": "3.5625 in (90.49 mm)",
+    "clearanceDrillClose": "3.5312 in (89.69 mm)",
+    "engagementTarget": "Tapered pipe thread seal with sealant / PTFE tape",
+    "summary": "Large 3-inch National Pipe Taper (NPT) industrial pipe thread used on heavy piping, manifolds, and large fluid connections. Bore to 3-1/4 in (3.2500 in / 82.55 mm).",
+    "guideNotes": [
+      "3-1/4 in (3.2500 in / 82.55 mm) is the standard minor-diameter bore for 3-inch NPT.",
+      "Machine on a heavy lathe or mill with rigid support and plenty of cutting lubricant.",
+      "Check taper (1:16) and thread depth carefully before final assembly."
+    ],
+    "amazonSearchTerm": "3 inch NPT pipe tap"
+  },
+  {
+    "slug": "1-1-4-11-5-npt-tap-drill-size-pipe",
+    "threadSize": "1-1/4-11.5 NPT",
+    "system": "National Pipe Taper (ANSI/ASME B1.20.1)",
+    "tapDrill": "1-1/2 in Drill / Bore (1.5000 in)",
+    "tapDrillInches": "1.5000 in",
+    "tapDrillMm": "38.10 mm",
+    "clearanceDrillNormal": "1.6875 in (42.86 mm)",
+    "clearanceDrillClose": "1.6719 in (42.47 mm)",
+    "engagementTarget": "Tapered pipe thread seal with sealant / PTFE tape",
+    "summary": "Standard 1-1/4 inch National Pipe Taper (NPT) thread used on commercial plumbing, compressed air lines, and industrial fittings. Drill or bore to 1-1/2 in (1.5000 in / 38.10 mm).",
+    "guideNotes": [
+      "1-1/2 in (1.5000 in / 38.10 mm) is the standard tap drill size for 1-1/4-11.5 NPT.",
+      "Use steady torque and generous cutting fluid when tapping 1-1/4 inch pipe threads.",
+      "Seal with PTFE tape or pipe dope and avoid over-tightening."
+    ],
+    "amazonSearchTerm": "1-1/4-11.5 NPT pipe tap"
+  },
+  {
+    "slug": "1-1-2-11-5-npt-tap-drill-size-pipe",
+    "threadSize": "1-1/2-11.5 NPT",
+    "system": "National Pipe Taper (ANSI/ASME B1.20.1)",
+    "tapDrill": "1-47/64 in Drill / Bore (1.7344 in)",
+    "tapDrillInches": "1.7344 in",
+    "tapDrillMm": "44.05 mm",
+    "clearanceDrillNormal": "1.9375 in (49.21 mm)",
+    "clearanceDrillClose": "1.9219 in (48.82 mm)",
+    "engagementTarget": "Tapered pipe thread seal with sealant / PTFE tape",
+    "summary": "Standard 1-1/2 inch National Pipe Taper (NPT) thread used on industrial piping, air receivers, hydraulic manifolds, and heavy plumbing. Drill or bore to 1-47/64 in (1.7344 in / 44.05 mm).",
+    "guideNotes": [
+      "1-47/64 in (1.7344 in / 44.05 mm) is the standard tap drill size for 1-1/2-11.5 NPT.",
+      "Use a rigid setup and ample cutting lubricant when cutting 1-1/2 inch tapered pipe threads.",
+      "Verify gauge depth at the L1 notch per ASME B1.20.1."
+    ],
+    "amazonSearchTerm": "1-1/2-11.5 NPT pipe tap"
+  },
+  {
+    "slug": "2-11-5-npt-tap-drill-size-pipe",
+    "threadSize": "2-11.5 NPT",
+    "system": "National Pipe Taper (ANSI/ASME B1.20.1)",
+    "tapDrill": "2-7/32 in Bore (2.2188 in)",
+    "tapDrillInches": "2.2188 in",
+    "tapDrillMm": "56.36 mm",
+    "clearanceDrillNormal": "2.4062 in (61.12 mm)",
+    "clearanceDrillClose": "2.3906 in (60.72 mm)",
+    "engagementTarget": "Tapered pipe thread seal with sealant / PTFE tape",
+    "summary": "Standard 2-inch National Pipe Taper (NPT) thread used on industrial air/fluid headers, tanks, and heavy plumbing fittings. Bore to 2-7/32 in (2.2188 in / 56.36 mm).",
+    "guideNotes": [
+      "2-7/32 in (2.2188 in / 56.36 mm) is the standard tap drill or bore size for 2-11.5 NPT.",
+      "Use sturdy alignment and generous cutting oil to handle 2-inch pipe threading loads.",
+      "Apply sealant clockwise and check thread engagement depth."
+    ],
+    "amazonSearchTerm": "2-11.5 NPT pipe tap"
+  },
+  {
+    "slug": "m14x1-25-metric-tap-drill-size-fine",
+    "threadSize": "M14 x 1.25",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "12.75 mm Drill Bit (0.5020 in)",
+    "tapDrillInches": "0.5020 in",
+    "tapDrillMm": "12.75 mm",
+    "clearanceDrillNormal": "15.50 mm (0.6102 in)",
+    "clearanceDrillClose": "15.00 mm (0.5906 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (automotive / spark plug / precision)",
+    "summary": "Fine-pitch 14 mm metric thread (M14 x 1.25 mm) used in automotive components, spark-plug/engine hardware, and precision machinery. Drill with a 12.75 mm bit (0.5020 in) or 1/2 in bit (0.5000 in).",
+    "guideNotes": [
+      "12.75 mm (14.0 - 1.25 = 12.75 mm) is the exact minor diameter for M14 x 1.25.",
+      "A standard 1/2 in drill bit (0.5000 in / 12.70 mm) is virtually identical to 12.75 mm.",
+      "Confirm 1.25 mm pitch against M14 x 1.5 and M14 x 2.0 before tapping."
+    ],
+    "amazonSearchTerm": "M14 x 1.25 fine metric tap"
+  },
+  {
+    "slug": "m16x1-5-metric-tap-drill-size-fine",
+    "threadSize": "M16 x 1.5",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "14.50 mm Drill Bit (0.5709 in)",
+    "tapDrillInches": "0.5709 in",
+    "tapDrillMm": "14.50 mm",
+    "clearanceDrillNormal": "17.50 mm (0.6890 in)",
+    "clearanceDrillClose": "17.00 mm (0.6693 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (automotive / machinery)",
+    "summary": "Common fine-pitch 16 mm metric thread (M16 x 1.5 mm) used in automotive hardware, hydraulic/fluid adapters, and industrial machinery. Drill with a 14.50 mm bit (0.5709 in) or 37/64 in bit (0.5781 in).",
+    "guideNotes": [
+      "14.50 mm (16.0 - 1.5 = 14.5 mm) is the standard tap drill size for M16 x 1.5.",
+      "Use plenty of cutting fluid and keep the tap square with the drilled hole.",
+      "Verify 1.5 mm pitch against M16 x 2.0 coarse thread."
+    ],
+    "amazonSearchTerm": "M16 x 1.5 fine metric tap and 14.5mm drill"
+  },
+  {
+    "slug": "m18x1-5-metric-tap-drill-size-fine",
+    "threadSize": "M18 x 1.5",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "16.50 mm Drill Bit (0.6496 in)",
+    "tapDrillInches": "0.6496 in",
+    "tapDrillMm": "16.50 mm",
+    "clearanceDrillNormal": "20.00 mm (0.7874 in)",
+    "clearanceDrillClose": "19.00 mm (0.7480 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (automotive / sensor / machinery)",
+    "summary": "Popular fine-pitch 18 mm metric thread (M18 x 1.5 mm) used on automotive sensors/fittings, industrial machinery, and precision equipment. Drill with a 16.50 mm bit (0.6496 in) or 21/32 in bit (0.6562 in).",
+    "guideNotes": [
+      "16.50 mm (18.0 - 1.5 = 16.5 mm) is the standard tap drill size for M18 x 1.5.",
+      "A 21/32 in drill bit (0.6562 in / 16.67 mm) is very close and gives ~72% engagement.",
+      "Apply cutting oil and back off periodically to break chips cleanly."
+    ],
+    "amazonSearchTerm": "M18 x 1.5 fine metric tap and 16.5mm drill"
+  },
+  {
+    "slug": "m20x1-5-metric-tap-drill-size-fine",
+    "threadSize": "M20 x 1.5",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "18.50 mm Drill Bit (0.7283 in)",
+    "tapDrillInches": "0.7283 in",
+    "tapDrillMm": "18.50 mm",
+    "clearanceDrillNormal": "22.00 mm (0.8661 in)",
+    "clearanceDrillClose": "21.00 mm (0.8268 in)",
+    "engagementTarget": "75% ISO metric fine thread engagement (automotive / industrial)",
+    "summary": "Fine-pitch 20 mm metric thread (M20 x 1.5 mm) used in automotive components, hydraulic fittings, and industrial machinery. Drill with an 18.50 mm bit (0.7283 in) or 47/64 in bit (0.7344 in).",
+    "guideNotes": [
+      "18.50 mm (20.0 - 1.5 = 18.5 mm) is the standard tap drill for M20 x 1.5.",
+      "Use generous cutting fluid and maintain rigid alignment during tapping.",
+      "Confirm 1.5 mm pitch against M20 x 2.5 coarse thread."
+    ],
+    "amazonSearchTerm": "M20 x 1.5 fine metric tap"
+  },
+  {
+    "slug": "1-64-unc-tap-drill-size-coarse",
+    "threadSize": "#1-64 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "#53 Drill Bit (0.0595 in)",
+    "tapDrillInches": "0.0595 in",
+    "tapDrillMm": "1.51 mm",
+    "clearanceDrillNormal": "0.0860 in (2.18 mm)",
+    "clearanceDrillClose": "0.0820 in (2.08 mm)",
+    "engagementTarget": "75% UNC thread engagement (micro hardware / instruments)",
+    "summary": "Fine miniature numbered fastener thread (#1-64 UNC) used in small instruments, optical hardware, and precision assemblies. Drill with a #53 bit (0.0595 in / 1.51 mm) or 1.5 mm bit.",
+    "guideNotes": [
+      "A #53 drill bit (0.0595 in / 1.51 mm) gives ~75% thread engagement for #1-64 UNC.",
+      "Tiny #1 taps are very fragile—use light hand pressure, steady alignment, and a drop of light oil.",
+      "Use a #44 bit (0.0860 in) for normal #1 screw clearance."
+    ],
+    "amazonSearchTerm": "1-64 UNC tap and #53 drill bit"
+  },
+  {
+    "slug": "2-56-unc-tap-drill-size-coarse",
+    "threadSize": "#2-56 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "#50 Drill Bit (0.0700 in)",
+    "tapDrillInches": "0.0700 in",
+    "tapDrillMm": "1.78 mm",
+    "clearanceDrillNormal": "0.0980 in (2.49 mm)",
+    "clearanceDrillClose": "0.0935 in (2.37 mm)",
+    "engagementTarget": "75% UNC thread engagement (electronics / instruments / small parts)",
+    "summary": "Common small machine-screw thread (#2-56 UNC) used in electronics, small enclosures, instruments, and hobby machinery. Drill with a #50 bit (0.0700 in / 1.78 mm) or 1.8 mm bit.",
+    "guideNotes": [
+      "A #50 drill bit (0.0700 in / 1.78 mm) gives ~75% thread engagement for #2-56 UNC.",
+      "Keep #2 taps straight and avoid forcing if chips accumulate in the flutes.",
+      "Use a 1.8 mm metric bit (0.0709 in) as a close equivalent."
+    ],
+    "amazonSearchTerm": "2-56 UNC tap and #50 drill bit"
+  },
+  {
+    "slug": "3-48-unc-tap-drill-size-coarse",
+    "threadSize": "#3-48 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "#47 Drill Bit (0.0785 in)",
+    "tapDrillInches": "0.0785 in",
+    "tapDrillMm": "1.99 mm",
+    "clearanceDrillNormal": "0.1110 in (2.82 mm)",
+    "clearanceDrillClose": "0.1065 in (2.71 mm)",
+    "engagementTarget": "75% UNC thread engagement (instruments / small hardware)",
+    "summary": "Small numbered fastener thread (#3-48 UNC) used in precision instruments, small brackets, and light hardware. Drill with a #47 bit (0.0785 in / 1.99 mm) or 5/64 in bit (0.0781 in).",
+    "guideNotes": [
+      "A #47 bit (0.0785 in / 1.99 mm) or 5/64 in bit (0.0781 in / 1.98 mm) matches the minor diameter for #3-48 UNC.",
+      "Use light tapping torque and clear chips regularly.",
+      "Use a #34 bit (0.1110 in) for normal #3 screw clearance."
+    ],
+    "amazonSearchTerm": "3-48 UNC tap and #47 drill bit"
+  },
+  {
+    "slug": "5-40-unc-tap-drill-size-coarse",
+    "threadSize": "#5-40 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "#38 Drill Bit (0.1015 in)",
+    "tapDrillInches": "0.1015 in",
+    "tapDrillMm": "2.58 mm",
+    "clearanceDrillNormal": "0.1405 in (3.57 mm)",
+    "clearanceDrillClose": "0.1360 in (3.45 mm)",
+    "engagementTarget": "75% UNC thread engagement (electronics / small brackets)",
+    "summary": "Small machine-screw thread (#5-40 UNC) used in electronics, small brackets, camera/optical gear, and precision assemblies. Drill with a #38 bit (0.1015 in / 2.58 mm) or 2.6 mm bit.",
+    "guideNotes": [
+      "A #38 drill bit (0.1015 in / 2.58 mm) gives ~75% thread engagement for #5-40 UNC.",
+      "Use a #30 bit (0.1285 in) for close #5 screw clearance or a #29 bit (0.1360 in) for normal clearance.",
+      "Apply light cutting oil and keep alignment straight."
+    ],
+    "amazonSearchTerm": "5-40 UNC tap and #38 drill bit"
+  },
+  {
+    "slug": "12-24-unc-tap-drill-size-coarse",
+    "threadSize": "#12-24 UNC",
+    "system": "Unified Coarse Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "#16 Drill Bit (0.1770 in)",
+    "tapDrillInches": "0.1770 in",
+    "tapDrillMm": "4.50 mm",
+    "clearanceDrillNormal": "0.2280 in (5.79 mm)",
+    "clearanceDrillClose": "0.2210 in (5.61 mm)",
+    "engagementTarget": "75% UNC thread engagement (woodworking / shop / hardware)",
+    "summary": "Numbered coarse fastener thread (#12-24 UNC) common in woodworking fixtures, shop jigs, sheet-metal/hardware applications, and machinery. Drill with a #16 bit (0.1770 in / 4.50 mm) or 4.5 mm bit.",
+    "guideNotes": [
+      "A #16 drill bit (0.1770 in / 4.50 mm) is the standard ~75% tap drill for #12-24 UNC.",
+      "A 4.5 mm metric drill bit (0.1772 in) is virtually identical to #16.",
+      "Use a #1 bit (0.2280 in) for normal #12 screw clearance or a #2 bit (0.2210 in) for close fit."
+    ],
+    "amazonSearchTerm": "12-24 UNC tap and #16 drill bit"
+  },
+  {
+    "slug": "3-4-20-unef-tap-drill-size-extra-fine",
+    "threadSize": "3/4-20 UNEF",
+    "system": "Unified Extra Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "45/64 in Drill Bit (0.7031 in)",
+    "tapDrillInches": "0.7031 in",
+    "tapDrillMm": "17.86 mm",
+    "clearanceDrillNormal": "0.7812 in (19.84 mm)",
+    "clearanceDrillClose": "0.7656 in (19.45 mm)",
+    "engagementTarget": "75% UNEF extra-fine thread engagement (spindles / thin walls)",
+    "summary": "Extra-fine 3/4-inch fastener thread (3/4-20 UNEF) used on thin-walled collars, spindles, and precision adjustment hardware. Drill with a 45/64 in bit (0.7031 in / 17.86 mm).",
+    "guideNotes": [
+      "45/64 in (0.7031 in / 17.86 mm) is the standard tap drill size for 3/4-20 UNEF.",
+      "Extra-fine 20 TPI threads have shallow flanks—start straight to avoid cross-threading.",
+      "Use cutting fluid and steady feed during tapping."
+    ],
+    "amazonSearchTerm": "3/4-20 UNEF extra fine tap"
+  }
+]
