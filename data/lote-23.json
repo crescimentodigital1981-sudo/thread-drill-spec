@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "m26x3-0-metric-tap-drill-size",
+    "threadSize": "M26 x 3.0",
+    "system": "ISO Metric Coarse (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "23.00 mm Drill Bit (0.9055 in)",
+    "tapDrillInches": "0.9055 in",
+    "tapDrillMm": "23.00 mm",
+    "clearanceDrillNormal": "28.00 mm (1.1024 in)",
+    "clearanceDrillClose": "27.00 mm (1.0630 in)",
+    "engagementTarget": "75% ISO 6H metric coarse thread engagement",
+    "summary": "Large 26 mm ISO metric coarse thread (M26 x 3.0 mm) used on heavy machinery, industrial shafts, and structural fixtures. Drill with a 23.00 mm bit (0.9055 in) or 29/32 in bit (0.9062 in).",
+    "guideNotes": [
+      "23.00 mm (26.0 - 3.0 = 23.0 mm) is the standard minor-diameter drill size for M26 x 3.0.",
+      "A 29/32 in fractional bit (0.9062 in / 23.02 mm) is virtually identical to 23.00 mm.",
+      "Use generous cutting oil and back off every turn or two to break chips."
+    ],
+    "amazonSearchTerm": "M26 x 3.0 metric tap 23mm drill"
+  },
+  {
+    "slug": "m28x3-0-metric-tap-drill-size",
+    "threadSize": "M28 x 3.0",
+    "system": "ISO Metric Coarse (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "25.00 mm Drill Bit (0.9843 in)",
+    "tapDrillInches": "0.9843 in",
+    "tapDrillMm": "25.00 mm",
+    "clearanceDrillNormal": "30.00 mm (1.1811 in)",
+    "clearanceDrillClose": "29.00 mm (1.1417 in)",
+    "engagementTarget": "75% ISO 6H metric coarse thread engagement",
+    "summary": "Heavy 28 mm ISO metric coarse thread (M28 x 3.0 mm) used on industrial presses, heavy axle hardware, and structural joints. Drill with a 25.00 mm bit (0.9843 in) or 63/64 in bit (0.9844 in).",
+    "guideNotes": [
+      "25.00 mm (28.0 - 3.0 = 25.0 mm) is the standard tap drill size for M28 x 3.0.",
+      "Confirm 3.0 mm coarse pitch against M28 x 2.0 and M28 x 1.5 fine threads before cutting.",
+      "Keep spindle alignment rigid and flood with tapping lubricant."
+    ],
+    "amazonSearchTerm": "M28 x 3.0 metric coarse tap"
+  },
+  {
+    "slug": "m32x3-5-metric-tap-drill-size",
+    "threadSize": "M32 x 3.5",
+    "system": "ISO Metric Coarse (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "28.50 mm Drill / Bore (1.1220 in)",
+    "tapDrillInches": "1.1220 in",
+    "tapDrillMm": "28.50 mm",
+    "clearanceDrillNormal": "35.00 mm (1.3780 in)",
+    "clearanceDrillClose": "33.50 mm (1.3189 in)",
+    "engagementTarget": "75% ISO 6H metric coarse thread engagement",
+    "summary": "Coarse 32 mm ISO metric thread (M32 x 3.5 mm) used in heavy machinery frames, industrial clamps, and structural assemblies. Drill or bore to 28.50 mm (1.1220 in) or 1-1/8 in (1.1250 in).",
+    "guideNotes": [
+      "28.50 mm (32.0 - 3.5 = 28.5 mm) is the standard minor diameter for M32 x 3.5.",
+      "Pre-drill with a pilot and step drill in thick steel to maintain hole straightness.",
+      "Apply heavy-duty cutting oil and clear chips frequently."
+    ],
+    "amazonSearchTerm": "M32 x 3.5 metric tap 28.5mm"
+  },
+  {
+    "slug": "m34x3-5-metric-tap-drill-size",
+    "threadSize": "M34 x 3.5",
+    "system": "ISO Metric Coarse (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "30.50 mm Drill / Bore (1.2008 in)",
+    "tapDrillInches": "1.2008 in",
+    "tapDrillMm": "30.50 mm",
+    "clearanceDrillNormal": "37.00 mm (1.4567 in)",
+    "clearanceDrillClose": "35.50 mm (1.3976 in)",
+    "engagementTarget": "75% ISO 6H metric coarse thread engagement",
+    "summary": "Large 34 mm ISO metric coarse thread (M34 x 3.5 mm) used in heavy industrial equipment, large spindles, and structural tie hardware. Bore or drill to 30.50 mm (1.2008 in).",
+    "guideNotes": [
+      "30.50 mm (34.0 - 3.5 = 30.5 mm) is the standard minor-diameter size for M34 x 3.5.",
+      "At 34 mm diameter, boring on a lathe or mill gives superior roundness over twist drilling.",
+      "Use plenty of cutting fluid and steady feed pressure."
+    ],
+    "amazonSearchTerm": "M34 x 3.5 metric thread tap"
+  },
+  {
+    "slug": "m27x1-0-metric-fine-tap-drill-size",
+    "threadSize": "M27 x 1.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "26.00 mm Drill / Bore (1.0236 in)",
+    "tapDrillInches": "1.0236 in",
+    "tapDrillMm": "26.00 mm",
+    "clearanceDrillNormal": "29.00 mm (1.1417 in)",
+    "clearanceDrillClose": "28.00 mm (1.1024 in)",
+    "engagementTarget": "75% ISO 6H extra-fine metric thread engagement",
+    "summary": "Extra-fine 27 mm metric thread (M27 x 1.0 mm) used on precision collars, optical/instrument mounts, and fine adjustment rings. Drill or bore to 26.00 mm (1.0236 in).",
+    "guideNotes": [
+      "26.00 mm (27.0 - 1.0 = 26.0 mm) is the standard minor diameter for M27 x 1.0.",
+      "Fine 1.0 mm pitch has shallow flanks—start squarely to prevent cross-threading.",
+      "Use light cutting lubricant and clean chips gently."
+    ],
+    "amazonSearchTerm": "M27 x 1.0 fine metric tap"
+  },
+  {
+    "slug": "m28x1-5-metric-tap-drill-size-fine",
+    "threadSize": "M28 x 1.5",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "26.50 mm Drill / Bore (1.0433 in)",
+    "tapDrillInches": "1.0433 in",
+    "tapDrillMm": "26.50 mm",
+    "clearanceDrillNormal": "30.00 mm (1.1811 in)",
+    "clearanceDrillClose": "29.00 mm (1.1417 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 28 mm metric thread (M28 x 1.5 mm) used in automotive/machinery locknuts, hydraulic fittings, and precision shafts. Drill or bore to 26.50 mm (1.0433 in).",
+    "guideNotes": [
+      "26.50 mm (28.0 - 1.5 = 26.5 mm) is the standard tap drill size for M28 x 1.5.",
+      "Verify 1.5 mm pitch against M28 x 2.0 and M28 x 3.0 before tapping.",
+      "Apply cutting oil and maintain steady alignment."
+    ],
+    "amazonSearchTerm": "M28 x 1.5 fine metric tap"
+  },
+  {
+    "slug": "m30x3-0-metric-tap-drill-size",
+    "threadSize": "M30 x 3.0",
+    "system": "ISO Metric Fine / Medium (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "27.00 mm Drill / Bore (1.0630 in)",
+    "tapDrillInches": "1.0630 in",
+    "tapDrillMm": "27.00 mm",
+    "clearanceDrillNormal": "33.00 mm (1.2992 in)",
+    "clearanceDrillClose": "31.50 mm (1.2402 in)",
+    "engagementTarget": "75% ISO 6H metric thread engagement",
+    "summary": "30 mm metric thread with 3.0 mm pitch (M30 x 3.0 mm, finer than 3.5 mm coarse) used on heavy machinery and structural components. Drill or bore to 27.00 mm (1.0630 in) or 1-1/16 in (1.0625 in).",
+    "guideNotes": [
+      "27.00 mm (30.0 - 3.0 = 27.0 mm) is the standard minor-diameter drill or bore size for M30 x 3.0.",
+      "A 1-1/16 in bit (1.0625 in / 26.99 mm) is nearly identical to 27.00 mm.",
+      "Use generous cutting oil and clear chips regularly."
+    ],
+    "amazonSearchTerm": "M30 x 3.0 metric tap 27mm drill"
+  },
+  {
+    "slug": "m32x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M32 x 3.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "29.00 mm Drill / Bore (1.1417 in)",
+    "tapDrillInches": "1.1417 in",
+    "tapDrillMm": "29.00 mm",
+    "clearanceDrillNormal": "35.00 mm (1.3780 in)",
+    "clearanceDrillClose": "33.50 mm (1.3189 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 32 mm metric thread (M32 x 3.0 mm) used on heavy presses, industrial fixtures, and large mechanical assemblies. Drill or bore to 29.00 mm (1.1417 in).",
+    "guideNotes": [
+      "29.00 mm (32.0 - 3.0 = 29.0 mm) is the standard minor diameter for M32 x 3.0.",
+      "Confirm 3.0 mm pitch against M32 x 3.5 coarse and M32 x 2.0 / 1.5 fine threads.",
+      "Apply cutting lubricant and keep tapping feed steady."
+    ],
+    "amazonSearchTerm": "M32 x 3.0 fine metric tap"
+  },
+  {
+    "slug": "m33x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M33 x 3.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "30.00 mm Drill / Bore (1.1811 in)",
+    "tapDrillInches": "1.1811 in",
+    "tapDrillMm": "30.00 mm",
+    "clearanceDrillNormal": "36.00 mm (1.4173 in)",
+    "clearanceDrillClose": "34.50 mm (1.3583 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "33 mm metric thread with 3.0 mm pitch (M33 x 3.0 mm) used on heavy machinery bases, industrial tooling, and large structural joints. Bore or drill to 30.00 mm (1.1811 in).",
+    "guideNotes": [
+      "30.00 mm (33.0 - 3.0 = 30.0 mm) is the standard minor diameter for M33 x 3.0.",
+      "Use a rigid setup and generous cutting oil for clean threads in steel.",
+      "Verify 3.0 mm pitch before starting."
+    ],
+    "amazonSearchTerm": "M33 x 3.0 metric fine tap"
+  },
+  {
+    "slug": "m35x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M35 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "33.00 mm Bore (1.2992 in)",
+    "tapDrillInches": "1.2992 in",
+    "tapDrillMm": "33.00 mm",
+    "clearanceDrillNormal": "38.00 mm (1.4961 in)",
+    "clearanceDrillClose": "36.50 mm (1.4370 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 35 mm metric thread (M35 x 2.0 mm) used on bearing locknuts, hydraulic retainers, and precision machine spindles. Bore to 33.00 mm (1.2992 in).",
+    "guideNotes": [
+      "33.00 mm (35.0 - 2.0 = 33.0 mm) is the standard minor diameter for M35 x 2.0.",
+      "Fine 2.0 mm pitch provides strong axial adjustment on hollow locknuts and collars.",
+      "Use cutting oil and check fit with a mating thread or plug gauge."
+    ],
+    "amazonSearchTerm": "M35 x 2.0 metric fine tap"
+  },
+  {
+    "slug": "m38x3-0-metric-fine-tap-drill-size",
+    "threadSize": "M38 x 3.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "35.00 mm Bore (1.3780 in)",
+    "tapDrillInches": "1.3780 in",
+    "tapDrillMm": "35.00 mm",
+    "clearanceDrillNormal": "41.00 mm (1.6142 in)",
+    "clearanceDrillClose": "39.50 mm (1.5551 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "38 mm metric thread with 3.0 mm pitch (M38 x 3.0 mm) used in heavy industrial equipment, presses, and large mechanical fixtures. Bore to 35.00 mm (1.3780 in).",
+    "guideNotes": [
+      "35.00 mm (38.0 - 3.0 = 35.0 mm) is the standard minor-diameter bore for M38 x 3.0.",
+      "Use a rigid boring bar and generous cutting fluid at 38 mm diameter.",
+      "Confirm 3.0 mm pitch against M38 x 2.0 and M38 x 1.5 before cutting."
+    ],
+    "amazonSearchTerm": "M38 x 3.0 metric fine tap"
+  },
+  {
+    "slug": "m40x4-0-metric-tap-drill-size",
+    "threadSize": "M40 x 4.0",
+    "system": "ISO Metric Coarse (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "36.00 mm Bore (1.4173 in)",
+    "tapDrillInches": "1.4173 in",
+    "tapDrillMm": "36.00 mm",
+    "clearanceDrillNormal": "45.00 mm (1.7717 in)",
+    "clearanceDrillClose": "42.00 mm (1.6535 in)",
+    "engagementTarget": "75% ISO 6H metric coarse thread engagement",
+    "summary": "Heavy 40 mm ISO metric coarse thread (M40 x 4.0 mm) used on heavy machinery frames, large anchor bolts, and structural assemblies. Bore to 36.00 mm (1.4173 in).",
+    "guideNotes": [
+      "36.00 mm (40.0 - 4.0 = 36.0 mm) is the standard minor-diameter bore for M40 x 4.0.",
+      "Use heavy-duty cutting oil and steady feed to handle the coarse 4.0 mm pitch.",
+      "Deburr the entry chamfer cleanly before threading."
+    ],
+    "amazonSearchTerm": "M40 x 4.0 metric coarse tap"
+  },
+  {
+    "slug": "m42x4-5-metric-fine-tap-drill-size",
+    "threadSize": "M42 x 4.5",
+    "system": "ISO Metric Coarse / Medium (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "37.50 mm Bore (1.4764 in)",
+    "tapDrillInches": "1.4764 in",
+    "tapDrillMm": "37.50 mm",
+    "clearanceDrillNormal": "48.00 mm (1.8898 in)",
+    "clearanceDrillClose": "45.00 mm (1.7717 in)",
+    "engagementTarget": "75% ISO 6H metric thread engagement",
+    "summary": "Heavy 42 mm ISO metric thread with 4.5 mm pitch (M42 x 4.5 mm) used in industrial machinery, heavy tie rods, and structural joints. Bore to 37.50 mm (1.4764 in).",
+    "guideNotes": [
+      "37.50 mm (42.0 - 4.5 = 37.5 mm) is the standard minor-diameter bore for M42 x 4.5.",
+      "Use plenty of cutting fluid and rigid support during lathe or mill threading.",
+      "Verify 4.5 mm pitch before cutting."
+    ],
+    "amazonSearchTerm": "M42 x 4.5 metric tap"
+  },
+  {
+    "slug": "m45x4-5-metric-fine-tap-drill-size",
+    "threadSize": "M45 x 4.5",
+    "system": "ISO Metric Coarse / Medium (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "40.50 mm Bore (1.5945 in)",
+    "tapDrillInches": "1.5945 in",
+    "tapDrillMm": "40.50 mm",
+    "clearanceDrillNormal": "52.00 mm (2.0472 in)",
+    "clearanceDrillClose": "48.00 mm (1.8898 in)",
+    "engagementTarget": "75% ISO 6H metric thread engagement",
+    "summary": "Heavy 45 mm ISO metric thread with 4.5 mm pitch (M45 x 4.5 mm) used on heavy equipment, industrial presses, and large structural assemblies. Bore to 40.50 mm (1.5945 in).",
+    "guideNotes": [
+      "40.50 mm (45.0 - 4.5 = 40.5 mm) is the standard minor-diameter bore for M45 x 4.5.",
+      "Apply abundant cutting oil and take controlled passes on deep 4.5 mm threads.",
+      "Confirm 4.5 mm pitch prior to threading."
+    ],
+    "amazonSearchTerm": "M45 x 4.5 metric tap"
+  },
+  {
+    "slug": "m48x5-0-metric-fine-tap-drill-size",
+    "threadSize": "M48 x 5.0",
+    "system": "ISO Metric Coarse / Medium (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "43.00 mm Bore (1.6929 in)",
+    "tapDrillInches": "1.6929 in",
+    "tapDrillMm": "43.00 mm",
+    "clearanceDrillNormal": "56.00 mm (2.2047 in)",
+    "clearanceDrillClose": "52.00 mm (2.0472 in)",
+    "engagementTarget": "75% ISO 6H metric thread engagement",
+    "summary": "Heavy 48 mm ISO metric thread with 5.0 mm pitch (M48 x 5.0 mm) used in heavy structural bolts, industrial presses, and large machinery bases. Bore to 43.00 mm (1.6929 in).",
+    "guideNotes": [
+      "43.00 mm (48.0 - 5.0 = 43.0 mm) is the standard minor-diameter bore for M48 x 5.0.",
+      "Use a rigid setup and heavy-duty cutting oil when machining 5.0 mm pitch threads.",
+      "Check 5.0 mm pitch against M48 x 3.0 and M48 x 2.0 fine threads."
+    ],
+    "amazonSearchTerm": "M48 x 5.0 metric tap"
+  },
+  {
+    "slug": "1-3-8-16-un-tap-drill-size",
+    "threadSize": "1-3/8-16 UN",
+    "system": "Unified Constant Pitch 16-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-5/16 in Drill / Bore (1.3125 in)",
+    "tapDrillInches": "1.3125 in",
+    "tapDrillMm": "33.34 mm",
+    "clearanceDrillNormal": "1.4375 in (36.51 mm)",
+    "clearanceDrillClose": "1.4062 in (35.72 mm)",
+    "engagementTarget": "75% 16-UN constant-pitch engagement (machinery / collars)",
+    "summary": "Constant-pitch 1-3/8 inch 16 TPI Unified thread (1-3/8-16 UN) used on industrial collars, bearing retainers, and heavy equipment assemblies. Drill or bore to 1-5/16 in (1.3125 in / 33.34 mm).",
+    "guideNotes": [
+      "1-5/16 in (1.3125 in / 33.34 mm) gives ~75% thread engagement for 1-3/8-16 UN.",
+      "Confirm 16 TPI against 1-3/8-12 UN and 1-3/8-18 UNEF before cutting.",
+      "Apply cutting oil and maintain steady alignment."
+    ],
+    "amazonSearchTerm": "1-3/8-16 UN tap right hand"
+  },
+  {
+    "slug": "1-7-16-16-un-tap-drill-size",
+    "threadSize": "1-7/16-16 UN",
+    "system": "Unified Constant Pitch 16-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-3/8 in Drill / Bore (1.3750 in)",
+    "tapDrillInches": "1.3750 in",
+    "tapDrillMm": "34.93 mm",
+    "clearanceDrillNormal": "1.5000 in (38.10 mm)",
+    "clearanceDrillClose": "1.4688 in (37.31 mm)",
+    "engagementTarget": "75% 16-UN constant-pitch engagement (spindles / collars)",
+    "summary": "Constant-pitch 1-7/16 inch 16 TPI Unified thread (1-7/16-16 UN) used on machine spindles, precision collars, and industrial hardware. Drill or bore to 1-3/8 in (1.3750 in / 34.93 mm).",
+    "guideNotes": [
+      "1-3/8 in (1.3750 in / 34.93 mm) is the standard ~75% tap drill size for 1-7/16-16 UN.",
+      "Use plenty of cutting fluid and clear chips periodically.",
+      "Verify 16 TPI pitch before threading."
+    ],
+    "amazonSearchTerm": "1-7/16-16 UN HSS tap"
+  },
+  {
+    "slug": "1-11-16-16-un-tap-drill-size",
+    "threadSize": "1-11/16-16 UN",
+    "system": "Unified Constant Pitch 16-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-5/8 in Bore (1.6250 in)",
+    "tapDrillInches": "1.6250 in",
+    "tapDrillMm": "41.28 mm",
+    "clearanceDrillNormal": "1.7500 in (44.45 mm)",
+    "clearanceDrillClose": "1.7188 in (43.66 mm)",
+    "engagementTarget": "75% 16-UN constant-pitch engagement (heavy collars / retainers)",
+    "summary": "Large constant-pitch 1-11/16 inch 16 TPI thread (1-11/16-16 UN) used on industrial bearing retainers, hydraulic glands, and machinery collars. Bore to 1-5/8 in (1.6250 in / 41.28 mm).",
+    "guideNotes": [
+      "1-5/8 in (1.6250 in / 41.28 mm) is the standard minor-diameter bore for 1-11/16-16 UN.",
+      "Use rigid tooling and generous cutting oil at 1-11/16 inch diameter.",
+      "Check thread pitch (16 TPI) before cutting."
+    ],
+    "amazonSearchTerm": "1-11/16-16 UN thread tap"
+  },
+  {
+    "slug": "1-13-16-16-un-tap-drill-size",
+    "threadSize": "1-13/16-16 UN",
+    "system": "Unified Constant Pitch 16-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-3/4 in Bore (1.7500 in)",
+    "tapDrillInches": "1.7500 in",
+    "tapDrillMm": "44.45 mm",
+    "clearanceDrillNormal": "1.8750 in (47.63 mm)",
+    "clearanceDrillClose": "1.8438 in (46.83 mm)",
+    "engagementTarget": "75% 16-UN constant-pitch engagement (machinery / retainers)",
+    "summary": "Constant-pitch 1-13/16 inch 16 TPI thread (1-13/16-16 UN) used on large collars, industrial sleeves, and precision mechanical retainers. Bore to 1-3/4 in (1.7500 in / 44.45 mm).",
+    "guideNotes": [
+      "1-3/4 in (1.7500 in / 44.45 mm) is the standard ~75% bore size for 1-13/16-16 UN.",
+      "Apply cutting oil and maintain steady alignment during threading.",
+      "Verify 16 TPI pitch before starting."
+    ],
+    "amazonSearchTerm": "1-13/16-16 UN HSS tap"
+  },
+  {
+    "slug": "1-1-8-14-uns-tap-drill-size",
+    "threadSize": "1-1/8-14 UNS",
+    "system": "Unified Special Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-3/64 in Drill / Bore (1.0469 in)",
+    "tapDrillInches": "1.0469 in",
+    "tapDrillMm": "26.59 mm",
+    "clearanceDrillNormal": "1.1875 in (30.16 mm)",
+    "clearanceDrillClose": "1.1562 in (29.37 mm)",
+    "engagementTarget": "75% UNS special-thread engagement (machinery / adapters)",
+    "summary": "Special-pitch 1-1/8 inch 14 TPI Unified thread (1-1/8-14 UNS) used in specialized industrial adapters, machinery hubs, and custom hardware. Drill or bore to 1-3/64 in (1.0469 in / 26.59 mm).",
+    "guideNotes": [
+      "1-3/64 in (1.0469 in / 26.59 mm) gives clean ~72–75% engagement for 1-1/8-14 UNS.",
+      "Confirm 14 TPI UNS against 1-1/8-12 UNF and 1-1/8-7 UNC before cutting.",
+      "Use cutting lubricant and back off regularly to clear chips."
+    ],
+    "amazonSearchTerm": "1-1/8-14 UNS tap right hand"
+  },
+  {
+    "slug": "1-1-4-14-uns-tap-drill-size",
+    "threadSize": "1-1/4-14 UNS",
+    "system": "Unified Special Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "1-11/64 in Drill / Bore (1.1719 in)",
+    "tapDrillInches": "1.1719 in",
+    "tapDrillMm": "29.77 mm",
+    "clearanceDrillNormal": "1.3125 in (33.34 mm)",
+    "clearanceDrillClose": "1.2812 in (32.54 mm)",
+    "engagementTarget": "75% UNS special-thread engagement (industrial / adapters)",
+    "summary": "Special-pitch 1-1/4 inch 14 TPI Unified thread (1-1/4-14 UNS) used on industrial fittings, heavy equipment adapters, and custom mechanical joints. Drill or bore to 1-11/64 in (1.1719 in / 29.77 mm).",
+    "guideNotes": [
+      "1-11/64 in (1.1719 in / 29.77 mm) provides standard minor-diameter clearance for 1-1/4-14 UNS.",
+      "Verify 14 TPI against 1-1/4-12 UNF and 1-1/4-7 UNC prior to tapping.",
+      "Apply cutting oil and maintain steady feed."
+    ],
+    "amazonSearchTerm": "1-1/4-14 UNS HSS tap"
+  },
+  {
+    "slug": "7-16-24-unf-tap-drill-size",
+    "threadSize": "7/16-24 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "25/64 in Drill Bit (0.3906 in)",
+    "tapDrillInches": "0.3906 in",
+    "tapDrillMm": "9.92 mm",
+    "clearanceDrillNormal": "0.4531 in (11.51 mm)",
+    "clearanceDrillClose": "0.4375 in (11.11 mm)",
+    "engagementTarget": "75% UNF fine thread engagement (precision / automotive)",
+    "summary": "Fine-pitch 7/16 inch 24 TPI fastener thread (7/16-24 UNF) used in precision assemblies, instrumentation, and specialized hardware. Drill with a 25/64 in bit (0.3906 in / 9.92 mm) or 10.0 mm bit.",
+    "guideNotes": [
+      "25/64 in (0.3906 in / 9.92 mm) is the standard tap drill for 7/16-24 UNF.",
+      "Confirm 24 TPI against standard 7/16-20 UNF before ordering taps.",
+      "Use cutting fluid and start straight."
+    ],
+    "amazonSearchTerm": "7/16-24 UNF tap and 25/64 drill bit"
+  },
+  {
+    "slug": "1-14-unf-tap-drill-size",
+    "threadSize": "1-14 UNF",
+    "system": "Unified Fine Thread Series (ANSI/ASME B1.1)",
+    "tapDrill": "59/64 in Drill Bit (0.9219 in)",
+    "tapDrillInches": "0.9219 in",
+    "tapDrillMm": "23.42 mm",
+    "clearanceDrillNormal": "1.0312 in (26.19 mm)",
+    "clearanceDrillClose": "1.0156 in (25.79 mm)",
+    "engagementTarget": "75% UNF fine thread engagement (heavy equipment / spindles)",
+    "summary": "Fine-pitch 1-inch 14 TPI fastener thread (1-14 UNF) used on heavy equipment, spindles, and industrial assemblies. Drill with a 59/64 in bit (0.9219 in / 23.42 mm).",
+    "guideNotes": [
+      "59/64 in (0.9219 in / 23.42 mm) is the standard tap drill size for 1-14 UNF.",
+      "Confirm 14 TPI against 1-12 UNF and 1-8 UNC before tapping.",
+      "Use plenty of cutting oil and clear chips regularly."
+    ],
+    "amazonSearchTerm": "1-14 UNF tap and 59/64 drill bit"
+  },
+  {
+    "slug": "5-8-14-bsw-whitworth-tap-drill-size",
+    "threadSize": "5/8-14 BSW",
+    "system": "British Standard Whitworth (BS 84 — 55°)",
+    "tapDrill": "35/64 in Drill Bit (0.5469 in)",
+    "tapDrillInches": "0.5469 in",
+    "tapDrillMm": "13.89 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "BS 84 55-degree Whitworth medium-fit engagement",
+    "summary": "5/8 inch 14 TPI British Standard Whitworth thread (5/8-14 BSW, 55-degree flank angle) used in vintage British machinery and industrial hardware. Drill with a 35/64 in bit (0.5469 in / 13.89 mm) or 14.0 mm bit.",
+    "guideNotes": [
+      "35/64 in (0.5469 in / 13.89 mm) or 14.0 mm (0.5512 in) provides standard BS 84 minor clearance.",
+      "Whitworth uses a 55-degree rounded thread angle—do not substitute 60-degree UN taps.",
+      "Apply cutting oil and maintain straight alignment."
+    ],
+    "amazonSearchTerm": "5/8-14 BSW Whitworth tap"
+  },
+  {
+    "slug": "1-8-bsw-whitworth-tap-drill-size",
+    "threadSize": "1-8 BSW",
+    "system": "British Standard Whitworth (BS 84 — 55°)",
+    "tapDrill": "7/8 in Drill Bit (0.8750 in)",
+    "tapDrillInches": "0.8750 in",
+    "tapDrillMm": "22.23 mm",
+    "clearanceDrillNormal": "1.0625 in (26.99 mm)",
+    "clearanceDrillClose": "1.0312 in (26.19 mm)",
+    "engagementTarget": "BS 84 55-degree Whitworth heavy-machinery engagement",
+    "summary": "1-inch 8 TPI British Standard Whitworth thread (1-8 BSW, 55-degree Whitworth form) found in heritage British machinery, presses, and industrial equipment. Drill with a 7/8 in bit (0.8750 in / 22.23 mm) or 22.0 mm bit.",
+    "guideNotes": [
+      "7/8 in (0.8750 in / 22.23 mm) is the standard tap drill size for 1-8 BSW.",
+      "Use heavy-duty cutting oil and clear chips periodically on 8 TPI threads.",
+      "Verify 55-degree Whitworth profile before cutting."
+    ],
+    "amazonSearchTerm": "1-8 BSW Whitworth tap"
+  },
+  {
+    "slug": "5-8-16-bsf-tap-drill-size",
+    "threadSize": "5/8-16 BSF",
+    "system": "British Standard Fine (BS 84 — 55° Whitworth)",
+    "tapDrill": "35/64 in Drill Bit (0.5469 in)",
+    "tapDrillInches": "0.5469 in",
+    "tapDrillMm": "13.89 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "BS 84 55-degree Whitworth fine-thread engagement",
+    "summary": "5/8 inch 16 TPI British Standard Fine thread (5/8-16 BSF, 55-degree Whitworth angle) used on classic British vehicles, machinery, and engineering assemblies. Drill with a 35/64 in bit (0.5469 in / 13.89 mm).",
+    "guideNotes": [
+      "35/64 in (0.5469 in / 13.89 mm) is the standard tap drill size for 5/8-16 BSF.",
+      "Confirm 16 TPI BSF against 14 TPI BSW before tapping.",
+      "Use cutting lubricant and keep the tap square."
+    ],
+    "amazonSearchTerm": "5/8-16 BSF tap 55 degree"
+  },
+  {
+    "slug": "r-4-11-bspt-tap-drill-size",
+    "threadSize": "R 4-11 BSPT",
+    "system": "British Standard Pipe Taper (BS EN 10226 / ISO 7-1 — 55°)",
+    "tapDrill": "110.25 mm Bore (4.3406 in)",
+    "tapDrillInches": "4.3406 in",
+    "tapDrillMm": "110.25 mm",
+    "clearanceDrillNormal": "115.00 mm (4.5276 in)",
+    "clearanceDrillClose": "114.00 mm (4.4882 in)",
+    "engagementTarget": "ISO 7-1 1:16 tapered pipe thread seal with sealant / PTFE tape",
+    "summary": "Large 4-inch British Standard Pipe Taper thread (R 4-11 BSPT, 11 TPI, 55-degree flank, 1:16 taper) used in heavy industrial fluid/gas piping. Bore to 110.25 mm (4.3406 in) before taper threading.",
+    "guideNotes": [
+      "110.25 mm (4.3406 in) matches the minor-diameter bore reference for 4-inch BSPT.",
+      "BSPT uses a 55-degree thread angle and 1:16 taper—do not mix with 60-degree NPT taps.",
+      "Apply PTFE tape or pipe sealant and verify thread engagement depth."
+    ],
+    "amazonSearchTerm": "4 inch BSPT pipe thread tap"
+  },
+  {
+    "slug": "pg66-cable-gland-tap-drill-size",
+    "threadSize": "PG66",
+    "system": "Panzergewinde Steel Conduit (DIN 40430)",
+    "tapDrill": "68.50 mm Bore (2.6969 in)",
+    "tapDrillInches": "2.6969 in",
+    "tapDrillMm": "68.50 mm",
+    "clearanceDrillNormal": "71.00 mm (2.7953 in)",
+    "clearanceDrillClose": "70.00 mm (2.7559 in)",
+    "engagementTarget": "DIN 40430 PG conduit engagement for heavy cable glands",
+    "summary": "Large DIN 40430 Panzergewinde electrical cable-gland thread (PG66) used on heavy industrial junction boxes, switchgear cabinets, and armored cable entries. Bore to 68.50 mm (2.6969 in).",
+    "guideNotes": [
+      "68.50 mm (2.6969 in) provides proper minor clearance for internal PG66 cable-gland threading.",
+      "DIN 40430 PG threads use an 80-degree flank angle—never substitute ISO metric taps.",
+      "Check fit with the mating PG66 locknut and cable gland before assembly."
+    ],
+    "amazonSearchTerm": "PG66 cable gland locknut industrial"
+  },
+  {
+    "slug": "m82x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M82 x 1.5",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "80.50 mm Bore (3.1693 in)",
+    "tapDrillInches": "3.1693 in",
+    "tapDrillMm": "80.50 mm",
+    "clearanceDrillNormal": "84.00 mm (3.3071 in)",
+    "clearanceDrillClose": "83.00 mm (3.2677 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Large fine-pitch 82 mm metric thread (M82 x 1.5 mm) used on precision bearing retainers, industrial housings, and large optical/mechanical rings. Bore to 80.50 mm (3.1693 in).",
+    "guideNotes": [
+      "80.50 mm (82.0 - 1.5 = 80.5 mm) is the standard minor-diameter bore for M82 x 1.5.",
+      "Fine 1.5 mm pitch preserves wall thickness on thin-walled rings and retainers.",
+      "Use a rigid boring bar and light finishing passes for clean flanks."
+    ],
+    "amazonSearchTerm": "1.5mm pitch internal metric threading insert"
+  },
+  {
+    "slug": "m90x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M90 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "88.00 mm Bore (3.4646 in)",
+    "tapDrillInches": "3.4646 in",
+    "tapDrillMm": "88.00 mm",
+    "clearanceDrillNormal": "92.00 mm (3.6220 in)",
+    "clearanceDrillClose": "91.00 mm (3.5827 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Large 90 mm metric fine thread (M90 x 2.0 mm) used on heavy bearing locknuts, hydraulic end caps, and large industrial spindles. Bore to 88.00 mm (3.4646 in).",
+    "guideNotes": [
+      "88.00 mm (90.0 - 2.0 = 88.0 mm) is the standard minor-diameter bore for M90 x 2.0.",
+      "Use steady coolant flow and rigid tool overhang at 90 mm diameter.",
+      "Inspect thread pitch and minor diameter before final assembly."
+    ],
+    "amazonSearchTerm": "M90 x 2.0 metric bearing locknut"
+  }
+]
