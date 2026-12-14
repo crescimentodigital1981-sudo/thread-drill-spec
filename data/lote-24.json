@@ -1,0 +1,542 @@
+[
+  {
+    "slug": "m52x1-5-metric-fine-tap-drill-size",
+    "threadSize": "M52 x 1.5",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "50.50 mm Bore (1.9882 in)",
+    "tapDrillInches": "1.9882 in",
+    "tapDrillMm": "50.50 mm",
+    "clearanceDrillNormal": "54.00 mm (2.1260 in)",
+    "clearanceDrillClose": "53.00 mm (2.0866 in)",
+    "engagementTarget": "75% ISO 6H extra-fine metric thread engagement",
+    "summary": "Extra-fine 52 mm metric thread (M52 x 1.5 mm) used on precision bearing locknuts, thin-walled housings, and optical/industrial collars. Bore to 50.50 mm (1.9882 in).",
+    "guideNotes": [
+      "50.50 mm (52.0 - 1.5 = 50.5 mm) is the standard minor-diameter bore for M52 x 1.5.",
+      "Fine 1.5 mm pitch preserves wall strength on hollow sleeves and bearing nuts.",
+      "Use a rigid boring bar and light finishing passes for clean flanks."
+    ],
+    "amazonSearchTerm": "M52 x 1.5 metric fine tap"
+  },
+  {
+    "slug": "m54x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M54 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "52.00 mm Bore (2.0472 in)",
+    "tapDrillInches": "2.0472 in",
+    "tapDrillMm": "52.00 mm",
+    "clearanceDrillNormal": "56.00 mm (2.2047 in)",
+    "clearanceDrillClose": "55.00 mm (2.1654 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 54 mm metric thread (M54 x 2.0 mm) used in hydraulic gland nuts, heavy machinery collars, and industrial spindles. Bore to 52.00 mm (2.0472 in).",
+    "guideNotes": [
+      "52.00 mm (54.0 - 2.0 = 52.0 mm) is the standard minor-diameter bore for M54 x 2.0.",
+      "Confirm 2.0 mm pitch with a thread pitch gauge before single-point threading.",
+      "Apply steady cutting oil flow to prevent tearing in alloy steel."
+    ],
+    "amazonSearchTerm": "M54 x 2.0 metric fine tap"
+  },
+  {
+    "slug": "m55x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M55 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "53.00 mm Bore (2.0866 in)",
+    "tapDrillInches": "2.0866 in",
+    "tapDrillMm": "53.00 mm",
+    "clearanceDrillNormal": "57.00 mm (2.2441 in)",
+    "clearanceDrillClose": "56.00 mm (2.2047 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 55 mm metric thread (M55 x 2.0 mm) commonly found on KM11 bearing locknuts, machine spindles, and industrial shafts. Bore to 53.00 mm (2.0866 in).",
+    "guideNotes": [
+      "53.00 mm (55.0 - 2.0 = 53.0 mm) is the standard minor-diameter bore for M55 x 2.0.",
+      "M55 x 2.0 is a standard KM11 bearing locknut thread—verify mating nut fit before unclamping.",
+      "Deburr the entry chamfer cleanly to protect the lead thread."
+    ],
+    "amazonSearchTerm": "M55 x 2.0 KM11 bearing locknut"
+  },
+  {
+    "slug": "m58x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M58 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "56.00 mm Bore (2.2047 in)",
+    "tapDrillInches": "2.2047 in",
+    "tapDrillMm": "56.00 mm",
+    "clearanceDrillNormal": "60.00 mm (2.3622 in)",
+    "clearanceDrillClose": "59.00 mm (2.3228 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Large 58 mm metric fine thread (M58 x 2.0 mm) used in industrial hydraulic cylinders, heavy retainers, and precision adapters. Bore to 56.00 mm (2.2047 in).",
+    "guideNotes": [
+      "56.00 mm (58.0 - 2.0 = 56.0 mm) is the standard minor-diameter bore for M58 x 2.0.",
+      "Single-point lathe threading or CNC thread milling gives the best concentricity at 58 mm.",
+      "Use generous coolant and check pitch diameter with a thread gauge."
+    ],
+    "amazonSearchTerm": "M58 x 2.0 metric fine tap"
+  },
+  {
+    "slug": "m62x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M62 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "60.00 mm Bore (2.3622 in)",
+    "tapDrillInches": "2.3622 in",
+    "tapDrillMm": "60.00 mm",
+    "clearanceDrillNormal": "64.00 mm (2.5197 in)",
+    "clearanceDrillClose": "63.00 mm (2.4803 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 62 mm metric thread (M62 x 2.0 mm) used on heavy hydraulic retainers, machine tool collars, and industrial housings. Bore to 60.00 mm (2.3622 in).",
+    "guideNotes": [
+      "60.00 mm (62.0 - 2.0 = 60.0 mm) is the standard minor-diameter bore for M62 x 2.0.",
+      "Keep tool overhang short to avoid chatter when boring 60 mm internal diameters.",
+      "Take spring passes at the end of threading for consistent flank finish."
+    ],
+    "amazonSearchTerm": "M62 x 2.0 metric fine tap"
+  },
+  {
+    "slug": "m65x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M65 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "63.00 mm Bore (2.4803 in)",
+    "tapDrillInches": "2.4803 in",
+    "tapDrillMm": "63.00 mm",
+    "clearanceDrillNormal": "67.00 mm (2.6378 in)",
+    "clearanceDrillClose": "66.00 mm (2.5984 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 65 mm metric thread (M65 x 2.0 mm) widely used on KM13 bearing locknuts, heavy spindles, and rotary actuator housings. Bore to 63.00 mm (2.4803 in).",
+    "guideNotes": [
+      "63.00 mm (65.0 - 2.0 = 63.0 mm) is the standard minor-diameter bore for M65 x 2.0.",
+      "Matches standard KM13 bearing locknut threads—verify fit before removing from the chuck.",
+      "Apply steady cutting oil and clear chips between passes."
+    ],
+    "amazonSearchTerm": "M65 x 2.0 KM13 bearing locknut"
+  },
+  {
+    "slug": "m70x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M70 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "68.00 mm Bore (2.6772 in)",
+    "tapDrillInches": "2.6772 in",
+    "tapDrillMm": "68.00 mm",
+    "clearanceDrillNormal": "72.00 mm (2.8346 in)",
+    "clearanceDrillClose": "71.00 mm (2.7953 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Large 70 mm metric fine thread (M70 x 2.0 mm) used on KM14 bearing locknuts, hydraulic end caps, and heavy industrial spindles. Bore to 68.00 mm (2.6772 in).",
+    "guideNotes": [
+      "68.00 mm (70.0 - 2.0 = 68.0 mm) is the standard minor-diameter bore for M70 x 2.0.",
+      "Chamfer the bore entrance at 45 degrees slightly larger than 70 mm for easy assembly.",
+      "Use a rigid carbide threading insert and steady flood coolant."
+    ],
+    "amazonSearchTerm": "M70 x 2.0 KM14 bearing locknut"
+  },
+  {
+    "slug": "m75x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M75 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "73.00 mm Bore (2.8740 in)",
+    "tapDrillInches": "2.8740 in",
+    "tapDrillMm": "73.00 mm",
+    "clearanceDrillNormal": "77.00 mm (3.0315 in)",
+    "clearanceDrillClose": "76.00 mm (2.9921 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Fine-pitch 75 mm metric thread (M75 x 2.0 mm) used on KM15 bearing locknuts, heavy hydraulic cylinders, and large industrial rings. Bore to 73.00 mm (2.8740 in).",
+    "guideNotes": [
+      "73.00 mm (75.0 - 2.0 = 73.0 mm) is the standard minor-diameter bore for M75 x 2.0.",
+      "Do not confuse M75 x 2.0 mechanical thread with M75 x 1.5 electrical conduit thread.",
+      "Inspect minor diameter with a bore gauge before cutting the thread."
+    ],
+    "amazonSearchTerm": "M75 x 2.0 KM15 bearing locknut"
+  },
+  {
+    "slug": "m85x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M85 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "83.00 mm Bore (3.2677 in)",
+    "tapDrillInches": "3.2677 in",
+    "tapDrillMm": "83.00 mm",
+    "clearanceDrillNormal": "87.00 mm (3.4252 in)",
+    "clearanceDrillClose": "86.00 mm (3.3858 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Large 85 mm metric fine thread (M85 x 2.0 mm) used on KM17 bearing locknuts, heavy gearbox retainers, and hydraulic housings. Bore to 83.00 mm (3.2677 in).",
+    "guideNotes": [
+      "83.00 mm (85.0 - 2.0 = 83.0 mm) is the standard minor-diameter bore for M85 x 2.0.",
+      "Use a rigid boring setup and light finishing passes to hold roundness at 85 mm.",
+      "Verify mating KM17 locknut or thread gauge fit before final unloading."
+    ],
+    "amazonSearchTerm": "M85 x 2.0 KM17 bearing locknut"
+  },
+  {
+    "slug": "m95x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M95 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "93.00 mm Bore (3.6614 in)",
+    "tapDrillInches": "3.6614 in",
+    "tapDrillMm": "93.00 mm",
+    "clearanceDrillNormal": "97.00 mm (3.8189 in)",
+    "clearanceDrillClose": "96.00 mm (3.7795 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Heavy 95 mm metric fine thread (M95 x 2.0 mm) used on KM19 bearing locknuts, large industrial spindles, and hydraulic retainers. Bore to 93.00 mm (3.6614 in).",
+    "guideNotes": [
+      "93.00 mm (95.0 - 2.0 = 93.0 mm) is the standard minor-diameter bore for M95 x 2.0.",
+      "Maintain steady coolant flow and controlled depth of cut on 2.0 mm pitch flanks.",
+      "Check bore concentricity before starting the threading cycle."
+    ],
+    "amazonSearchTerm": "M95 x 2.0 KM19 bearing locknut"
+  },
+  {
+    "slug": "m100x2-0-metric-fine-tap-drill-size",
+    "threadSize": "M100 x 2.0",
+    "system": "ISO Metric Fine (ISO 68-1 / ANSI B1.13M)",
+    "tapDrill": "98.00 mm Bore (3.8583 in)",
+    "tapDrillInches": "3.8583 in",
+    "tapDrillMm": "98.00 mm",
+    "clearanceDrillNormal": "102.00 mm (4.0157 in)",
+    "clearanceDrillClose": "101.00 mm (3.9764 in)",
+    "engagementTarget": "75% ISO 6H metric fine thread engagement",
+    "summary": "Extra-large 100 mm metric fine thread (M100 x 2.0 mm) used on KM20 bearing locknuts, heavy industrial presses, and large hydraulic end caps. Bore to 98.00 mm (3.8583 in).",
+    "guideNotes": [
+      "98.00 mm (100.0 - 2.0 = 98.0 mm) is the standard minor-diameter bore for M100 x 2.0.",
+      "Use a dampened boring bar if threading deep bores at 100 mm diameter.",
+      "Test fit with a calibrated thread plug gauge or mating KM20 nut."
+    ],
+    "amazonSearchTerm": "M100 x 2.0 KM20 bearing locknut"
+  },
+  {
+    "slug": "10-24-unjc-aerospace-tap-drill-size",
+    "threadSize": "#10-24 UNJC",
+    "system": "Aerospace UNJ Coarse (AS8879 / MIL-S-8879)",
+    "tapDrill": "#24 Drill Bit (0.1520 in)",
+    "tapDrillInches": "0.1520 in",
+    "tapDrillMm": "3.86 mm",
+    "clearanceDrillNormal": "0.2010 in (5.11 mm)",
+    "clearanceDrillClose": "0.1960 in (4.98 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace internal thread with enlarged minor diameter",
+    "summary": "Aerospace #10-24 UNJC coarse thread (AS8879 Class 3B) engineered with a larger minor diameter to clear the controlled root radius of UNJ external bolts. Drill with a #24 bit (0.1520 in / 3.86 mm).",
+    "guideNotes": [
+      "#24 (0.1520 in) is larger than standard #10-24 UNC (#25 / 0.1495 in) to satisfy AS8879 minor diameter limits.",
+      "Always verify the finished hole with a calibrated UNJ GO/NO-GO minor diameter pin gauge.",
+      "Use high-grade tapping fluid, especially in titanium or Inconel aerospace alloys."
+    ],
+    "amazonSearchTerm": "10-24 UNJC aerospace tap 3B"
+  },
+  {
+    "slug": "1-4-20-unjc-aerospace-tap-drill-size",
+    "threadSize": "1/4-20 UNJC",
+    "system": "Aerospace UNJ Coarse (AS8879 / MIL-S-8879)",
+    "tapDrill": "#6 Drill Bit (0.2040 in)",
+    "tapDrillInches": "0.2040 in",
+    "tapDrillMm": "5.18 mm",
+    "clearanceDrillNormal": "0.2660 in (6.76 mm)",
+    "clearanceDrillClose": "0.2570 in (6.53 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace internal thread engagement",
+    "summary": "Aerospace 1/4-20 UNJC coarse thread (AS8879 Class 3B) used in flight-critical brackets and high-fatigue assemblies. Drill with a #6 bit (0.2040 in / 5.18 mm) for proper UNJ minor clearance.",
+    "guideNotes": [
+      "#6 (0.2040 in) is slightly larger than standard 1/4-20 UNC (#7 / 0.2010 in) to clear the UNJ bolt root radius.",
+      "Do not substitute a standard UNC tap drill or the minor diameter will fail AS8879 inspection.",
+      "Use rigid tapping and aerospace-approved cutting lubricant."
+    ],
+    "amazonSearchTerm": "1/4-20 UNJC Class 3B tap"
+  },
+  {
+    "slug": "5-16-18-unjc-aerospace-tap-drill-size",
+    "threadSize": "5/16-18 UNJC",
+    "system": "Aerospace UNJ Coarse (AS8879 / MIL-S-8879)",
+    "tapDrill": "G Drill Bit (0.2610 in)",
+    "tapDrillInches": "0.2610 in",
+    "tapDrillMm": "6.63 mm",
+    "clearanceDrillNormal": "0.3320 in (8.43 mm)",
+    "clearanceDrillClose": "0.3230 in (8.20 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace internal thread engagement",
+    "summary": "Aerospace 5/16-18 UNJC coarse thread (AS8879 Class 3B) designed for fatigue-resistant structural fasteners. Drill with a Letter G bit (0.2610 in / 6.63 mm).",
+    "guideNotes": [
+      "Letter G (0.2610 in) provides the enlarged minor diameter required by AS8879 over standard Letter F (0.2570 in).",
+      "Inspect both pitch diameter and minor diameter with certified 3B gauges.",
+      "Use flood coolant and spiral-flute taps in blind holes."
+    ],
+    "amazonSearchTerm": "5/16-18 UNJC aerospace tap"
+  },
+  {
+    "slug": "3-8-16-unjc-aerospace-tap-drill-size",
+    "threadSize": "3/8-16 UNJC",
+    "system": "Aerospace UNJ Coarse (AS8879 / MIL-S-8879)",
+    "tapDrill": "O Drill Bit (0.3160 in)",
+    "tapDrillInches": "0.3160 in",
+    "tapDrillMm": "8.03 mm",
+    "clearanceDrillNormal": "0.3970 in (10.08 mm)",
+    "clearanceDrillClose": "0.3860 in (9.80 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace internal thread engagement",
+    "summary": "Aerospace 3/8-16 UNJC coarse thread (AS8879 Class 3B) used in structural airframe and defense hardware. Drill with a Letter O bit (0.3160 in / 8.03 mm).",
+    "guideNotes": [
+      "Letter O (0.3160 in) replaces standard 5/16 in (0.3125 in) to meet UNJ minor-diameter clearance.",
+      "Confirm 3B tolerance class before cutting in stainless or titanium alloys.",
+      "Break chips frequently and keep spindle runout minimal."
+    ],
+    "amazonSearchTerm": "3/8-16 UNJC Class 3B tap"
+  },
+  {
+    "slug": "9-16-18-unjf-aerospace-tap-drill-size",
+    "threadSize": "9/16-18 UNJF",
+    "system": "Aerospace UNJ Fine (AS8879 / MIL-S-8879)",
+    "tapDrill": "33/64 in Drill Bit (0.5156 in)",
+    "tapDrillInches": "0.5156 in",
+    "tapDrillMm": "13.10 mm",
+    "clearanceDrillNormal": "0.5938 in (15.08 mm)",
+    "clearanceDrillClose": "0.5781 in (14.68 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace fine thread engagement",
+    "summary": "Aerospace 9/16-18 UNJF fine thread (AS8879 Class 3B) used on high-strength actuators, landing gear, and flight-critical fittings. Drill with a 33/64 in bit (0.5156 in / 13.10 mm).",
+    "guideNotes": [
+      "33/64 in (0.5156 in) provides the required enlarged minor diameter for 9/16-18 UNJF Class 3B.",
+      "Verify minor diameter with pin gauges prior to tapping.",
+      "Apply heavy-duty tapping oil and maintain rigid alignment."
+    ],
+    "amazonSearchTerm": "9/16-18 UNJF aerospace tap"
+  },
+  {
+    "slug": "5-8-18-unjf-aerospace-tap-drill-size",
+    "threadSize": "5/8-18 UNJF",
+    "system": "Aerospace UNJ Fine (AS8879 / MIL-S-8879)",
+    "tapDrill": "37/64 in Drill Bit (0.5781 in)",
+    "tapDrillInches": "0.5781 in",
+    "tapDrillMm": "14.68 mm",
+    "clearanceDrillNormal": "0.6562 in (16.67 mm)",
+    "clearanceDrillClose": "0.6406 in (16.27 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace fine thread engagement",
+    "summary": "Aerospace 5/8-18 UNJF fine thread (AS8879 Class 3B) used in high-load aerospace structural joints and hydraulic manifolds. Drill with a 37/64 in bit (0.5781 in / 14.68 mm).",
+    "guideNotes": [
+      "37/64 in (0.5781 in) satisfies AS8879 minor-diameter clearance for 5/8-18 UNJF.",
+      "Ream or bore the hole if tight minor-diameter tolerance is called out on the blueprint.",
+      "Use high-lubricity tapping fluid and verify with a 3B thread plug gauge."
+    ],
+    "amazonSearchTerm": "5/8-18 UNJF Class 3B tap"
+  },
+  {
+    "slug": "3-4-16-unjf-aerospace-tap-drill-size",
+    "threadSize": "3/4-16 UNJF",
+    "system": "Aerospace UNJ Fine (AS8879 / MIL-S-8879)",
+    "tapDrill": "45/64 in Drill Bit (0.7031 in)",
+    "tapDrillInches": "0.7031 in",
+    "tapDrillMm": "17.86 mm",
+    "clearanceDrillNormal": "0.7812 in (19.84 mm)",
+    "clearanceDrillClose": "0.7656 in (19.45 mm)",
+    "engagementTarget": "AS8879 Class 3B aerospace fine thread engagement",
+    "summary": "Aerospace 3/4-16 UNJF fine thread (AS8879 Class 3B) used in heavy aerospace actuators, turbine mounts, and structural fasteners. Drill with a 45/64 in bit (0.7031 in / 17.86 mm).",
+    "guideNotes": [
+      "45/64 in (0.7031 in) is larger than standard 3/4-16 UNF (11/16 in / 0.6875 in) to clear the UNJ root radius.",
+      "Always inspect minor diameter with calibrated GO/NO-GO pins.",
+      "Use rigid CNC thread milling or tapping with flood coolant."
+    ],
+    "amazonSearchTerm": "3/4-16 UNJF aerospace tap"
+  },
+  {
+    "slug": "tr12x2-trapezoidal-tap-drill-size",
+    "threadSize": "Tr12 x 2",
+    "system": "Metric Trapezoidal Fine (DIN 103 — 30°)",
+    "tapDrill": "10.00 mm Drill Bit (0.3937 in)",
+    "tapDrillInches": "0.3937 in",
+    "tapDrillMm": "10.00 mm",
+    "clearanceDrillNormal": "13.00 mm (0.5118 in)",
+    "clearanceDrillClose": "12.50 mm (0.4921 in)",
+    "engagementTarget": "DIN 103 30-degree trapezoidal fine leadscrew nut engagement",
+    "summary": "Fine-pitch 12 mm metric trapezoidal leadscrew thread (Tr12 x 2 mm, 30-degree flank angle) used in compact linear actuators, 3D printers, and precision slides. Drill with a 10.00 mm bit (0.3937 in).",
+    "guideNotes": [
+      "10.00 mm (12.0 - 2.0 = 10.0 mm) is the standard minor diameter for Tr12 x 2.",
+      "Confirm 2.0 mm pitch against standard Tr12 x 3 before tapping.",
+      "Use cutting oil in bronze or steel nuts; cut dry or with light mist in acetal/Delrin."
+    ],
+    "amazonSearchTerm": "Tr12 x 2 trapezoidal tap"
+  },
+  {
+    "slug": "tr16x2-trapezoidal-tap-drill-size",
+    "threadSize": "Tr16 x 2",
+    "system": "Metric Trapezoidal Fine (DIN 103 — 30°)",
+    "tapDrill": "14.00 mm Drill Bit (0.5512 in)",
+    "tapDrillInches": "0.5512 in",
+    "tapDrillMm": "14.00 mm",
+    "clearanceDrillNormal": "17.50 mm (0.6890 in)",
+    "clearanceDrillClose": "16.50 mm (0.6496 in)",
+    "engagementTarget": "DIN 103 30-degree trapezoidal fine leadscrew nut engagement",
+    "summary": "Fine-pitch 16 mm metric trapezoidal thread (Tr16 x 2 mm, 30-degree profile) used in fine-feed machine slides, optical stages, and precision jacks. Drill with a 14.00 mm bit (0.5512 in).",
+    "guideNotes": [
+      "14.00 mm (16.0 - 2.0 = 14.0 mm) is the standard minor diameter for Tr16 x 2.",
+      "Verify 2.0 mm fine pitch against standard Tr16 x 4 before machining.",
+      "Back off the tap regularly to break thick trapezoidal chips."
+    ],
+    "amazonSearchTerm": "Tr16 x 2 trapezoidal thread tap"
+  },
+  {
+    "slug": "tr20x2-trapezoidal-tap-drill-size",
+    "threadSize": "Tr20 x 2",
+    "system": "Metric Trapezoidal Fine (DIN 103 — 30°)",
+    "tapDrill": "18.00 mm Drill / Bore (0.7087 in)",
+    "tapDrillInches": "0.7087 in",
+    "tapDrillMm": "18.00 mm",
+    "clearanceDrillNormal": "22.00 mm (0.8661 in)",
+    "clearanceDrillClose": "21.00 mm (0.8268 in)",
+    "engagementTarget": "DIN 103 30-degree trapezoidal fine leadscrew nut engagement",
+    "summary": "Fine-pitch 20 mm metric trapezoidal thread (Tr20 x 2 mm, 30-degree angle) used in precision positioning tables and fine-adjustment leadscrews. Drill or bore to 18.00 mm (0.7087 in).",
+    "guideNotes": [
+      "18.00 mm (20.0 - 2.0 = 18.0 mm) is the standard minor diameter for Tr20 x 2.",
+      "Do not confuse with standard Tr20 x 4 coarse trapezoidal leadscrews.",
+      "Use generous lubricant when tapping bronze or steel leadscrew nuts."
+    ],
+    "amazonSearchTerm": "Tr20 x 2 trapezoidal tap"
+  },
+  {
+    "slug": "tr24x3-trapezoidal-tap-drill-size",
+    "threadSize": "Tr24 x 3",
+    "system": "Metric Trapezoidal Fine (DIN 103 — 30°)",
+    "tapDrill": "21.00 mm Drill / Bore (0.8268 in)",
+    "tapDrillInches": "0.8268 in",
+    "tapDrillMm": "21.00 mm",
+    "clearanceDrillNormal": "26.00 mm (1.0236 in)",
+    "clearanceDrillClose": "25.00 mm (0.9843 in)",
+    "engagementTarget": "DIN 103 30-degree trapezoidal fine leadscrew nut engagement",
+    "summary": "Fine-pitch 24 mm metric trapezoidal thread (Tr24 x 3 mm, 30-degree flank) used in heavy-duty precision feed screws and machine vises. Drill or bore to 21.00 mm (0.8268 in).",
+    "guideNotes": [
+      "21.00 mm (24.0 - 3.0 = 21.0 mm) is the standard minor diameter for Tr24 x 3.",
+      "Confirm 3.0 mm pitch against standard Tr24 x 5 before cutting.",
+      "Use a rigid setup and flood cutting oil to prevent galling."
+    ],
+    "amazonSearchTerm": "Tr24 x 3 trapezoidal tap"
+  },
+  {
+    "slug": "tr38x7-trapezoidal-tap-drill-size",
+    "threadSize": "Tr38 x 7",
+    "system": "Metric Trapezoidal Coarse (DIN 103 — 30°)",
+    "tapDrill": "31.00 mm Bore (1.2205 in)",
+    "tapDrillInches": "1.2205 in",
+    "tapDrillMm": "31.00 mm",
+    "clearanceDrillNormal": "41.00 mm (1.6142 in)",
+    "clearanceDrillClose": "39.50 mm (1.5551 in)",
+    "engagementTarget": "DIN 103 30-degree heavy trapezoidal power-transmission engagement",
+    "summary": "Heavy 38 mm metric trapezoidal power thread (Tr38 x 7 mm, 30-degree profile) used in industrial screw jacks, presses, and heavy clamping fixtures. Bore to 31.00 mm (1.2205 in).",
+    "guideNotes": [
+      "31.00 mm (38.0 - 7.0 = 31.0 mm) is the standard minor-diameter bore for Tr38 x 7.",
+      "At 7.0 mm pitch, single-point lathe threading with a 30-degree trapezoidal insert is recommended.",
+      "Take light compound-slide passes and flush chips with heavy cutting oil."
+    ],
+    "amazonSearchTerm": "Tr38 x 7 trapezoidal nut"
+  },
+  {
+    "slug": "tr42x7-trapezoidal-tap-drill-size",
+    "threadSize": "Tr42 x 7",
+    "system": "Metric Trapezoidal Coarse (DIN 103 — 30°)",
+    "tapDrill": "35.00 mm Bore (1.3780 in)",
+    "tapDrillInches": "1.3780 in",
+    "tapDrillMm": "35.00 mm",
+    "clearanceDrillNormal": "45.00 mm (1.7717 in)",
+    "clearanceDrillClose": "43.50 mm (1.7126 in)",
+    "engagementTarget": "DIN 103 30-degree heavy trapezoidal power-transmission engagement",
+    "summary": "Heavy 42 mm metric trapezoidal thread (Tr42 x 7 mm, 30-degree flank) used in heavy industrial lifts, press screws, and large machine vises. Bore to 35.00 mm (1.3780 in).",
+    "guideNotes": [
+      "35.00 mm (42.0 - 7.0 = 35.0 mm) is the standard minor-diameter bore for Tr42 x 7.",
+      "Bore cleanly to 35.00 mm and chamfer the entry before single-point threading.",
+      "Test engagement with the mating Tr42 x 7 leadscrew before removing from the lathe."
+    ],
+    "amazonSearchTerm": "Tr42 x 7 trapezoidal nut"
+  },
+  {
+    "slug": "2-3-4-12-un-tap-drill-size",
+    "threadSize": "2-3/4-12 UN",
+    "system": "Unified Constant Pitch 12-UN (ANSI/ASME B1.1)",
+    "tapDrill": "2-21/32 in Bore (2.6562 in)",
+    "tapDrillInches": "2.6562 in",
+    "tapDrillMm": "67.47 mm",
+    "clearanceDrillNormal": "2.8750 in (73.03 mm)",
+    "clearanceDrillClose": "2.8125 in (71.44 mm)",
+    "engagementTarget": "75% 12-UN constant-pitch engagement (heavy retainers / hydraulic glands)",
+    "summary": "Large constant-pitch 2-3/4 inch 12 TPI Unified thread (2-3/4-12 UN) used in heavy hydraulic cylinder glands, industrial retainers, and machinery housings. Bore to 2-21/32 in (2.6562 in / 67.47 mm).",
+    "guideNotes": [
+      "2-21/32 in (2.6562 in / 67.47 mm) is the standard ~75% minor-diameter bore for 2-3/4-12 UN.",
+      "Confirm 12 TPI against 2-3/4-8 UN and 2-3/4-4 UNC before threading.",
+      "Use a rigid boring bar and steady flood coolant."
+    ],
+    "amazonSearchTerm": "2-3/4-12 UN thread ring gauge"
+  },
+  {
+    "slug": "3-12-un-tap-drill-size",
+    "threadSize": "3-12 UN",
+    "system": "Unified Constant Pitch 12-UN (ANSI/ASME B1.1)",
+    "tapDrill": "2-29/32 in Bore (2.9062 in)",
+    "tapDrillInches": "2.9062 in",
+    "tapDrillMm": "73.82 mm",
+    "clearanceDrillNormal": "3.1250 in (79.38 mm)",
+    "clearanceDrillClose": "3.0625 in (77.79 mm)",
+    "engagementTarget": "75% 12-UN constant-pitch engagement (heavy hydraulic / industrial)",
+    "summary": "Large 3-inch 12 TPI Unified constant-pitch thread (3-12 UN) used in heavy hydraulic cylinders, large bearing housings, and industrial adapters. Bore to 2-29/32 in (2.9062 in / 73.82 mm).",
+    "guideNotes": [
+      "2-29/32 in (2.9062 in / 73.82 mm) is the standard minor-diameter bore for 3-12 UN.",
+      "Verify 12 TPI against 3-8 UN and 3-4 UNC before cutting.",
+      "Take light spring passes to ensure clean 60-degree flanks."
+    ],
+    "amazonSearchTerm": "3-12 UN thread plug gauge"
+  },
+  {
+    "slug": "1-3-8-20-un-tap-drill-size",
+    "threadSize": "1-3/8-20 UN",
+    "system": "Unified Constant Pitch 20-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-21/64 in Drill / Bore (1.3281 in)",
+    "tapDrillInches": "1.3281 in",
+    "tapDrillMm": "33.73 mm",
+    "clearanceDrillNormal": "1.4375 in (36.51 mm)",
+    "clearanceDrillClose": "1.4062 in (35.72 mm)",
+    "engagementTarget": "75% 20-UN extra-fine constant-pitch engagement",
+    "summary": "Extra-fine constant-pitch 1-3/8 inch 20 TPI thread (1-3/8-20 UN) used on thin-walled sleeves, optical mounts, and precision collars. Drill or bore to 1-21/64 in (1.3281 in / 33.73 mm).",
+    "guideNotes": [
+      "1-21/64 in (1.3281 in / 33.73 mm) gives clean ~72% engagement for 1-3/8-20 UN.",
+      "Fine 20 TPI threads have shallow flanks—verify concentricity before cutting.",
+      "Use light cutting oil and inspect with a 20 TPI pitch gauge."
+    ],
+    "amazonSearchTerm": "1-3/8-20 UN tap right hand"
+  },
+  {
+    "slug": "1-5-8-20-un-tap-drill-size",
+    "threadSize": "1-5/8-20 UN",
+    "system": "Unified Constant Pitch 20-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-37/64 in Bore (1.5781 in)",
+    "tapDrillInches": "1.5781 in",
+    "tapDrillMm": "40.08 mm",
+    "clearanceDrillNormal": "1.6875 in (42.86 mm)",
+    "clearanceDrillClose": "1.6562 in (42.07 mm)",
+    "engagementTarget": "75% 20-UN extra-fine constant-pitch engagement",
+    "summary": "Extra-fine 1-5/8 inch 20 TPI Unified thread (1-5/8-20 UN) used on precision collars, instrument tubes, and thin-wall retainers. Bore to 1-37/64 in (1.5781 in / 40.08 mm).",
+    "guideNotes": [
+      "1-37/64 in (1.5781 in / 40.08 mm) is the standard minor-diameter bore for 1-5/8-20 UN.",
+      "Confirm 20 TPI against 1-5/8-18 UNEF and 1-5/8-16 UN before threading.",
+      "Apply cutting lubricant and chamfer the lead-in cleanly."
+    ],
+    "amazonSearchTerm": "1-5/8-20 UN HSS tap"
+  },
+  {
+    "slug": "1-3-4-20-un-tap-drill-size",
+    "threadSize": "1-3/4-20 UN",
+    "system": "Unified Constant Pitch 20-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-45/64 in Bore (1.7031 in)",
+    "tapDrillInches": "1.7031 in",
+    "tapDrillMm": "43.26 mm",
+    "clearanceDrillNormal": "1.8125 in (46.04 mm)",
+    "clearanceDrillClose": "1.7812 in (45.24 mm)",
+    "engagementTarget": "75% 20-UN extra-fine constant-pitch engagement",
+    "summary": "Extra-fine 1-3/4 inch 20 TPI Unified thread (1-3/4-20 UN) used on precision adjusting rings, thin-walled housings, and industrial sleeves. Bore to 1-45/64 in (1.7031 in / 43.26 mm).",
+    "guideNotes": [
+      "1-45/64 in (1.7031 in / 43.26 mm) is the standard minor-diameter bore for 1-3/4-20 UN.",
+      "Use a sharp 60-degree carbide insert for clean 20 TPI flanks.",
+      "Verify fit with the mating ring or plug gauge before unclamping."
+    ],
+    "amazonSearchTerm": "1-3/4-20 UN thread tap"
+  },
+  {
+    "slug": "2-20-un-tap-drill-size",
+    "threadSize": "2-20 UN",
+    "system": "Unified Constant Pitch 20-UN (ANSI/ASME B1.1)",
+    "tapDrill": "1-61/64 in Bore (1.9531 in)",
+    "tapDrillInches": "1.9531 in",
+    "tapDrillMm": "49.61 mm",
+    "clearanceDrillNormal": "2.0625 in (52.39 mm)",
+    "clearanceDrillClose": "2.0312 in (51.59 mm)",
+    "engagementTarget": "75% 20-UN extra-fine constant-pitch engagement",
+    "summary": "Extra-fine 2-inch 20 TPI Unified thread (2-20 UN) used on large precision collars, thin-walled optical/industrial tubes, and fine retainers. Bore to 1-61/64 in (1.9531 in / 49.61 mm).",
+    "guideNotes": [
+      "1-61/64 in (1.9531 in / 49.61 mm) is the standard minor-diameter bore for 2-20 UN.",
+      "Do not confuse 2-20 UN with 2-16 UN or 2-12 UN constant-pitch threads.",
+      "Maintain steady coolant flow and light finishing passes."
+    ],
+    "amazonSearchTerm": "2-20 UN thread tap"
+  }
+]
