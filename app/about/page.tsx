@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "About — ThreadDrillSpec",
   description:
     "Learn about ThreadDrillSpec (threaddrillguide.com), our tap drill charts, clearance hole reference data, and workshop guidelines.",

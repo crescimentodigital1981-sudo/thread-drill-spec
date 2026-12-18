@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: "Privacy Policy — ThreadDrillSpec",
   description: "Privacy Policy and cookie disclosure for ThreadDrillSpec.",
 };

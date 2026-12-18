@@ -3,6 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://threaddrillguide.com"),
   title: "ThreadDrillSpec — Tap Drill, Clearance & Screw Size Reference",
   description:
     "Interactive tap drill size finder, clearance hole reference, and inch-to-metric fastener specs for workshops and DIYers.",

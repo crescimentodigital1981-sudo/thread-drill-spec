@@ -1,6 +1,7 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAllSpecs } from "@/lib/specs";
+import { getAllSpecs, getCanonicalSlug } from "@/lib/specs";
 import type { ThreadSpec } from "@/components/ThreadFinder";
 
 const specs: ThreadSpec[] = getAllSpecs();
@@ -13,6 +14,20 @@ export function generateStaticParams() {
 
 interface ThreadPageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({
+  params,
+}: ThreadPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const spec = specs.find((item) => item.slug === slug);
+  if (!spec) return {};
+
+  return {
+    title: `${spec.threadSize} Tap Drill Size: ${spec.tapDrill}`,
+    description: `${spec.threadSize} tap drill: ${spec.tapDrill} (${spec.tapDrillInches}, ${spec.tapDrillMm}). Normal clearance hole: ${spec.clearanceDrillNormal}. Close fit: ${spec.clearanceDrillClose}.`,
+    alternates: { canonical: `/threads/${getCanonicalSlug(spec)}` },
+  };
 }
 
 export default async function ThreadDetailPage({ params }: ThreadPageProps) {

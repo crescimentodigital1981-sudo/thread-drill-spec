@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/affiliate-disclosure" },
   title: "Affiliate Disclosure — ThreadDrillSpec",
   description:
     "Amazon Associates and affiliate link disclosure for ThreadDrillSpec.",

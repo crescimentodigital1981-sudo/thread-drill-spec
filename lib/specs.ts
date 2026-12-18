@@ -44,3 +44,19 @@ export function getAllSpecs(): ThreadSpec[] {
 export function getSpecBySlug(slug: string): ThreadSpec | undefined {
   return getAllSpecs().find((item) => item.slug === slug);
 }
+
+/**
+ * Some thread sizes have two pages. The first one loaded is the main page:
+ * the other stays online but points to it as canonical.
+ */
+export function getCanonicalSlug(spec: ThreadSpec): string {
+  const key = spec.threadSize.toLowerCase();
+  return (
+    getAllSpecs().find((item) => item.threadSize.toLowerCase() === key)?.slug ??
+    spec.slug
+  );
+}
+
+export function getPrimarySpecs(): ThreadSpec[] {
+  return getAllSpecs().filter((item) => getCanonicalSlug(item) === item.slug);
+}

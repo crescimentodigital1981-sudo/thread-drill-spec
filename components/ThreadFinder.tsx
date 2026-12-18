@@ -18,13 +18,21 @@ export interface ThreadSpec {
   amazonSearchTerm: string;
 }
 
+export type FinderSpec = Omit<
+  ThreadSpec,
+  "summary" | "guideNotes" | "amazonSearchTerm" | "engagementTarget"
+>;
+
+const PAGE_SIZE = 24;
+
 interface ThreadFinderProps {
-  specs: ThreadSpec[];
+  specs: FinderSpec[];
 }
 
 export default function ThreadFinder({ specs }: ThreadFinderProps) {
   const [query, setQuery] = useState("");
   const [systemFilter, setSystemFilter] = useState("ALL");
+  const [limit, setLimit] = useState(PAGE_SIZE);
 
   const systems = useMemo(() => {
     const unique = Array.from(new Set(specs.map((item) => item.system)));
@@ -63,7 +71,10 @@ export default function ThreadFinder({ specs }: ThreadFinderProps) {
               id="thread-search"
               type="text"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setLimit(PAGE_SIZE);
+              }}
               placeholder="e.g. 1/4-20, M6, #7, 5.11 mm, NPT..."
               className="w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:border-blue-600 focus:outline-none"
             />
@@ -79,7 +90,10 @@ export default function ThreadFinder({ specs }: ThreadFinderProps) {
             <select
               id="system-filter"
               value={systemFilter}
-              onChange={(e) => setSystemFilter(e.target.value)}
+              onChange={(e) => {
+                setSystemFilter(e.target.value);
+                setLimit(PAGE_SIZE);
+              }}
               className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-600 focus:outline-none"
             >
               {systems.map((sys) => (
@@ -93,7 +107,7 @@ export default function ThreadFinder({ specs }: ThreadFinderProps) {
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
-        {filtered.map((item) => (
+        {filtered.slice(0, limit).map((item) => (
           <article
             key={item.slug}
             className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
@@ -145,7 +159,6 @@ export default function ThreadFinder({ specs }: ThreadFinderProps) {
                 </div>
               </dl>
 
-              <p className="mt-3 text-sm text-slate-600">{item.summary}</p>
             </div>
 
             <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3">
@@ -155,13 +168,20 @@ export default function ThreadFinder({ specs }: ThreadFinderProps) {
               >
                 View full spec &amp; shop tips →
               </Link>
-              <span className="text-xs text-slate-500">
-                {item.engagementTarget.split(" (")[0]}
-              </span>
             </div>
           </article>
         ))}
       </div>
+
+      {filtered.length > limit && (
+        <button
+          type="button"
+          onClick={() => setLimit(limit + PAGE_SIZE)}
+          className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-blue-700 hover:bg-slate-50"
+        >
+          Show more ({filtered.length - limit} left)
+        </button>
+      )}
 
       {filtered.length === 0 && (
         <div className="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-600">
